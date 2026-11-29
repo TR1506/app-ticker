@@ -148,3 +148,28 @@ td.name { white-space: normal; min-width: 180px; font-weight: 500; }
   .badge { justify-self: start; min-width: 0; }
   h1 { font-size: 22px; }
 }
+
+/* my trades */
+.kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.kpi { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
+.kpi .k { font-size: 12px; color: var(--muted); }
+.kpi .v { font-size: 22px; font-weight: 700; margin: 2px 0; }
+.kpi .s { font-size: 12px; }
+.chart-box { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 12px 12px 8px; }
+.chart-box svg { width: 100%; height: 200px; display: block; }
+.chart-legend { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 4px; gap: 8px; }
+table.trades tr.trade { cursor: pointer; }
+table.trades tr.trade:hover td { background: var(--panel-2); }
+table.trades tr.trade:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+table.trades tr.expanded td { border-bottom: 0; background: var(--panel-2); }
+table.trades tr.detail > td { background: var(--panel-2); white-space: normal; padding-top: 0; }
+.caret { color: var(--muted); display: inline-block; width: 12px; }
+.why-box { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 14px; }
+td.why { white-space: normal; min-width: 200px; color: var(--muted); }
+
+.foot { padding: 8px 16px 32px; font-size: 13px; color: var(--muted); }
+@media (max-width: 640px) {
+  table.trades > thead th:nth-child(n+3):not(:nth-child(5)),
+  table.trades > tbody > tr.trade > td:nth-child(n+3):not(:nth-child(5)) { display: none; }
+  table.trades td.name { min-width: 0; }
+}

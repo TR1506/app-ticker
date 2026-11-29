@@ -318,9 +318,10 @@
 
   async function render() {
     const hash = location.hash || '#/';
-    const page = hash.startsWith('#/fund/') ? 'funds' : hash === '#/funds' ? 'funds' : hash === '#/about' ? 'about' : 'feed';
+    const page = hash.startsWith('#/fund/') ? 'funds' : hash === '#/funds' ? 'funds' : hash === '#/about' ? 'about' : hash === '#/trades' ? 'trades' : 'feed';
     document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === page));
     if (hash === '#/about') return viewAbout();
+    if (hash === '#/trades') return window.AppTickerTrades.render(app, { esc, fmtNum, fmtMoney, fmtPct, timeAgo, getJSON });
     if (!state.feed) return;
     if (hash.startsWith('#/fund/')) return viewFund(decodeURIComponent(hash.slice(7)));
     if (hash === '#/funds') return viewFunds();
