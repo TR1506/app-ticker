@@ -1,0 +1,13 @@
+{
+  "name": "app-ticker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tracks what big hedge funds buy and sell, using public SEC filings.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "fetch": "node scripts/fetch-sec.mjs",
+    "serve": "node scripts/serve.mjs",
+    "start": "node scripts/fetch-sec.mjs && node scripts/serve.mjs"
+  }
+}

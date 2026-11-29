@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Ticker</title>
+  <meta name="description" content="See what Citadel and other big hedge funds buy and sell, from public SEC filings.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2310b981'/><path d='M6 22l6-7 5 4 9-11' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#/">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--accent)"/><path d="M6 22l6-7 5 4 9-11" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>App Ticker</span>
+      </a>
+      <nav class="tabs" aria-label="Main">
+        <a href="#/" data-nav="feed">Live feed</a>
+        <a href="#/funds" data-nav="funds">Funds</a>
+        <a href="#/about" data-nav="about">How it works</a>
+      </nav>
+      <div class="status" id="status" title="When the data was last checked against the SEC">Loading…</div>
+    </div>
+  </header>
+
+  <main class="wrap" id="app" aria-live="polite"></main>
+
+  <footer class="wrap foot">
+    Data: public filings from the U.S. SEC (EDGAR). Not investment advice. Filings are delayed by law; see <a href="#/about">How it works</a>.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

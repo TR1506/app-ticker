@@ -1,0 +1,13 @@
+[
+  { "id": "citadel", "name": "Citadel", "manager": "Ken Griffin", "cik": "1423053" },
+  { "id": "bridgewater", "name": "Bridgewater Associates", "manager": "Ray Dalio (founder)", "cik": "1350694" },
+  { "id": "renaissance", "name": "Renaissance Technologies", "manager": "Jim Simons (founder)", "cik": "1037389" },
+  { "id": "berkshire", "name": "Berkshire Hathaway", "manager": "Warren Buffett", "cik": "1067983" },
+  { "id": "millennium", "name": "Millennium Management", "manager": "Izzy Englander", "cik": "1273087" },
+  { "id": "two-sigma", "name": "Two Sigma", "manager": "John Overdeck & David Siegel", "cik": "1179392" },
+  { "id": "point72", "name": "Point72", "manager": "Steve Cohen", "cik": "1603466" },
+  { "id": "pershing-square", "name": "Pershing Square", "manager": "Bill Ackman", "cik": "1336528" },
+  { "id": "elliott", "name": "Elliott Management", "manager": "Paul Singer", "cik": "1791786" },
+  { "id": "tiger-global", "name": "Tiger Global", "manager": "Chase Coleman", "cik": "1167483" },
+  { "id": "de-shaw", "name": "D. E. Shaw", "manager": "David Shaw (founder)", "cik": "1009207" }
+]
