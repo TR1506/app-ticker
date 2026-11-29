@@ -215,7 +215,7 @@
       const h = f.holdings;
       return `<a class="card" href="#/fund/${esc(f.id)}">
         <h3>${esc(f.name)}</h3>
-        <div class="who">${esc(f.manager)}</div>
+        <div class="who">${esc(f.manager)}${f.style ? ` <span class="tag style">${esc(f.style)}</span>` : ''}</div>
         <div class="stats">
           <div class="stat"><div class="k">Portfolio</div><div class="v num">${h ? fmtMoney(h.totalValue) : '—'}</div></div>
           <div class="stat"><div class="k">Positions</div><div class="v num">${h ? fmtNum(h.positions) : '—'}</div></div>
@@ -289,6 +289,41 @@
     app.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => { state.fundTab = b.dataset.tab; viewFund(id); }));
   }
 
+
+  async function viewInsiders() {
+    app.innerHTML = '<div class="empty">Loading insider buys…</div>';
+    let d;
+    try { d = await getJSON('data/insiders.json'); } catch (err) {
+      app.innerHTML = `<div class="empty">No insider data yet. It appears after the next data update.<br><small>${esc(err.message)}</small></div>`;
+      return;
+    }
+    if (location.hash !== '#/insiders') return;
+    const day = (iso) => new Date(iso).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+    const clusters = d.clusters.map((c) => `<article class="item">
+        <span class="badge b-buy">${c.insiders} insiders</span>
+        <div><p class="item-title">${c.insiders} insiders bought <strong>${esc(titleCase(c.issuer))}</strong>${c.ticker ? ` <span class="muted">(${esc(c.ticker)})</span>` : ''}: <span class="buy num">${fmtMoney(c.value)}</span> total</p>
+          <p class="item-sub">${c.buys.map((b) => `${esc(titleCase(b.insider))} <span class="muted">(${esc(b.role || 'insider')})</span> ${fmtMoney(b.value)}`).join(' · ')}</p></div>
+        <div class="item-meta">${esc(day(c.last))}</div>
+      </article>`).join('');
+    const rows = d.buys.slice(0, 200).map((b) => `<tr>
+        <td>${esc(day(b.accepted))}</td>
+        <td class="name">${esc(titleCase(b.issuer))}${b.ticker ? ` <span class="muted">${esc(b.ticker)}</span>` : ''}</td>
+        <td class="why" style="color:var(--text)">${esc(titleCase(b.insider))}<div class="muted" style="font-size:12px">${esc(b.role || '')}${b.exec === false ? ' · not a company executive' : ''}</div></td>
+        <td class="r num buy">${fmtMoney(b.value)}</td>
+        <td class="r num">${b.avgPrice ? '$' + b.avgPrice.toFixed(2) : '—'}</td>
+        <td><a href="${esc(b.url)}" target="_blank" rel="noopener">Form 4 ↗</a></td>
+      </tr>`).join('');
+    app.innerHTML = `
+      <h1>Insider buys</h1>
+      <p class="lede">Company executives and directors buying their own company's stock with their own money, from every Form 4 filed with the SEC. Purchases of $${fmtShort(d.minBuy)}+ in the last ${d.days} days.</p>
+      <div class="callout" style="max-width:none">Insiders sell for many reasons (taxes, a new house), but they usually <strong>buy</strong> for only one: they think the stock will go up. It's a stronger sign when <strong>several</strong> insiders at the same company buy around the same time.</div>
+      <h2>Several insiders buying the same company</h2>
+      <div class="feed">${clusters || '<div class="empty">None right now. This list fills in over the next few days of data.</div>'}</div>
+      <h2>All recent insider purchases</h2>
+      ${rows ? `<div class="table-wrap"><table><thead><tr><th>Filed</th><th>Company</th><th>Who</th><th class="r">Bought</th><th class="r">Avg. price</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : '<div class="empty">No purchases yet.</div>'}
+      <p class="note">Updated ${esc(timeAgo(d.generatedAt))}.</p>`;
+  }
+
   function viewAbout() {
     app.innerHTML = `<div class="prose">
       <h1>How it works</h1>
@@ -318,9 +353,10 @@
 
   async function render() {
     const hash = location.hash || '#/';
-    const page = hash.startsWith('#/fund/') ? 'funds' : hash === '#/funds' ? 'funds' : hash === '#/about' ? 'about' : hash === '#/trades' ? 'trades' : 'feed';
+    const page = hash.startsWith('#/fund/') ? 'funds' : hash === '#/funds' ? 'funds' : hash === '#/about' ? 'about' : hash === '#/trades' ? 'trades' : hash === '#/insiders' ? 'insiders' : 'feed';
     document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === page));
     if (hash === '#/about') return viewAbout();
+    if (hash === '#/insiders') return viewInsiders();
     if (hash === '#/trades') return window.AppTickerTrades.render(app, { esc, fmtNum, fmtMoney, fmtPct, timeAgo, getJSON });
     if (!state.feed) return;
     if (hash.startsWith('#/fund/')) return viewFund(decodeURIComponent(hash.slice(7)));

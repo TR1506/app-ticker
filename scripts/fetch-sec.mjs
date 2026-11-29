@@ -11,6 +11,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fetchInsiders, fetchEarnings } from './extras.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'public', 'data');
@@ -298,6 +299,22 @@ async function main() {
       console.log(`FAILED: ${err.message}`);
       summary.push({ ...fund, error: err.message });
     }
+  }
+
+  process.stdout.write('- Insider buying (all companies) ... ');
+  try {
+    const r = await fetchInsiders({ secFetch, tag, tags, val, num, decode, cacheDir: CACHE, outDir: OUT });
+    console.log(`${r.added} new purchases, ${r.total} in the last 30 days, ${r.clusters} companies with 2+ insiders buying`);
+  } catch (err) {
+    console.log(`FAILED: ${err.message}`);
+  }
+
+  process.stdout.write('- Earnings calendar ... ');
+  try {
+    const r = await fetchEarnings({ outDir: OUT });
+    console.log(r.ok ? `${r.dates} trading days` : 'could not reach Nasdaq, skipped');
+  } catch (err) {
+    console.log(`FAILED: ${err.message}`);
   }
 
   feed.sort((a, b) => (b.accepted || b.filed).localeCompare(a.accepted || a.filed));

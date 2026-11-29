@@ -3,10 +3,52 @@
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
   "updatedAt": "2026-11-29T22:30:00Z",
-  "snapshot": { "equity": 1000, "cash": 1000 },
+  "snapshot": {
+    "equity": 1000,
+    "cash": 1000
+  },
+  "benchmark": {
+    "symbol": "SPY",
+    "name": "S&P 500 (SPY)",
+    "startPrice": 728.86
+  },
   "equityHistory": [
-    { "t": "2026-11-29T22:24:00Z", "equity": 1000 }
+    {
+      "t": "2026-11-29T22:24:00Z",
+      "equity": 1000,
+      "spy": 728.86
+    }
   ],
+  "plan": {
+    "updatedAt": "2026-11-29T23:00:00Z",
+    "marketView": "The market fell about 11% from October to mid-November (chip stocks hit hardest) and bounced about 5% last week. Starting with a mix of steady winners (Mastercard, Microsoft) and beaten-down chip names several funds were buying (TSMC, Micron), keeping 25% cash.",
+    "watchlist": [
+      {
+        "symbol": "MU",
+        "idea": "Higher-risk chip rebound; next year’s AI memory supply already sold out",
+        "trigger": "Cut if it makes a new low below about $548 (last week’s low); add if the chip bounce holds",
+        "added": "2026-11-29"
+      },
+      {
+        "symbol": "TSM",
+        "idea": "Chip leader bouncing off the selloff",
+        "trigger": "Watch for a hold above about $320 (last week’s low)",
+        "added": "2026-11-29"
+      },
+      {
+        "symbol": "BTC/USD",
+        "idea": "Crypto still falling while stocks recover",
+        "trigger": "Consider a small position only once it stops making lower lows",
+        "added": "2026-11-29"
+      }
+    ],
+    "upcoming": [
+      {
+        "date": "2026-12-01",
+        "event": "Mastercard presents at the UBS tech conference (MA)"
+      }
+    ]
+  },
   "trades": [
     {
       "id": "2026-11-30-MA",
@@ -17,9 +59,19 @@
       "openedAt": null,
       "closedAt": null,
       "thesis": "4 tracked funds bought or added last quarter (Citadel, Bridgewater, Renaissance, Point72). Strongest trend of the group, near its high, analysts raising targets, strong Black Friday spending data.",
-      "signals": ["13F: 4 funds new/added Q3 2026", "Uptrend near all-time high"],
+      "signals": [
+        "13F: 4 funds new/added Q3 2026",
+        "Uptrend near all-time high"
+      ],
       "fills": [],
-      "pendingOrders": [{ "side": "buy", "notional": 250, "placedAt": "2026-11-29T22:24:15Z", "note": "Market order, fills at Monday's open" }],
+      "pendingOrders": [
+        {
+          "side": "buy",
+          "notional": 250,
+          "placedAt": "2026-11-29T22:24:15Z",
+          "note": "Market order, fills at Monday's open"
+        }
+      ],
       "lastPrice": null,
       "exitReason": null
     },
@@ -32,9 +84,19 @@
       "openedAt": null,
       "closedAt": null,
       "thesis": "Citadel, Two Sigma and Point72 all added; it's a top position for Two Sigma and Point72. About 10% below its October high after the November market drop.",
-      "signals": ["13F: 3 funds added Q3 2026", "Pullback from highs"],
+      "signals": [
+        "13F: 3 funds added Q3 2026",
+        "Pullback from highs"
+      ],
       "fills": [],
-      "pendingOrders": [{ "side": "buy", "notional": 200, "placedAt": "2026-11-29T22:24:24Z", "note": "Market order, fills at Monday's open" }],
+      "pendingOrders": [
+        {
+          "side": "buy",
+          "notional": 200,
+          "placedAt": "2026-11-29T22:24:24Z",
+          "note": "Market order, fills at Monday's open"
+        }
+      ],
       "lastPrice": null,
       "exitReason": null
     },
@@ -47,9 +109,19 @@
       "openedAt": null,
       "closedAt": null,
       "thesis": "Bridgewater, Two Sigma and D. E. Shaw added. The leading chipmaker, down about 25% from its October high in the chip-stock selloff.",
-      "signals": ["13F: 3 funds added Q3 2026", "Chip selloff, starting to bounce"],
+      "signals": [
+        "13F: 3 funds added Q3 2026",
+        "Chip selloff, starting to bounce"
+      ],
       "fills": [],
-      "pendingOrders": [{ "side": "buy", "notional": 150, "placedAt": "2026-11-29T22:24:26Z", "note": "Market order, fills at Monday's open" }],
+      "pendingOrders": [
+        {
+          "side": "buy",
+          "notional": 150,
+          "placedAt": "2026-11-29T22:24:26Z",
+          "note": "Market order, fills at Monday's open"
+        }
+      ],
       "lastPrice": null,
       "exitReason": null
     },
@@ -62,9 +134,19 @@
       "openedAt": null,
       "closedAt": null,
       "thesis": "4 funds added, with big positions at Renaissance and Bridgewater. Next year's AI memory (HBM) capacity is mostly sold out. Down about 40% from its high, so higher risk: kept smaller.",
-      "signals": ["13F: 4 funds added Q3 2026", "HBM capacity booked for next year"],
+      "signals": [
+        "13F: 4 funds added Q3 2026",
+        "HBM capacity booked for next year"
+      ],
       "fills": [],
-      "pendingOrders": [{ "side": "buy", "notional": 150, "placedAt": "2026-11-29T22:24:27Z", "note": "Market order, fills at Monday's open" }],
+      "pendingOrders": [
+        {
+          "side": "buy",
+          "notional": 150,
+          "placedAt": "2026-11-29T22:24:27Z",
+          "note": "Market order, fills at Monday's open"
+        }
+      ],
       "lastPrice": null,
       "exitReason": null
     }

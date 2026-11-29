@@ -173,3 +173,16 @@ td.why { white-space: normal; min-width: 200px; color: var(--muted); }
   table.trades > tbody > tr.trade > td:nth-child(n+3):not(:nth-child(5)) { display: none; }
   table.trades td.name { min-width: 0; }
 }
+
+.key { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin: 0 4px 0 10px; }
+.key.dash { background: none; border-top: 2px dashed var(--border); height: 0; }
+h3.sub { font-size: 14px; margin: 16px 0 8px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.upcoming { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.up { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; }
+.up-date { font-weight: 600; margin-right: 6px; }
+.tag.style { color: var(--muted); background: var(--panel-2); text-transform: uppercase; }
+@media (max-width: 640px) {
+  .tabs { width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs a { white-space: nowrap; }
+}

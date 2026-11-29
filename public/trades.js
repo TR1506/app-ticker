@@ -39,25 +39,68 @@
     return `${n} day${n === 1 ? '' : 's'}`;
   }
 
-  function chart(history, start, h) {
+  function chart(history, start, h, bench) {
     if (!history || history.length < 2) {
       return '<div class="empty" style="padding:24px">The account value chart appears after the first few trading days.</div>';
     }
     const W = 1000, H = 220, P = 8;
     const xs = history.map((p) => new Date(p.t).getTime());
     const ys = history.map((p) => p.equity);
-    const minY = Math.min(start, ...ys), maxY = Math.max(start, ...ys);
+    const base = bench?.startPrice;
+    const bs = history.map((p) => (base && p.spy ? (start * p.spy) / base : null));
+    const all = [start, ...ys, ...bs.filter((v) => v != null)];
+    const minY = Math.min(...all), maxY = Math.max(...all);
     const pad = (maxY - minY || 1) * 0.1;
     const x = (v) => P + ((v - xs[0]) / (xs.at(-1) - xs[0] || 1)) * (W - 2 * P);
     const y = (v) => H - P - ((v - (minY - pad)) / (maxY - minY + 2 * pad)) * (H - 2 * P);
     const line = history.map((p, i) => `${i ? 'L' : 'M'}${x(xs[i]).toFixed(1)},${y(p.equity).toFixed(1)}`).join('');
+    let started = false;
+    const bline = bs.map((v, i) => {
+      if (v == null) return '';
+      const cmd = started ? 'L' : 'M';
+      started = true;
+      return `${cmd}${x(xs[i]).toFixed(1)},${y(v).toFixed(1)}`;
+    }).join('');
     const up = ys.at(-1) >= start;
     const color = up ? 'var(--buy)' : 'var(--sell)';
     return `<div class="chart-box"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Account value over time">
       <line x1="0" x2="${W}" y1="${y(start)}" y2="${y(start)}" stroke="var(--border)" stroke-dasharray="6 6" vector-effect="non-scaling-stroke"/>
       <path d="${line} L${x(xs.at(-1))},${H} L${x(xs[0])},${H} Z" fill="${color}" opacity=".08"/>
+      ${bline ? `<path d="${bline}" fill="none" stroke="var(--muted)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" opacity=".8"/>` : ''}
       <path d="${line}" fill="none" stroke="${color}" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
-    </svg><div class="chart-legend"><span>${h.esc(new Date(history[0].t).toLocaleDateString())}</span><span>Dashed line = $${h.fmtNum(start)} start</span><span>${h.esc(new Date(history.at(-1).t).toLocaleDateString())}</span></div></div>`;
+    </svg><div class="chart-legend"><span>${h.esc(new Date(history[0].t).toLocaleDateString())}</span>
+      <span><span class="key" style="background:${color}"></span>My account <span class="key" style="background:var(--muted)"></span>Same $${h.fmtNum(start)} in the S&amp;P 500 <span class="key dash"></span>Start</span>
+      <span>${h.esc(new Date(history.at(-1).t).toLocaleDateString())}</span></div></div>`;
+  }
+
+
+  function benchKpi(d, total) {
+    const last = (d.equityHistory || []).filter((p) => p.spy).at(-1);
+    if (!d.benchmark?.startPrice || !last) return '';
+    const spyRet = last.spy / d.benchmark.startPrice - 1;
+    const diff = total / d.startingCash - spyRet;
+    return `<div class="kpi"><div class="k">vs. S&amp;P 500</div><div class="v num ${cls(diff)}">${diff >= 0 ? '+' : ''}${(diff * 100).toFixed(2)}%</div><div class="s muted">S&amp;P 500 ${spyRet >= 0 ? '+' : ''}${(spyRet * 100).toFixed(2)}% since start</div></div>`;
+  }
+
+  function planSection(d, h) {
+    const p = d.plan;
+    if (!p) return '';
+    const held = (d.trades || []).filter((t) => t.status !== 'closed').map((t) => t.symbol);
+    const watch = (p.watchlist || []).map((w) => w.symbol);
+    const mine = new Set([...held, ...watch].map((v) => v.toUpperCase()));
+    const earn = [];
+    for (const [date, rows] of Object.entries(d._earnings?.days || {})) {
+      for (const r of rows) if (mine.has(r.symbol.toUpperCase())) earn.push({ date, event: `${r.symbol} reports earnings (${r.time})`, earnings: true, held: held.includes(r.symbol) });
+    }
+    const today = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+    const upcoming = [...(p.upcoming || []), ...earn].filter((u) => u.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+    const wl = (p.watchlist || []).map((w) => `<tr><td><strong>${h.esc(w.symbol)}</strong>${(d.trades || []).some((t) => t.symbol === w.symbol && t.status === 'open') ? ' <span class="tag call">HELD</span>' : ''}</td><td class="why" style="color:var(--text)">${h.esc(w.idea || '')}</td><td class="why">${h.esc(w.trigger || '')}</td></tr>`).join('');
+    const ups = upcoming.slice(0, 12).map((u) => `<div class="up"><span class="up-date">${h.esc(new Date(u.date + 'T12:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' }))}</span> ${u.earnings ? `<span class="tag ${u.held ? 'put' : 'call'}">EARNINGS</span> ` : ''}${h.esc(u.event)}</div>`).join('');
+    return `<h2>Plan &amp; watchlist</h2>
+      <div class="why-box">${p.marketView ? `<strong>Market view:</strong> ${h.esc(p.marketView)}` : ''}
+        <div class="note" style="margin-top:6px">Updated ${h.esc(h.timeAgo(p.updatedAt))}</div></div>
+      ${wl ? `<div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Watching</th><th>Idea</th><th>What I'm waiting for</th></tr></thead><tbody>${wl}</tbody></table></div>` : ''}
+      ${ups ? `<h3 class="sub">Coming up</h3><div class="upcoming">${ups}</div>` : ''}`;
   }
 
   function money(n, h, signed = true) {
@@ -114,7 +157,9 @@
   async function render(app, h) {
     app.innerHTML = '<div class="empty">Loading trades…</div>';
     let d;
-    try { d = await h.getJSON('trading.json'); } catch (err) {
+    let earnings = null;
+    try { earnings = await h.getJSON('data/earnings.json'); } catch { /* optional */ }
+    try { d = await h.getJSON('trading.json'); d._earnings = earnings; } catch (err) {
       app.innerHTML = `<div class="empty">No trading record yet.<br><small>${h.esc(err.message)}</small></div>`;
       return;
     }
@@ -150,6 +195,7 @@
 
       <div class="kpis">
         <div class="kpi"><div class="k">Account value</div><div class="v num">${money(equity, h, false)}</div><div class="s ${cls(total)}">${money(total, h)} (${total >= 0 ? '+' : ''}${((total / d.startingCash) * 100).toFixed(2)}%) since ${money(d.startingCash, h, false)} start</div></div>
+        ${benchKpi(d, total)}
         <div class="kpi"><div class="k">Cash</div><div class="v num">${money(d.snapshot?.cash, h, false)}</div><div class="s muted">ready for new trades</div></div>
         <div class="kpi"><div class="k">Locked-in profit</div><div class="v num ${cls(realized)}">${money(realized, h)}</div><div class="s muted">from shares already sold</div></div>
         <div class="kpi"><div class="k">Open profit</div><div class="v num ${cls(unrealized)}">${money(unrealized, h)}</div><div class="s muted">on what we still hold</div></div>
@@ -158,8 +204,10 @@
       </div>
       ${(best && best.c.pnl > 0) || (worst && worst.c.pnl < 0) ? `<p class="note">${best && best.c.pnl > 0 ? `Best trade: <strong>${h.esc(best.t.symbol)}</strong> <span class="buy">${money(best.c.pnl, h)}</span>` : ''}${best && best.c.pnl > 0 && worst && worst.c.pnl < 0 ? ' · ' : ''}${worst && worst.c.pnl < 0 ? `Worst trade: <strong>${h.esc(worst.t.symbol)}</strong> <span class="sell">${money(worst.c.pnl, h)}</span>` : ''}</p>` : ''}
 
+      ${planSection(d, h)}
+
       <h2>Account value</h2>
-      ${chart(d.equityHistory, d.startingCash, h)}
+      ${chart(d.equityHistory, d.startingCash, h, d.benchmark)}
 
       <h2>Trades</h2>
       <div class="subtabs" style="margin-top:0">
