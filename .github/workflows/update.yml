@@ -44,6 +44,10 @@ jobs:
           SEC_CONTACT_EMAIL: ${{ vars.SEC_CONTACT_EMAIL }}
         run: node scripts/fetch-sec.mjs
 
+      # Stamp file links with the commit so browsers load new code right away.
+      - name: Cache-bust assets
+        run: sed -i "s/__BUILD__/${GITHUB_SHA::7}/g" public/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
