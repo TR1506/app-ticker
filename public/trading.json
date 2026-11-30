@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-11-29T22:30:00Z",
+  "updatedAt": "2026-11-30T14:44:00Z",
   "snapshot": {
-    "equity": 1000,
-    "cash": 1000
+    "equity": 1000.19,
+    "cash": 250.04
   },
   "benchmark": {
     "symbol": "SPY",
@@ -17,29 +17,46 @@
       "t": "2026-11-29T22:24:00Z",
       "equity": 1000,
       "spy": 728.86
+    },
+    {
+      "t": "2026-11-30T14:44:00Z",
+      "equity": 1000.19,
+      "spy": 730.99
     }
   ],
   "plan": {
-    "updatedAt": "2026-11-29T23:00:00Z",
-    "marketView": "The market fell about 11% from October to mid-November (chip stocks hit hardest) and bounced about 5% last week. Starting with a mix of steady winners (Mastercard, Microsoft) and beaten-down chip names several funds were buying (TSMC, Micron), keeping 25% cash.",
+    "updatedAt": "2026-11-30T14:44:00Z",
+    "marketView": "Stocks are extending last week's rebound (S&P +0.3% early), led again by chips: Micron +6% and TSMC +4% this morning, while Mastercard and Microsoft are flat-to-slightly down. Holding all four starter positions with about 25% cash; no strong new fund or insider signals today, so no new buys.",
     "watchlist": [
       {
         "symbol": "MU",
-        "idea": "Higher-risk chip rebound; next year’s AI memory supply already sold out",
-        "trigger": "Cut if it makes a new low below about $548 (last week’s low); add if the chip bounce holds",
+        "idea": "Higher-risk chip rebound; AI memory sold out for next year",
+        "trigger": "Stop at $600 (below Friday's $607 low). Earnings Dec 17: consider trimming before if up a lot",
         "added": "2026-11-29"
       },
       {
         "symbol": "TSM",
         "idea": "Chip leader bouncing off the selloff",
-        "trigger": "Watch for a hold above about $320 (last week’s low)",
+        "trigger": "Stop at $338; add if it holds above $360 for a few days",
+        "added": "2026-11-29"
+      },
+      {
+        "symbol": "MA",
+        "idea": "Steady compounder; UBS conference Dec 1",
+        "trigger": "Stop at $632; add on a strong conference reaction",
         "added": "2026-11-29"
       },
       {
         "symbol": "BTC/USD",
-        "idea": "Crypto still falling while stocks recover",
-        "trigger": "Consider a small position only once it stops making lower lows",
+        "idea": "Crypto still falling while stocks recover (~$59.2K)",
+        "trigger": "Consider a small position only once it holds above ~$61K / stops making lower lows",
         "added": "2026-11-29"
+      },
+      {
+        "symbol": "IESC",
+        "idea": "Only insider cluster this month: 2 insiders bought ~$694K (incl. $653K by director Gendell)",
+        "trigger": "Watch only \u2014 up 6% today on thin volume; consider on a pullback toward $178",
+        "added": "2026-11-30"
       }
     ],
     "upcoming": [
@@ -55,106 +72,122 @@
       "symbol": "MA",
       "name": "Mastercard",
       "assetClass": "stock",
-      "status": "pending",
-      "openedAt": null,
+      "status": "open",
+      "openedAt": "2026-11-30T14:30:00.853Z",
       "closedAt": null,
       "thesis": "4 tracked funds bought or added last quarter (Citadel, Bridgewater, Renaissance, Point72). Strongest trend of the group, near its high, analysts raising targets, strong Black Friday spending data.",
       "signals": [
         "13F: 4 funds new/added Q3 2026",
         "Uptrend near all-time high"
       ],
-      "fills": [],
-      "pendingOrders": [
+      "fills": [
         {
+          "t": "2026-11-30T14:30:00.853Z",
           "side": "buy",
-          "notional": 250,
-          "placedAt": "2026-11-29T22:24:15Z",
-          "note": "Market order, fills at Monday's open"
+          "qty": 0.374971875,
+          "price": 666.69,
+          "reason": "Initial buy at Monday's open"
         }
       ],
-      "lastPrice": null,
-      "exitReason": null
+      "pendingOrders": [],
+      "lastPrice": 660.84,
+      "exitReason": null,
+      "stopPrice": 632,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 placed each morning run."
     },
     {
       "id": "2026-11-30-MSFT",
       "symbol": "MSFT",
       "name": "Microsoft",
       "assetClass": "stock",
-      "status": "pending",
-      "openedAt": null,
+      "status": "open",
+      "openedAt": "2026-11-30T14:30:00.894Z",
       "closedAt": null,
       "thesis": "Citadel, Two Sigma and Point72 all added; it's a top position for Two Sigma and Point72. About 10% below its October high after the November market drop.",
       "signals": [
         "13F: 3 funds added Q3 2026",
         "Pullback from highs"
       ],
-      "fills": [],
-      "pendingOrders": [
+      "fills": [
         {
+          "t": "2026-11-30T14:30:00.894Z",
           "side": "buy",
-          "notional": 200,
-          "placedAt": "2026-11-29T22:24:24Z",
-          "note": "Market order, fills at Monday's open"
+          "qty": 0.404625096,
+          "price": 494.26,
+          "reason": "Initial buy at Monday's open"
         }
       ],
-      "lastPrice": null,
-      "exitReason": null
+      "pendingOrders": [],
+      "lastPrice": 492.06,
+      "exitReason": null,
+      "stopPrice": 468,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $468 placed each morning run."
     },
     {
       "id": "2026-11-30-TSM",
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
       "assetClass": "stock",
-      "status": "pending",
-      "openedAt": null,
+      "status": "open",
+      "openedAt": "2026-11-30T14:30:01.470Z",
       "closedAt": null,
       "thesis": "Bridgewater, Two Sigma and D. E. Shaw added. The leading chipmaker, down about 25% from its October high in the chip-stock selloff.",
       "signals": [
         "13F: 3 funds added Q3 2026",
         "Chip selloff, starting to bounce"
       ],
-      "fills": [],
-      "pendingOrders": [
+      "fills": [
         {
+          "t": "2026-11-30T14:30:01.470Z",
           "side": "buy",
-          "notional": 150,
-          "placedAt": "2026-11-29T22:24:26Z",
-          "note": "Market order, fills at Monday's open"
+          "qty": 0.409808743,
+          "price": 366.0,
+          "reason": "Initial buy at Monday's open"
         }
       ],
-      "lastPrice": null,
-      "exitReason": null
+      "pendingOrders": [],
+      "lastPrice": 366.99,
+      "exitReason": null,
+      "stopPrice": 338,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $338 placed each morning run."
     },
     {
       "id": "2026-11-30-MU",
       "symbol": "MU",
       "name": "Micron Technology",
       "assetClass": "stock",
-      "status": "pending",
-      "openedAt": null,
+      "status": "open",
+      "openedAt": "2026-11-30T14:30:01.924Z",
       "closedAt": null,
       "thesis": "4 funds added, with big positions at Renaissance and Bridgewater. Next year's AI memory (HBM) capacity is mostly sold out. Down about 40% from its high, so higher risk: kept smaller.",
       "signals": [
         "13F: 4 funds added Q3 2026",
         "HBM capacity booked for next year"
       ],
-      "fills": [],
-      "pendingOrders": [
+      "fills": [
         {
+          "t": "2026-11-30T14:30:01.924Z",
           "side": "buy",
-          "notional": 150,
-          "placedAt": "2026-11-29T22:24:27Z",
-          "note": "Market order, fills at Monday's open"
+          "qty": 0.222207407,
+          "price": 675.0,
+          "reason": "Initial buy at Monday's open"
         }
       ],
-      "lastPrice": null,
-      "exitReason": null
+      "pendingOrders": [],
+      "lastPrice": 687.25,
+      "exitReason": null,
+      "stopPrice": 600,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $600 placed each morning run. Earnings Dec 17 \u2014 decide before then whether to hold through it."
     }
   ],
   "log": [
     {
       "t": "2026-11-29T22:25:00Z",
       "text": "Started with $1,000. Queued 4 buys for Monday's open based on stocks several tracked funds bought last quarter. Keeping $250 cash for new signals. Skipped crypto: Bitcoin and Ethereum are still falling while stocks have started to recover."
+    },
+    {
+      "t": "2026-11-30T14:44:00Z",
+      "text": "All 4 opening buys filled (MA $666.69, MSFT $494.26, TSM $366.00, MU $675.00); account $1,000.19. Placed day-only stop-losses since fractional shares can't have GTC stops. No new trades: positions are minutes old, and no fresh fund filings; the only insider cluster (IESC) already jumped 6% today."
     }
   ]
 }
