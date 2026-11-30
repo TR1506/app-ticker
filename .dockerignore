@@ -1,0 +1,6 @@
+.git
+.github
+.cache
+public/data
+node_modules
+*.md

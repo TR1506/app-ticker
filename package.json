@@ -6,8 +6,8 @@
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": {
+    "start": "node server.mjs",
     "fetch": "node scripts/fetch-sec.mjs",
-    "serve": "node scripts/serve.mjs",
-    "start": "node scripts/fetch-sec.mjs && node scripts/serve.mjs"
+    "serve": "NO_UPDATE=1 node server.mjs"
   }
 }

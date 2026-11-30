@@ -1,0 +1,52 @@
+# Free hosting on Cloudflare Pages (no credit card, never sleeps).
+# Visitors load the site from Cloudflare at https://app-ticker.pages.dev.
+# GitHub only runs this background job: every 10 minutes it reads new SEC
+# filings and uploads the updated site to Cloudflare. Setup: see README.md.
+# It does nothing until the CLOUDFLARE_ACCOUNT_ID variable is set.
+name: Update data and publish to Cloudflare
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+concurrency:
+  group: cloudflare
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: vars.CLOUDFLARE_ACCOUNT_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Filings never change once published, so keep what we've already read.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: sec-cache-${{ github.run_id }}
+          restore-keys: sec-cache-
+
+      - name: Fetch SEC filings
+        env:
+          SEC_CONTACT_EMAIL: ${{ vars.SEC_CONTACT_EMAIL }}
+        run: node scripts/fetch-sec.mjs
+
+      - name: Stamp file links so browsers load new code
+        run: sed -i "s/__BUILD__/${GITHUB_SHA::7}/g" public/index.html
+
+      - name: Upload to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@3 pages project create app-ticker --production-branch main 2>/dev/null || true
+          npx --yes wrangler@3 pages deploy public --project-name app-ticker --branch main --commit-dirty=true
