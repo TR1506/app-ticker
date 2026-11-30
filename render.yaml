@@ -1,0 +1,15 @@
+# One-click setup on Render (https://render.com): New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: app-ticker
+    runtime: node
+    plan: starter # the free plan sleeps when idle, which pauses the 10-minute updates
+    buildCommand: "true"
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SEC_CONTACT_EMAIL
+        sync: false # Render asks you for this when you create the service

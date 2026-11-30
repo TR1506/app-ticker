@@ -759,14 +759,15 @@
   }
 
   async function start() {
-    app.innerHTML = '<div class="empty boxed">Loading the latest filings…</div>';
+    if (!app.innerHTML.trim()) app.innerHTML = '<div class="empty boxed">Loading the latest filings…</div>';
     try {
       await loadAll();
     } catch (err) {
       statusEl.textContent = 'No data yet';
       statusEl.classList.add('stale');
+      setTimeout(start, 15000); // try again shortly; the server may still be downloading
       if (['#/trades', '#/about'].includes(location.hash)) return render();
-      app.innerHTML = `<div class="empty boxed">${icon('inbox')}No data yet. Run <code>npm run fetch</code> first, or wait for the next automatic update.<br><small>${esc(err.message)}</small></div>`;
+      app.innerHTML = `<div class="empty boxed">${icon('inbox')}The site just started and is downloading the latest filings from the SEC. This takes about a minute; the page will fill in by itself.</div>`;
       return;
     }
     render();

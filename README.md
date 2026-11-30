@@ -17,21 +17,12 @@ Funds tracked: Citadel, Bridgewater, Renaissance, Berkshire Hathaway, Millennium
 | Part | File |
 |---|---|
 | Fund list | `funds.json` |
+| Web server: serves the site and re-checks the SEC every 10 minutes | `server.mjs` |
 | Reads SEC filings and writes the data files | `scripts/fetch-sec.mjs` |
 | The website | `public/index.html`, `public/app.js`, `public/style.css` |
-| Runs the update every 10 minutes and publishes the site | `.github/workflows/update.yml` |
+| Hosting setup | `Dockerfile`, `render.yaml` |
 
-There are no other packages to install. It only needs [Node.js](https://nodejs.org) 20 or newer.
-
-## Putting it online (GitHub Pages)
-
-1. In the repository on GitHub, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
-2. Go to **Settings → Secrets and variables → Actions → Variables** and add a variable named `SEC_CONTACT_EMAIL` set to your email. The SEC asks programs that read its data to give a contact address.
-3. Go to the **Actions** tab, pick **Update data and publish site** and click **Run workflow**.
-
-The site will be at `https://tr1506.github.io/app-ticker/` and updates itself every 10 minutes.
-
-GitHub Pages is free for **public** repositories. A private repository needs a paid GitHub plan for Pages.
+App Ticker is a normal web server. It needs [Node.js](https://nodejs.org) 20 or newer and no other packages. It does not depend on GitHub to run: GitHub only stores the code.
 
 ## Running it on your own computer
 
@@ -39,4 +30,40 @@ GitHub Pages is free for **public** repositories. A private repository needs a p
 npm start
 ```
 
-Then open http://localhost:8080. This downloads the latest filings first (about a minute), then starts the site. Use `npm run serve` to start the site without downloading again.
+Then open http://localhost:8080. The server downloads the latest filings when it starts (about a minute; the page fills in by itself) and again every 10 minutes. Use `npm run serve` to start it without downloading.
+
+Settings, all optional:
+
+| Variable | What it does |
+|---|---|
+| `PORT` | Port to listen on (default `8080`) |
+| `SEC_CONTACT_EMAIL` | Your email. The SEC asks programs that read its data to give a contact address |
+| `UPDATE_MINUTES` | How often to check the SEC (default `10`) |
+
+`/healthz` reports whether the server is up and when the data was last updated.
+
+## Putting it online
+
+### Render (easiest)
+
+1. Sign in at [render.com](https://render.com) with your GitHub account.
+2. Click **New → Blueprint** and pick this repository. Render reads `render.yaml`.
+3. When asked, enter your email for `SEC_CONTACT_EMAIL`, then click **Apply**.
+
+The site is live at `https://app-ticker-xxxx.onrender.com` within a few minutes, and redeploys by itself whenever the `main` branch changes. The blueprint uses Render's Starter plan (about $7/month) because the free plan goes to sleep when nobody visits, which pauses the updates.
+
+### Any other host (Docker)
+
+The `Dockerfile` runs on Fly.io, Railway, DigitalOcean, a VPS or any host that runs containers:
+
+```bash
+docker build -t app-ticker .
+```
+
+```bash
+docker run -d -p 80:8080 -e SEC_CONTACT_EMAIL=you@example.com --restart unless-stopped app-ticker
+```
+
+### Your own domain
+
+Buy a domain (for example from Cloudflare or Namecheap), add it in your host's settings (on Render: the service's **Settings → Custom Domains**), and create the DNS record the host shows you. Render and most hosts set up HTTPS for free.
