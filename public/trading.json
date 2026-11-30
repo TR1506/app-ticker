@@ -2,9 +2,9 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-11-30T14:44:00Z",
+  "updatedAt": "2026-11-30T17:46:00Z",
   "snapshot": {
-    "equity": 1000.19,
+    "equity": 1001.59,
     "cash": 250.04
   },
   "benchmark": {
@@ -22,16 +22,21 @@
       "t": "2026-11-30T14:44:00Z",
       "equity": 1000.19,
       "spy": 730.99
+    },
+    {
+      "t": "2026-11-30T17:46:00Z",
+      "equity": 1001.59,
+      "spy": 732.89
     }
   ],
   "plan": {
-    "updatedAt": "2026-11-30T14:44:00Z",
-    "marketView": "Stocks are extending last week's rebound (S&P +0.3% early), led again by chips: Micron +6% and TSMC +4% this morning, while Mastercard and Microsoft are flat-to-slightly down. Holding all four starter positions with about 25% cash; no strong new fund or insider signals today, so no new buys.",
+    "updatedAt": "2026-11-30T17:46:00Z",
+    "marketView": "Market up ~0.5% midday (SPY $732.9) with chips leading again: Micron +8% and TSMC +4% today, while Mastercard (-1%) and Microsoft (-0.5%) lag slightly. No new fund filings or insider clusters since this morning, so holding all four positions and ~25% cash. At the 3:41pm run: re-check stops (DAY stops expire at close) and consider raising Micron's stop after its big bounce.",
     "watchlist": [
       {
         "symbol": "MU",
         "idea": "Higher-risk chip rebound; AI memory sold out for next year",
-        "trigger": "Stop at $600 (below Friday's $607 low). Earnings Dec 17: consider trimming before if up a lot",
+        "trigger": "Up ~3% from entry ($698). Stop $600 for now; consider raising toward ~$650 if it holds gains into close. Earnings Dec 17: consider trimming before if up a lot",
         "added": "2026-11-29"
       },
       {
@@ -49,13 +54,19 @@
       {
         "symbol": "BTC/USD",
         "idea": "Crypto still falling while stocks recover (~$59.2K)",
-        "trigger": "Consider a small position only once it holds above ~$61K / stops making lower lows",
+        "trigger": "Still weak (~$58.9K, failed at $60.6K today). Consider a small position only once it holds above ~$61K",
         "added": "2026-11-29"
       },
       {
         "symbol": "IESC",
         "idea": "Only insider cluster this month: 2 insiders bought ~$694K (incl. $653K by director Gendell)",
-        "trigger": "Watch only \u2014 up 6% today on thin volume; consider on a pullback toward $178",
+        "trigger": "Watch only — now $194.5 (+9% today), far above insiders' ~$163-167 buy price; consider only on a pullback toward $178",
+        "added": "2026-11-30"
+      },
+      {
+        "symbol": "BORR",
+        "idea": "Borr Drilling: a director bought ~$2.1M of stock (filed Nov 30); analyst upgrade (Fearnley) last week",
+        "trigger": "Already up ~35% in 7 trading days to $4.33 — don't chase; consider a small position on a pullback toward ~$3.80-3.90",
         "added": "2026-11-30"
       }
     ],
@@ -90,7 +101,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 660.84,
+      "lastPrice": 660.44,
       "exitReason": null,
       "stopPrice": 632,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 placed each morning run."
@@ -118,7 +129,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 492.06,
+      "lastPrice": 490.57,
       "exitReason": null,
       "stopPrice": 468,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $468 placed each morning run."
@@ -146,7 +157,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 366.99,
+      "lastPrice": 366.92,
       "exitReason": null,
       "stopPrice": 338,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $338 placed each morning run."
@@ -174,10 +185,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 687.25,
+      "lastPrice": 698.13,
       "exitReason": null,
       "stopPrice": 600,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $600 placed each morning run. Earnings Dec 17 \u2014 decide before then whether to hold through it."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $600 placed each morning run. Earnings Dec 17 — decide before then whether to hold through it."
     }
   ],
   "log": [
@@ -188,6 +199,10 @@
     {
       "t": "2026-11-30T14:44:00Z",
       "text": "All 4 opening buys filled (MA $666.69, MSFT $494.26, TSM $366.00, MU $675.00); account $1,000.19. Placed day-only stop-losses since fractional shares can't have GTC stops. No new trades: positions are minutes old, and no fresh fund filings; the only insider cluster (IESC) already jumped 6% today."
+    },
+    {
+      "t": "2026-11-30T17:46:00Z",
+      "text": "Midday check: account $1,001.59 (+0.16%) vs S&P +0.55% since start. No trades: positions are only a few hours old and their reasons still hold, no new fund filings, and the only notable new insider buy (Borr Drilling, $2.1M) comes after a 35% run-up, so it went on the watchlist instead."
     }
   ]
 }
