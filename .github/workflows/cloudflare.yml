@@ -2,7 +2,8 @@
 # Visitors load the site from Cloudflare at https://app-ticker.pages.dev.
 # GitHub only runs this background job: every 10 minutes it reads new SEC
 # filings and uploads the updated site to Cloudflare. Setup: see README.md.
-# It does nothing until the CLOUDFLARE_ACCOUNT_ID variable is set.
+# It does nothing until CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN are set
+# (either can be a repository secret or variable).
 name: Update data and publish to Cloudflare
 
 on:
@@ -18,35 +19,49 @@ concurrency:
 
 jobs:
   publish:
-    if: vars.CLOUDFLARE_ACCOUNT_ID != ''
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || vars.CLOUDFLARE_API_TOKEN }}
     steps:
+      - name: Check Cloudflare is set up
+        id: setup
+        run: |
+          if [ -n "$CLOUDFLARE_ACCOUNT_ID" ] && [ -n "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Cloudflare isn't set up yet (account ID set: $([ -n "$CLOUDFLARE_ACCOUNT_ID" ] && echo yes || echo no), token set: $([ -n "$CLOUDFLARE_API_TOKEN" ] && echo yes || echo no)). Skipping."
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.setup.outputs.ready == 'true'
 
       - uses: actions/setup-node@v4
+        if: steps.setup.outputs.ready == 'true'
         with:
           node-version: 22
 
       # Filings never change once published, so keep what we've already read.
       - uses: actions/cache@v4
+        if: steps.setup.outputs.ready == 'true'
         with:
           path: .cache
           key: sec-cache-${{ github.run_id }}
           restore-keys: sec-cache-
 
       - name: Fetch SEC filings
+        if: steps.setup.outputs.ready == 'true'
         env:
-          SEC_CONTACT_EMAIL: ${{ vars.SEC_CONTACT_EMAIL }}
+          SEC_CONTACT_EMAIL: ${{ vars.SEC_CONTACT_EMAIL || secrets.SEC_CONTACT_EMAIL }}
         run: node scripts/fetch-sec.mjs
 
       - name: Stamp file links so browsers load new code
+        if: steps.setup.outputs.ready == 'true'
         run: sed -i "s/__BUILD__/${GITHUB_SHA::7}/g" public/index.html
 
       - name: Upload to Cloudflare Pages
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        if: steps.setup.outputs.ready == 'true'
         run: |
           npx --yes wrangler@3 pages project create app-ticker --production-branch main 2>/dev/null || true
           npx --yes wrangler@3 pages deploy public --project-name app-ticker --branch main --commit-dirty=true
