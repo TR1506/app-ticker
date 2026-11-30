@@ -50,7 +50,7 @@ Settings, all optional:
 2. Click **New → Blueprint** and pick this repository. Render reads `render.yaml`.
 3. When asked, enter your email for `SEC_CONTACT_EMAIL`, then click **Apply**.
 
-The site is live at `https://app-ticker-xxxx.onrender.com` within a few minutes, and redeploys by itself whenever the `main` branch changes. The blueprint uses Render's Starter plan (about $7/month) because the free plan goes to sleep when nobody visits, which pauses the updates.
+The site is live at `https://app-ticker-xxxx.onrender.com` within a few minutes, and redeploys by itself whenever the `main` branch changes. The blueprint uses Render's **free** plan, so it costs nothing and Render doesn't ask for a card. On the free plan the site goes to sleep after 15 minutes with no visitors. The next visit wakes it in under a minute, and it downloads fresh filings as it starts.
 
 ### Any other host (Docker)
 

@@ -3,7 +3,7 @@ services:
   - type: web
     name: app-ticker
     runtime: node
-    plan: starter # the free plan sleeps when idle, which pauses the 10-minute updates
+    plan: free # $0. Sleeps after 15 idle minutes; the next visit wakes it and it downloads fresh data
     buildCommand: "true"
     startCommand: node server.mjs
     healthCheckPath: /healthz
