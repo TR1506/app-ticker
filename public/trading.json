@@ -2,9 +2,9 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-11-30T17:46:00Z",
+  "updatedAt": "2026-11-30T20:45:00Z",
   "snapshot": {
-    "equity": 1001.59,
+    "equity": 1002.51,
     "cash": 250.04
   },
   "benchmark": {
@@ -27,16 +27,21 @@
       "t": "2026-11-30T17:46:00Z",
       "equity": 1001.59,
       "spy": 732.89
+    },
+    {
+      "t": "2026-11-30T20:45:00Z",
+      "equity": 1002.51,
+      "spy": 734.18
     }
   ],
   "plan": {
-    "updatedAt": "2026-11-30T17:46:00Z",
-    "marketView": "Market up ~0.5% midday (SPY $732.9) with chips leading again: Micron +8% and TSMC +4% today, while Mastercard (-1%) and Microsoft (-0.5%) lag slightly. No new fund filings or insider clusters since this morning, so holding all four positions and ~25% cash. At the 3:41pm run: re-check stops (DAY stops expire at close) and consider raising Micron's stop after its big bounce.",
+    "updatedAt": "2026-11-30T20:45:00Z",
+    "marketView": "S&P closed day one up ~0.7% (SPY $734). Chips led (Micron +8%, TSMC +4%), Microsoft slipped 1%, Mastercard flat. No new fund filings, insider clusters or news on holdings, so holding all four overnight with ~25% cash. Fractional positions can't have overnight stops, so the 9:41am run must re-place DAY stops first thing.",
     "watchlist": [
       {
         "symbol": "MU",
         "idea": "Higher-risk chip rebound; AI memory sold out for next year",
-        "trigger": "Up ~3% from entry ($698). Stop $600 for now; consider raising toward ~$650 if it holds gains into close. Earnings Dec 17: consider trimming before if up a lot",
+        "trigger": "Up ~3% from entry ($697 vs $675). Raise DAY stop to ~$650 at the Dec 1 open. Earnings Dec 17: consider trimming beforehand if up a lot",
         "added": "2026-11-29"
       },
       {
@@ -46,6 +51,12 @@
         "added": "2026-11-29"
       },
       {
+        "symbol": "MSFT",
+        "idea": "Laggard of the group (-1.4% from entry at $487)",
+        "trigger": "Stop at $468; reconsider the position if it keeps lagging while the market rises",
+        "added": "2026-11-30"
+      },
+      {
         "symbol": "MA",
         "idea": "Steady compounder; UBS conference Dec 1",
         "trigger": "Stop at $632; add on a strong conference reaction",
@@ -53,20 +64,20 @@
       },
       {
         "symbol": "BTC/USD",
-        "idea": "Crypto still falling while stocks recover (~$59.2K)",
-        "trigger": "Still weak (~$58.9K, failed at $60.6K today). Consider a small position only once it holds above ~$61K",
+        "idea": "Crypto weaker than stocks",
+        "trigger": "Consider a small position only once it holds above ~$61K",
         "added": "2026-11-29"
       },
       {
         "symbol": "IESC",
-        "idea": "Only insider cluster this month: 2 insiders bought ~$694K (incl. $653K by director Gendell)",
-        "trigger": "Watch only — now $194.5 (+9% today), far above insiders' ~$163-167 buy price; consider only on a pullback toward $178",
+        "idea": "Only insider cluster this month: 2 insiders bought ~$694K",
+        "trigger": "Watch only: $191, far above insiders' ~$163-167 buys; consider on a pullback toward $178",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
-        "idea": "Borr Drilling: a director bought ~$2.1M of stock (filed Nov 30); analyst upgrade (Fearnley) last week",
-        "trigger": "Already up ~35% in 7 trading days to $4.33 — don't chase; consider a small position on a pullback toward ~$3.80-3.90",
+        "idea": "Director bought ~$2.1M; analyst upgrade",
+        "trigger": "Up again to $4.40, don't chase; consider a small position on a pullback toward ~$3.80-3.90",
         "added": "2026-11-30"
       }
     ],
@@ -101,7 +112,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 660.44,
+      "lastPrice": 667.29,
       "exitReason": null,
       "stopPrice": 632,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 placed each morning run."
@@ -129,7 +140,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 490.57,
+      "lastPrice": 487.25,
       "exitReason": null,
       "stopPrice": 468,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $468 placed each morning run."
@@ -157,7 +168,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 366.92,
+      "lastPrice": 366.69,
       "exitReason": null,
       "stopPrice": 338,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $338 placed each morning run."
@@ -185,10 +196,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 698.13,
+      "lastPrice": 697.01,
       "exitReason": null,
       "stopPrice": 600,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $600 placed each morning run. Earnings Dec 17 — decide before then whether to hold through it."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss placed each morning run. Plan: raise it from $600 to ~$650 on Dec 1 to lock in part of the rebound. Earnings Dec 17: decide before then whether to hold through it."
     }
   ],
   "log": [
@@ -203,6 +214,10 @@
     {
       "t": "2026-11-30T17:46:00Z",
       "text": "Midday check: account $1,001.59 (+0.16%) vs S&P +0.55% since start. No trades: positions are only a few hours old and their reasons still hold, no new fund filings, and the only notable new insider buy (Borr Drilling, $2.1M) comes after a 35% run-up, so it went on the watchlist instead."
+    },
+    {
+      "t": "2026-11-30T20:45:00Z",
+      "text": "Close check: account $1,002.51 (+0.25%) vs S&P +0.73% since start. No trades: no new filings, insider clusters or news, and every position's reason still holds. Day-only stops expire at the close and can't be made GTC on fractional shares, so they'll be re-placed (Micron's raised to ~$650) at tomorrow's 9:41am run."
     }
   ]
 }
