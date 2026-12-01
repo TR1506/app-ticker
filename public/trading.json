@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-01T14:50:00Z",
+  "updatedAt": "2026-12-01T17:46:00Z",
   "snapshot": {
-    "equity": 999.51,
-    "cash": 250.03
+    "equity": 1005.04,
+    "cash": 342.15
   },
   "benchmark": {
     "symbol": "SPY",
@@ -37,67 +37,67 @@
       "t": "2026-12-01T14:50:00Z",
       "equity": 999.51,
       "spy": 735.55
+    },
+    {
+      "t": "2026-12-01T17:46:00Z",
+      "equity": 1005.04,
+      "spy": 738.59
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-01T14:50:00Z",
-    "marketView": "S&P up another ~0.5% at the open (SPY $735.55) and chips keep bouncing (SMH +1.7%, TSMC joined NVIDIA's $500B US AI build-out). Microsoft is the weak spot, -1.5% today with no news. No new filings from concentrated funds. DAY stops are back on all four positions for today.",
+    "updatedAt": "2026-12-01T17:46:00Z",
+    "marketView": "Market up again (SPY +0.9% to $738.6, Nasdaq +1.5%) led by chips (SMH +3.7%); software is the laggard, so Microsoft was cut and the money rotated into TSMC. Still no new concentrated-fund filings. Holding ~$342 cash (34%) for the next good setup rather than piling more into chips, which are now ~50% of the account.",
     "watchlist": [
       {
         "symbol": "MU",
         "idea": "Higher-risk chip rebound; AI memory sold out for next year",
-        "trigger": "Up ~3% ($695 vs $675 entry); DAY stop raised to $650. Earnings Dec 17 after close: consider trimming beforehand if up a lot",
+        "trigger": "$720 (+6.7%); DAY stop raised to $680 (breakeven). Earnings Dec 17 after close: trim before then if up a lot",
         "added": "2026-11-29"
       },
       {
         "symbol": "TSM",
         "idea": "Chip leader bouncing off the selloff",
-        "trigger": "$369.5, stop $338; add if it holds above $360 for a few days (2 of ~3 so far)",
+        "trigger": "Added $100 at $377 (avg $370.5); DAY stop $350. Next: raise stop toward $360 if it holds above $380",
+        "added": "2026-11-29"
+      },
+      {
+        "symbol": "MA",
+        "idea": "Steady compounder",
+        "trigger": "$662, flat; stop $632. No news from UBS conference yet; if it keeps lagging the market for several more days, consider swapping it for a stronger idea",
         "added": "2026-11-29"
       },
       {
         "symbol": "MSFT",
-        "idea": "Laggard of the group (-1.4% from entry at $487)",
-        "trigger": "Stop at $468. Down ~3% from entry ($480) and lagging a rising market 2 days running with no news; if it's still weak at midday/close, consider cutting and moving the money into a stronger idea",
-        "added": "2026-11-30"
-      },
-      {
-        "symbol": "MA",
-        "idea": "Steady compounder; UBS conference Dec 1",
-        "trigger": "Stop at $632; Guggenheim target $795; UBS conference today: add on a strong reaction",
-        "added": "2026-11-29"
+        "idea": "Sold today at $474.78 after lagging",
+        "trigger": "Only reconsider if it reclaims ~$495 (its Nov 30 level) with the market",
+        "added": "2026-12-01"
       },
       {
         "symbol": "BTC/USD",
         "idea": "Crypto weaker than stocks",
-        "trigger": "$60.5K, still below ~$61K; consider a small position only once it holds above $61K",
+        "trigger": "Consider a small position only once it holds above $61K",
         "added": "2026-11-29"
       },
       {
         "symbol": "IESC",
-        "idea": "Only insider cluster this month: 2 insiders bought ~$694K",
-        "trigger": "Watch only: now $198, even further above insiders' ~$163-167 buys; consider on a pullback toward $178",
+        "idea": "Insider cluster: 2 insiders bought ~$694K at ~$163-167",
+        "trigger": "Watch only: now $202 and still climbing; consider on a pullback toward $178-185",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "Still $4.40, don't chase; consider a small position on a pullback toward ~$3.80-3.90",
+        "trigger": "$4.35; consider a small position on a pullback toward ~$3.80-3.90",
         "added": "2026-11-30"
       },
       {
         "symbol": "SRTA",
-        "idea": "New insider cluster: both co-CEOs and a director bought ~$148K at $4.70-4.79 (Nov 27-30)",
-        "trigger": "Small, thinly traded stock at $4.99; only consider a small position near the insiders' ~$4.75 price, and only after checking the business/news",
+        "idea": "Insider cluster: both co-CEOs and a director bought ~$148K at $4.70-4.79",
+        "trigger": "Jumped to $5.17 (+8%) today; don't chase. Only consider near ~$4.80, after checking the business",
         "added": "2026-12-01"
       }
     ],
-    "upcoming": [
-      {
-        "date": "2026-12-01",
-        "event": "Mastercard presents at the UBS tech conference (MA)"
-      }
-    ]
+    "upcoming": []
   },
   "trades": [
     {
@@ -123,7 +123,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 665.05,
+      "lastPrice": 662.3,
       "exitReason": null,
       "stopPrice": 632,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 placed each morning run."
@@ -133,9 +133,9 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "assetClass": "stock",
-      "status": "open",
+      "status": "closed",
       "openedAt": "2026-11-30T14:30:00.894Z",
-      "closedAt": null,
+      "closedAt": "2026-12-01T17:44:22.483Z",
       "thesis": "Citadel, Two Sigma and Point72 all added; it's a top position for Two Sigma and Point72. About 10% below its October high after the November market drop.",
       "signals": [
         "13F: 3 funds added Q3 2026",
@@ -148,12 +148,19 @@
           "qty": 0.404625096,
           "price": 494.26,
           "reason": "Initial buy at Monday's open"
+        },
+        {
+          "t": "2026-12-01T17:44:22.483Z",
+          "side": "sell",
+          "qty": 0.404625096,
+          "price": 474.776,
+          "reason": "Cut: lagging a rising market 3 days in a row"
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 479.81,
-      "exitReason": null,
-      "stopPrice": 468,
+      "lastPrice": 474.78,
+      "exitReason": "Thesis broke: fell ~4% while the S&P and Nasdaq rose for three straight days, with no news to explain it. Lost ~$7.88 (-3.9%); money moved into the stronger chip trade (TSM).",
+      "stopPrice": null,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $468 placed each morning run."
     },
     {
@@ -176,13 +183,20 @@
           "qty": 0.409808743,
           "price": 366.0,
           "reason": "Initial buy at Monday's open"
+        },
+        {
+          "t": "2026-12-01T17:44:22.711Z",
+          "side": "buy",
+          "qty": 0.264951376,
+          "price": 377.39,
+          "reason": "Add: held above $360 for 3 days and chips leading the market (SMH +3.7% today)"
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 369.53,
+      "lastPrice": 377.46,
       "exitReason": null,
-      "stopPrice": 338,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $338 placed each morning run."
+      "stopPrice": 350,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss placed each morning run. Added ~$100 on Dec 1 (avg cost now ~$370.47, 0.6748 sh); stop raised to $350 (below the add day's $368 low)."
     },
     {
       "id": "2026-11-30-MU",
@@ -207,10 +221,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 695.44,
+      "lastPrice": 719.68,
       "exitReason": null,
-      "stopPrice": 650,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss placed each morning run. Stop raised from $600 to $650 on Dec 1 to lock in part of the rebound. Earnings Dec 17 (after close): decide before then whether to hold through it."
+      "stopPrice": 680,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss placed each morning run. Stop raised $600 \u2192 $650 \u2192 $680 (just above the $675 entry) on Dec 1 after a +6.7% gain. Earnings Dec 17 (after close): decide before then whether to hold through it."
     }
   ],
   "log": [
@@ -233,6 +247,10 @@
     {
       "t": "2026-12-01T14:50:00Z",
       "text": "Morning check: account $999.51 (-0.05%) vs S&P +0.94% since start. Re-placed day-only stop-losses on all four positions, raising Micron's to $650 to lock in part of its gain. No trades: no new filings from the concentrated funds, and the new insider buys are tiny companies (Loop at $0.17, Strata Critical Medical), so Strata just went on the watchlist. Microsoft is lagging and is on notice."
+    },
+    {
+      "t": "2026-12-01T17:46:00Z",
+      "text": "Midday check: account $1,005.04 (+0.5%) vs S&P +1.3% since start. Sold Microsoft (-3.9%, ~$7.88 loss) because it kept falling while the market rose for three days with no news, and put $100 into TSMC, which met its 'holds above $360' trigger as chips lead. Raised Micron's stop to $680 (breakeven) and reset TSMC's stop to $350 for the larger position; no other trades since there were no new fund filings and the insider-buy stocks already jumped."
     }
   ]
 }
