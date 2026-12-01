@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-11-30T20:45:00Z",
+  "updatedAt": "2026-12-01T14:50:00Z",
   "snapshot": {
-    "equity": 1002.51,
-    "cash": 250.04
+    "equity": 999.51,
+    "cash": 250.03
   },
   "benchmark": {
     "symbol": "SPY",
@@ -32,53 +32,64 @@
       "t": "2026-11-30T20:45:00Z",
       "equity": 1002.51,
       "spy": 734.18
+    },
+    {
+      "t": "2026-12-01T14:50:00Z",
+      "equity": 999.51,
+      "spy": 735.55
     }
   ],
   "plan": {
-    "updatedAt": "2026-11-30T20:45:00Z",
-    "marketView": "S&P closed day one up ~0.7% (SPY $734). Chips led (Micron +8%, TSMC +4%), Microsoft slipped 1%, Mastercard flat. No new fund filings, insider clusters or news on holdings, so holding all four overnight with ~25% cash. Fractional positions can't have overnight stops, so the 9:41am run must re-place DAY stops first thing.",
+    "updatedAt": "2026-12-01T14:50:00Z",
+    "marketView": "S&P up another ~0.5% at the open (SPY $735.55) and chips keep bouncing (SMH +1.7%, TSMC joined NVIDIA's $500B US AI build-out). Microsoft is the weak spot, -1.5% today with no news. No new filings from concentrated funds. DAY stops are back on all four positions for today.",
     "watchlist": [
       {
         "symbol": "MU",
         "idea": "Higher-risk chip rebound; AI memory sold out for next year",
-        "trigger": "Up ~3% from entry ($697 vs $675). Raise DAY stop to ~$650 at the Dec 1 open. Earnings Dec 17: consider trimming beforehand if up a lot",
+        "trigger": "Up ~3% ($695 vs $675 entry); DAY stop raised to $650. Earnings Dec 17 after close: consider trimming beforehand if up a lot",
         "added": "2026-11-29"
       },
       {
         "symbol": "TSM",
         "idea": "Chip leader bouncing off the selloff",
-        "trigger": "Stop at $338; add if it holds above $360 for a few days",
+        "trigger": "$369.5, stop $338; add if it holds above $360 for a few days (2 of ~3 so far)",
         "added": "2026-11-29"
       },
       {
         "symbol": "MSFT",
         "idea": "Laggard of the group (-1.4% from entry at $487)",
-        "trigger": "Stop at $468; reconsider the position if it keeps lagging while the market rises",
+        "trigger": "Stop at $468. Down ~3% from entry ($480) and lagging a rising market 2 days running with no news; if it's still weak at midday/close, consider cutting and moving the money into a stronger idea",
         "added": "2026-11-30"
       },
       {
         "symbol": "MA",
         "idea": "Steady compounder; UBS conference Dec 1",
-        "trigger": "Stop at $632; add on a strong conference reaction",
+        "trigger": "Stop at $632; Guggenheim target $795; UBS conference today: add on a strong reaction",
         "added": "2026-11-29"
       },
       {
         "symbol": "BTC/USD",
         "idea": "Crypto weaker than stocks",
-        "trigger": "Consider a small position only once it holds above ~$61K",
+        "trigger": "$60.5K, still below ~$61K; consider a small position only once it holds above $61K",
         "added": "2026-11-29"
       },
       {
         "symbol": "IESC",
         "idea": "Only insider cluster this month: 2 insiders bought ~$694K",
-        "trigger": "Watch only: $191, far above insiders' ~$163-167 buys; consider on a pullback toward $178",
+        "trigger": "Watch only: now $198, even further above insiders' ~$163-167 buys; consider on a pullback toward $178",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "Up again to $4.40, don't chase; consider a small position on a pullback toward ~$3.80-3.90",
+        "trigger": "Still $4.40, don't chase; consider a small position on a pullback toward ~$3.80-3.90",
         "added": "2026-11-30"
+      },
+      {
+        "symbol": "SRTA",
+        "idea": "New insider cluster: both co-CEOs and a director bought ~$148K at $4.70-4.79 (Nov 27-30)",
+        "trigger": "Small, thinly traded stock at $4.99; only consider a small position near the insiders' ~$4.75 price, and only after checking the business/news",
+        "added": "2026-12-01"
       }
     ],
     "upcoming": [
@@ -112,7 +123,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 667.29,
+      "lastPrice": 665.05,
       "exitReason": null,
       "stopPrice": 632,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 placed each morning run."
@@ -140,7 +151,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 487.25,
+      "lastPrice": 479.81,
       "exitReason": null,
       "stopPrice": 468,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $468 placed each morning run."
@@ -168,7 +179,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 366.69,
+      "lastPrice": 369.53,
       "exitReason": null,
       "stopPrice": 338,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $338 placed each morning run."
@@ -196,10 +207,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 697.01,
+      "lastPrice": 695.44,
       "exitReason": null,
-      "stopPrice": 600,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss placed each morning run. Plan: raise it from $600 to ~$650 on Dec 1 to lock in part of the rebound. Earnings Dec 17: decide before then whether to hold through it."
+      "stopPrice": 650,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss placed each morning run. Stop raised from $600 to $650 on Dec 1 to lock in part of the rebound. Earnings Dec 17 (after close): decide before then whether to hold through it."
     }
   ],
   "log": [
@@ -218,6 +229,10 @@
     {
       "t": "2026-11-30T20:45:00Z",
       "text": "Close check: account $1,002.51 (+0.25%) vs S&P +0.73% since start. No trades: no new filings, insider clusters or news, and every position's reason still holds. Day-only stops expire at the close and can't be made GTC on fractional shares, so they'll be re-placed (Micron's raised to ~$650) at tomorrow's 9:41am run."
+    },
+    {
+      "t": "2026-12-01T14:50:00Z",
+      "text": "Morning check: account $999.51 (-0.05%) vs S&P +0.94% since start. Re-placed day-only stop-losses on all four positions, raising Micron's to $650 to lock in part of its gain. No trades: no new filings from the concentrated funds, and the new insider buys are tiny companies (Loop at $0.17, Strata Critical Medical), so Strata just went on the watchlist. Microsoft is lagging and is on notice."
     }
   ]
 }
