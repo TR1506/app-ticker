@@ -2,9 +2,9 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-02T17:45:00Z",
+  "updatedAt": "2026-12-02T20:44:00Z",
   "snapshot": {
-    "equity": 1010.78,
+    "equity": 1008.58,
     "cash": 265.89
   },
   "benchmark": {
@@ -57,28 +57,33 @@
       "t": "2026-12-02T17:45:00Z",
       "equity": 1010.78,
       "spy": 740.56
+    },
+    {
+      "t": "2026-12-02T20:44:00Z",
+      "equity": 1008.58,
+      "spy": 740.2
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-02T17:45:00Z",
-    "marketView": "Steady midday: SPY up ~0.2% at $740.6 while chips are soft (SMH -1.6%), though Micron is green at $737 on its 'memory tight through 2028' comments. Account is +1.1% vs S&P +1.6% since start. Added a small insider-backed Brookdale position; ~26% cash left for pullback entries.",
+    "updatedAt": "2026-12-02T20:44:00Z",
+    "marketView": "Quiet close: SPY ~$740 (+1.6% since start) while the account is +0.9%, slightly behind. Chips were mixed (MU -0.5%, TSM -1.3%) and MA is up ~2% on its buyback and dividend news. No new fund filings, insider clusters or triggers, so I'm holding all positions overnight; ~26% cash stays in reserve for pullback entries.",
     "watchlist": [
       {
         "symbol": "MU",
         "idea": "AI memory sold out for next year",
-        "trigger": "Stop $700 (day order, re-place each morning). Raise to ~$720 if it holds above $750. Earnings Dec 17 after close: trim before then if up a lot",
+        "trigger": "Day stop $700 (re-place each morning). Raise to ~$720 if it holds above $750. Earnings Dec 17 after close: trim before then if up a lot, or exit if the thesis is intact but the risk is too big",
         "added": "2026-11-29"
       },
       {
         "symbol": "TSM",
         "idea": "Chip leader bouncing off the selloff",
-        "trigger": "Stop $350 (day order, re-place each morning). Raise to ~$360 if it holds above $380",
+        "trigger": "Day stop $350 (re-place each morning). Raise to ~$360 if it holds above $380",
         "added": "2026-11-29"
       },
       {
         "symbol": "MA",
         "idea": "Steady compounder; $16B buyback and 15% dividend raise",
-        "trigger": "Stop $632 (day order). Raise to ~$650 if it holds above $680",
+        "trigger": "Day stop $632 (re-place each morning). Raise to ~$650 if it holds above $680 (now $675)",
         "added": "2026-11-29"
       },
       {
@@ -89,14 +94,14 @@
       },
       {
         "symbol": "APLD",
-        "idea": "Insider cluster: President bought $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile, down from $31)",
-        "trigger": "$15.72 now, already +20% above insider price; consider a small position on a pullback toward ~$13.50-14",
+        "idea": "Insider cluster: President bought $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile)",
+        "trigger": "$15.67 now; consider a small position on a pullback toward ~$13.50-14",
         "added": "2026-12-02"
       },
       {
         "symbol": "MSFT",
         "idea": "Sold Dec 1 at $474.78 after lagging",
-        "trigger": "Only reconsider if it reclaims ~$495 with the market (trading ~$475 now)",
+        "trigger": "Only reconsider if it reclaims ~$495 with the market",
         "added": "2026-12-01"
       },
       {
@@ -108,13 +113,13 @@
       {
         "symbol": "IESC",
         "idea": "Insider cluster: 2 insiders bought ~$694K at ~$163-167",
-        "trigger": "Watch only: $207 now; consider on a pullback toward $178-185",
+        "trigger": "Watch only: $205 now; consider on a pullback toward $178-185",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "$4.43 now; consider a small position on a pullback toward ~$3.80-3.90",
+        "trigger": "$4.42 now; consider a small position on a pullback toward ~$3.80-3.90",
         "added": "2026-11-30"
       }
     ],
@@ -144,10 +149,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 674.41,
+      "lastPrice": 675.1,
       "exitReason": null,
       "stopPrice": 632,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 re-placed each morning (Dec 2 order placed 9:41am after the Dec 1 day stop expired)."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 expires at the close and is re-placed at the 9:41am run. Up ~1.3% on the buyback and dividend news."
     },
     {
       "id": "2026-11-30-MSFT",
@@ -214,10 +219,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 373.2,
+      "lastPrice": 373.4,
       "exitReason": null,
       "stopPrice": 350,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $350 re-placed Dec 2 at 9:41am. Avg cost ~$370.47, 0.6748 sh."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $350 expires at the close and is re-placed at the 9:41am run. Avg cost ~$370.47, 0.6748 sh."
     },
     {
       "id": "2026-11-30-MU",
@@ -242,10 +247,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 736.88,
+      "lastPrice": 728.2,
       "exitReason": null,
       "stopPrice": 700,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss raised to $700 at the Dec 2 midday run (locks in ~+3.7%) after it held above $730. Earnings Dec 17 (after close): decide before then whether to hold through it."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $700 expires at the close and is re-placed at the 9:41am run. Earnings Dec 17 (after close): decide before then whether to hold through it."
     },
     {
       "id": "2026-12-02-BKD",
@@ -271,9 +276,9 @@
       ],
       "pendingOrders": [],
       "stopPrice": 8.45,
-      "lastPrice": 9.53,
+      "lastPrice": 9.48,
       "exitReason": null,
-      "notes": "8 whole shares, GTC stop-loss at $8.45 (just below the Nov low of $8.51); risk ~$9."
+      "notes": "8 whole shares, GTC stop-loss at $8.45 (just below the Nov low of $8.51) resting at the broker; risk ~$9. Stock ~$9.48, slightly up on the day."
     }
   ],
   "log": [
@@ -312,6 +317,10 @@
     {
       "t": "2026-12-02T17:45:00Z",
       "text": "Midday check: account $1,010.78 (+1.1%) vs S&P +1.6% since start. Bought 8 shares of Brookdale Senior Living ($9.53) because its CEO and a director just bought ~$556K at about $9.15, with a GTC stop at $8.45 (risking ~$9). Raised Micron's stop to $700 since it held above $730; no Berkshire/activist filings are new, and Applied Digital's insider cluster went on the watchlist because the stock is already 20% above where insiders bought. Dropped Strata from the watchlist (too small and illiquid)."
+    },
+    {
+      "t": "2026-12-02T20:44:00Z",
+      "text": "Close check (3:41pm ET): account $1,008.58 (+0.9%) vs S&P +1.6% since start (SPY $740.20). No trades: no new concentrated-fund filings or insider clusters since midday, no new news on the holdings that changes the thesis, and no watchlist trigger was hit (APLD $15.67 and BORR $4.42 are still above their pullback zones). MA, MU and TSM keep day stops at $632, $700 and $350 that expire at the close, to be re-placed at 9:41am; BKD keeps its GTC stop at $8.45. Micron's earnings are Dec 17, and I'll decide before then whether to hold through them."
     }
   ]
 }
