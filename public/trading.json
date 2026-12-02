@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-02T14:45:00Z",
+  "updatedAt": "2026-12-02T17:45:00Z",
   "snapshot": {
-    "equity": 1006.14,
-    "cash": 342.13
+    "equity": 1010.78,
+    "cash": 265.89
   },
   "benchmark": {
     "symbol": "SPY",
@@ -52,16 +52,21 @@
       "t": "2026-12-02T14:45:00Z",
       "equity": 1006.14,
       "spy": 737.74
+    },
+    {
+      "t": "2026-12-02T17:45:00Z",
+      "equity": 1010.78,
+      "spy": 740.56
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-02T14:45:00Z",
-    "marketView": "Quiet, slightly weak open: SPY flat at $737.7 and chips down about 1.5% (MU $721, TSMC $372) after a strong run. Micron still has the memory-tight-through-2028 story. Holding all three positions with DAY stops re-placed; cash is ~34%, and no new trades are needed today.",
+    "updatedAt": "2026-12-02T17:45:00Z",
+    "marketView": "Steady midday: SPY up ~0.2% at $740.6 while chips are soft (SMH -1.6%), though Micron is green at $737 on its 'memory tight through 2028' comments. Account is +1.1% vs S&P +1.6% since start. Added a small insider-backed Brookdale position; ~26% cash left for pullback entries.",
     "watchlist": [
       {
         "symbol": "MU",
-        "idea": "Higher-risk chip rebound; AI memory sold out for next year",
-        "trigger": "Stop $680 (day order, re-place each morning). Raise to ~$700 if it holds above $730. Earnings Dec 17 after close: trim before then if up a lot",
+        "idea": "AI memory sold out for next year",
+        "trigger": "Stop $700 (day order, re-place each morning). Raise to ~$720 if it holds above $750. Earnings Dec 17 after close: trim before then if up a lot",
         "added": "2026-11-29"
       },
       {
@@ -72,14 +77,26 @@
       },
       {
         "symbol": "MA",
-        "idea": "Steady compounder; $16B buyback and 15% dividend raise announced Dec 1",
-        "trigger": "Stop $632 (day order). Up about 2% today near $675; if it keeps lagging, swap into a stronger idea",
+        "idea": "Steady compounder; $16B buyback and 15% dividend raise",
+        "trigger": "Stop $632 (day order). Raise to ~$650 if it holds above $680",
         "added": "2026-11-29"
+      },
+      {
+        "symbol": "BKD",
+        "idea": "CEO + director bought ~$556K at ~$9.1-9.2",
+        "trigger": "GTC stop $8.45 resting. Raise to ~$9.00 if it closes above $10.30",
+        "added": "2026-12-02"
+      },
+      {
+        "symbol": "APLD",
+        "idea": "Insider cluster: President bought $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile, down from $31)",
+        "trigger": "$15.72 now, already +20% above insider price; consider a small position on a pullback toward ~$13.50-14",
+        "added": "2026-12-02"
       },
       {
         "symbol": "MSFT",
         "idea": "Sold Dec 1 at $474.78 after lagging",
-        "trigger": "Only reconsider if it reclaims ~$495 with the market (trading ~$469 now)",
+        "trigger": "Only reconsider if it reclaims ~$495 with the market (trading ~$475 now)",
         "added": "2026-12-01"
       },
       {
@@ -91,20 +108,14 @@
       {
         "symbol": "IESC",
         "idea": "Insider cluster: 2 insiders bought ~$694K at ~$163-167",
-        "trigger": "Watch only: $203 now; consider on a pullback toward $178-185",
+        "trigger": "Watch only: $207 now; consider on a pullback toward $178-185",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "$4.36 now; consider a small position on a pullback toward ~$3.80-3.90",
+        "trigger": "$4.43 now; consider a small position on a pullback toward ~$3.80-3.90",
         "added": "2026-11-30"
-      },
-      {
-        "symbol": "SRTA",
-        "idea": "Insider cluster: co-CEOs and a director bought ~$148K at $4.70-4.79",
-        "trigger": "$5.25 now; only consider near ~$4.80, after checking the business",
-        "added": "2026-12-01"
       }
     ],
     "upcoming": []
@@ -133,7 +144,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 674.89,
+      "lastPrice": 674.41,
       "exitReason": null,
       "stopPrice": 632,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $632 re-placed each morning (Dec 2 order placed 9:41am after the Dec 1 day stop expired)."
@@ -203,7 +214,7 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 372.46,
+      "lastPrice": 373.2,
       "exitReason": null,
       "stopPrice": 350,
       "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $350 re-placed Dec 2 at 9:41am. Avg cost ~$370.47, 0.6748 sh."
@@ -231,10 +242,38 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 721.05,
+      "lastPrice": 736.88,
       "exitReason": null,
-      "stopPrice": 680,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $680 re-placed Dec 2 at 9:41am (Dec 1 stop expired). Earnings Dec 17 (after close): decide before then whether to hold through it."
+      "stopPrice": 700,
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss raised to $700 at the Dec 2 midday run (locks in ~+3.7%) after it held above $730. Earnings Dec 17 (after close): decide before then whether to hold through it."
+    },
+    {
+      "id": "2026-12-02-BKD",
+      "symbol": "BKD",
+      "name": "Brookdale Senior Living",
+      "assetClass": "stock",
+      "status": "open",
+      "openedAt": "2026-12-02T17:44:37.759Z",
+      "closedAt": null,
+      "thesis": "CEO and a director bought ~$556K of stock on Dec 1 at $9.10-9.22, after a slide from $14 to ~$9. The stock has been basing around $9 for 3 weeks; aging population is a long-term tailwind for senior living. Small speculative position bought within ~4% of the insiders' price.",
+      "signals": [
+        "Insider cluster: CEO + director bought ~$556K at ~$9.1-9.2",
+        "Basing near $9 after 35% drop"
+      ],
+      "fills": [
+        {
+          "t": "2026-12-02T17:44:37.759Z",
+          "side": "buy",
+          "qty": 8,
+          "price": 9.53,
+          "reason": "Insider cluster buy near the insiders' price; whole shares so a GTC stop can rest at the broker"
+        }
+      ],
+      "pendingOrders": [],
+      "stopPrice": 8.45,
+      "lastPrice": 9.53,
+      "exitReason": null,
+      "notes": "8 whole shares, GTC stop-loss at $8.45 (just below the Nov low of $8.51); risk ~$9."
     }
   ],
   "log": [
@@ -269,6 +308,10 @@
     {
       "t": "2026-12-02T14:45:00Z",
       "text": "Morning check: account $1,006.14 (+0.6%) vs S&P +1.2% since start. Day-only stops from Dec 1 had expired, so the three holdings were unprotected; re-placed DAY stops at MA $632, MU $680 and TSM $350. No trades: MU and TSM are each down about 1.5% but well above their stops, MA is up about 2% on its buyback news, and the new insider cluster (EONR, ~$98K from 2 insiders) is too small to act on. No watchlist trigger was hit."
+    },
+    {
+      "t": "2026-12-02T17:45:00Z",
+      "text": "Midday check: account $1,010.78 (+1.1%) vs S&P +1.6% since start. Bought 8 shares of Brookdale Senior Living ($9.53) because its CEO and a director just bought ~$556K at about $9.15, with a GTC stop at $8.45 (risking ~$9). Raised Micron's stop to $700 since it held above $730; no Berkshire/activist filings are new, and Applied Digital's insider cluster went on the watchlist because the stock is already 20% above where insiders bought. Dropped Strata from the watchlist (too small and illiquid)."
     }
   ]
 }
