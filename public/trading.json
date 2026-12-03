@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-03T14:42:00Z",
+  "updatedAt": "2026-12-03T17:20:00Z",
   "snapshot": {
     "equity": 1009.64,
-    "cash": 265.88
+    "cash": 167.8
   },
   "benchmark": {
     "symbol": "SPY",
@@ -70,9 +70,15 @@
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-03T14:42:00Z",
+    "updatedAt": "2026-12-03T17:20:00Z",
     "marketView": "Calm open: SPY ~$735 (+0.9% since start) and the account is +0.9%, about even. MU jumped ~4.6% on a Goldman upgrade to Buy and the CEO's tight-supply comments, so I raised its stop to $720. MA is down ~2% after a 1.5% fall on no news and is still above its $632 stop. TSM is steady near $375. Still ~26% cash, no new triggers hit, so I'm holding.",
     "watchlist": [
+      {
+        "symbol": "GPRE",
+        "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; bought 8 shares at $12.26",
+        "trigger": "GTC stop $10.90 resting. Raise to ~$11.70 if it closes above $13.50",
+        "added": "2026-12-03"
+      },
       {
         "symbol": "MU",
         "idea": "AI memory sold out for next year; Goldman upgrade to Buy today",
@@ -284,6 +290,35 @@
       "lastPrice": 9.49,
       "exitReason": null,
       "notes": "8 whole shares, GTC stop-loss at $8.45 (just below the Nov low of $8.51) resting at the broker; risk ~$9. Stock ~$9.49, about flat on the day."
+    },
+    {
+      "id": "2026-12-03-GPRE",
+      "symbol": "GPRE",
+      "name": "Green Plains",
+      "assetClass": "stock",
+      "direction": "long",
+      "status": "open",
+      "openedAt": "2026-12-03T17:19:43.323Z",
+      "closedAt": null,
+      "thesis": "Five insiders (CEO, CFO, SVP Trading and 2 directors) bought ~$347K of stock on Dec 2 at ~$11.66-11.74, the largest insider cluster in the feed. Company also started a strategic review of its Fluid Quip unit (possible sale) on Nov 30. Small, volatile ethanol producer, so kept to a small position.",
+      "signals": [
+        "5 insiders bought ~$347K (Dec 2)",
+        "Strategic review of Fluid Quip unit"
+      ],
+      "fills": [
+        {
+          "t": "2026-12-03T17:19:43.323Z",
+          "side": "buy",
+          "qty": 8,
+          "price": 12.26,
+          "reason": "Initial buy on insider cluster (placed manually at user's request)"
+        }
+      ],
+      "pendingOrders": [],
+      "stopPrice": 10.9,
+      "lastPrice": 12.26,
+      "exitReason": null,
+      "notes": "8 whole shares, so a GTC stop at $10.90 is resting at Alpaca (~$11 max loss). Consider raising to ~$11.70 (insiders' price) if it closes above $13.50."
     }
   ],
   "log": [
@@ -330,6 +365,10 @@
     {
       "t": "2026-12-03T14:42:00Z",
       "text": "Open check (9:42am ET): account $1,009.64 (+0.9%) vs S&P +0.9% since start (SPY $735.44). No overnight fills. Re-placed day stops that expired at yesterday's close: MA $632, MU raised to $720 (Goldman upgraded Micron to Buy and it's up ~4.6% today), TSM $350. No trades: no watchlist trigger was hit (MA is below its $680 raise zone, TSM is under $380, APLD and BORR are above their pullback zones), and no new concentrated-fund filings or insider clusters beyond ones already reviewed. BKD keeps its GTC stop at $8.45."
+    },
+    {
+      "t": "2026-12-03T17:20:00Z",
+      "text": "Bought 8 shares of Green Plains (GPRE) at $12.26 (~$98) at the user's request, after 5 insiders including the CEO and CFO bought ~$347K at ~$11.70 on Dec 2. Placed a GTC stop at $10.90, risking about $11. Other watchlist names (APLD, IESC, BORR, MSFT) are still away from their triggers."
     }
   ]
 }
