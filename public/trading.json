@@ -2,9 +2,9 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-04T17:46:00Z",
+  "updatedAt": "2026-12-04T20:46:00Z",
   "snapshot": {
-    "equity": 998.26,
+    "equity": 996.48,
     "cash": 167.79
   },
   "benchmark": {
@@ -82,64 +82,69 @@
       "t": "2026-12-04T17:46:00Z",
       "equity": 998.26,
       "spy": 730.1
+    },
+    {
+      "t": "2026-12-04T20:46:00Z",
+      "equity": 996.48,
+      "spy": 727.23
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-04T17:46:00Z",
-    "marketView": "Market slipping further midday (SPY -1.2% to $730, SMH -5.5%) as the chip selloff continues; MU (~$725) and TSM (~$360) are holding just above this morning's lows. Account $998 (-0.2%) vs SPY -0.8% since start. Holding everything with day stops in place; no new buys while chips are falling and the market is weak.",
+    "updatedAt": "2026-12-04T20:46:00Z",
+    "marketView": "Chip selloff went on all day (SMH -6.2% to $440, SPY -1.6% to $727). MU ($729, +8% vs. entry) and TSM ($357, -3.5%) closed off their lows and above their stops. Account $996 (-0.4%) vs. SPY -1.6% since start. Holding into the weekend with no new buys; Monday: re-place day stops, and cut TSM if chips keep sliding and it breaks $345.",
     "watchlist": [
       {
         "symbol": "MU",
         "idea": "AI memory sold out for next year; Goldman upgrade; +7% vs entry after Dec 4 chip gap-down",
-        "trigger": "Day stop $655 (re-place each morning). Earnings Dec 17 after close: decide by Dec 16 whether to trim before the report (it can move 10-20%)",
+        "trigger": "Re-place day stop $655 Monday 9:41am. Earnings Dec 17 after close: decide by Dec 16 whether to trim before the report (it can move 10-20%). Now $729",
         "added": "2026-11-29"
       },
       {
         "symbol": "TSM",
         "idea": "Chip leader bouncing off the selloff; ~flat vs. entry",
-        "trigger": "Day stop $345 (re-place each morning). Cut if chips keep sliding and it loses $345; raise to ~$360 if it holds above $380 (now $359.5)",
+        "trigger": "Re-place day stop $345 Monday 9:41am. Cut if chips keep sliding and it loses $345; raise to ~$360 if it holds above $380 (now $357)",
         "added": "2026-11-29"
       },
       {
         "symbol": "MA",
         "idea": "Steady compounder; $16B buyback and 15% dividend raise; ~flat vs. entry",
-        "trigger": "Day stop $642 (re-place each morning). Raise to ~$650 if it holds above $680 (now $668)",
+        "trigger": "Re-place day stop $642 Monday 9:41am. Raise to ~$650 if it holds above $680 (now $666)",
         "added": "2026-11-29"
       },
       {
         "symbol": "GPRE",
         "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; bought 8 shares at $12.26",
-        "trigger": "GTC stop $10.90 resting. Raise to ~$11.70 if it closes above $13.50 (now $12.50)",
+        "trigger": "GTC stop $10.90 resting. Raise to ~$11.70 if it closes above $13.50 (now $12.47)",
         "added": "2026-12-03"
       },
       {
         "symbol": "BKD",
         "idea": "CEO + director bought ~$556K at ~$9.1-9.2",
-        "trigger": "GTC stop $8.45 resting. Raise to ~$9.00 if it closes above $10.30 (now $9.51)",
+        "trigger": "GTC stop $8.45 resting. Raise to ~$9.00 if it closes above $10.30 (now $9.52)",
         "added": "2026-12-02"
       },
       {
         "symbol": "APLD",
         "idea": "Insider cluster: President bought $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile). Another $1.24M cluster reported Dec 1",
-        "trigger": "$14.74 now (down 9% today); consider a small position on a pullback toward ~$13.50-14 if the chip/AI selloff calms",
+        "trigger": "$14.49 now (-10% today, sliding with AI stocks); consider a small position near ~$13.50-14 once the chip/AI selloff stops (e.g. a green day for SMH)",
         "added": "2026-12-02"
       },
       {
         "symbol": "IESC",
         "idea": "Insider cluster: 2 insiders bought ~$694K at ~$163-167",
-        "trigger": "Watch only: $195 now; consider on a pullback toward $178-185",
+        "trigger": "Watch only: $194 now (-4.5% today); consider on a pullback toward $178-185",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "$4.63 now; consider a small position on a pullback toward ~$3.80-3.90",
+        "trigger": "$4.62 now; consider a small position on a pullback toward ~$3.80-3.90",
         "added": "2026-11-30"
       },
       {
         "symbol": "MSFT",
         "idea": "Sold Dec 1 at $474.78 after lagging; still lagging (now ~$467)",
-        "trigger": "Only reconsider if it reclaims ~$495 with the market (now ~$451)",
+        "trigger": "Only reconsider if it reclaims ~$495 with the market",
         "added": "2026-12-01"
       },
       {
@@ -149,7 +154,12 @@
         "added": "2026-11-29"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "date": "2026-12-07",
+        "event": "Monday open: re-place day stops on MA/TSM/MU (fractional, no GTC allowed)"
+      }
+    ]
   },
   "trades": [
     {
@@ -175,10 +185,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 668.31,
+      "lastPrice": 666.11,
       "exitReason": null,
       "stopPrice": 642,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $642 (placed 9:46am Dec 4, ~2.8x its ~$11 daily range below price; expires at the close). Up ~1% vs. entry; KBW raised its target to $780."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $642 (placed 9:46am Dec 4, ~2.8x its ~$11 daily range below price; expires at the close). Up ~1% vs. entry; KBW raised its target to $780. WEEKEND: the day stop expires at Friday's close, so this fractional position is unprotected until it's re-placed at the 9:41am Monday (Dec 7) run."
     },
     {
       "id": "2026-11-30-MSFT",
@@ -245,10 +255,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 359.53,
+      "lastPrice": 357.26,
       "exitReason": null,
       "stopPrice": 345,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $345 (placed 9:46am Dec 4, just under the Nov 27 low; ~1.1x its ~$15 daily range). Avg cost ~$370.47, 0.6748 sh. Down ~2.4% vs. cost in today's chip selloff."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $345 (placed 9:46am Dec 4, just under the Nov 27 low; ~1.1x its ~$15 daily range). Avg cost ~$370.47, 0.6748 sh. Down ~2.4% vs. cost in today's chip selloff. WEEKEND: the day stop expires at Friday's close, so this fractional position is unprotected until it's re-placed at the 9:41am Monday (Dec 7) run."
     },
     {
       "id": "2026-11-30-MU",
@@ -273,10 +283,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 725.11,
+      "lastPrice": 728.73,
       "exitReason": null,
       "stopPrice": 655,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $655 (placed 9:46am Dec 4, just under the entry price; MU's normal daily range is ~$45, so the old $740 stop was too tight). Gapped down ~5% on Dec 4 with the chip sector; still ~+7% vs. entry. Earnings Dec 17 (after close): decide by Dec 16 whether to trim or hold through it."
+      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $655 (placed 9:46am Dec 4, just under the entry price; MU's normal daily range is ~$45, so the old $740 stop was too tight). Gapped down ~5% on Dec 4 with the chip sector; still ~+7% vs. entry. Earnings Dec 17 (after close): decide by Dec 16 whether to trim or hold through it. WEEKEND: the day stop expires at Friday's close, so this fractional position is unprotected until it's re-placed at the 9:41am Monday (Dec 7) run."
     },
     {
       "id": "2026-12-02-BKD",
@@ -331,7 +341,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 10.9,
-      "lastPrice": 12.5,
+      "lastPrice": 12.47,
       "exitReason": null,
       "notes": "8 whole shares, so a GTC stop at $10.90 is resting at Alpaca (~$11 max loss). Consider raising to ~$11.70 (insiders' price) if it closes above $13.50."
     }
@@ -396,6 +406,10 @@
     {
       "t": "2026-12-04T17:46:00Z",
       "text": "Midday check (12:41pm ET): account $998.26 (-0.2%) vs S&P -0.8% since start (SPY $730.10). No trades: chips are still down ~5.5% but MU and TSM are holding above this morning's lows and their day stops ($655/$345), MA and the two insider-cluster stocks (GPRE +3.6%, BKD +2%) are green, and no watchlist name reached its buy zone (APLD $14.74 is close to the $13.50-14 zone but falling with AI stocks). No new fund filings or meaningful insider clusters. Terminal brief failed again (pip install error), so I used Alpaca snapshots."
+    },
+    {
+      "t": "2026-12-04T20:46:00Z",
+      "text": "Close check (3:41pm ET Fri): account $996.48 (-0.4%) vs S&P -1.6% since start (SPY $727.23). No trades: chips fell ~6% today, but MU (+8% vs. entry) and TSM closed above their stops and neither stock's own story changed, and selling at the bottom of a one-day sector drop risks whipsaw. GPRE (+3.4%) and BKD (+2%) gained again and keep their GTC stops. Risk to know about: the MA/TSM/MU day stops expire at the close, so those three fractional positions (~$650) have no stop over the weekend until Monday 9:41am. No new fund filings or useful insider clusters. Terminal brief still not working (pip install hadn't finished), so I used Alpaca snapshots."
     }
   ]
 }
