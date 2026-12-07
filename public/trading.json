@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-04T20:46:00Z",
+  "updatedAt": "2026-12-07T14:47:00Z",
   "snapshot": {
-    "equity": 996.48,
-    "cash": 167.79
+    "equity": 973.56,
+    "cash": 543.85
   },
   "benchmark": {
     "symbol": "SPY",
@@ -87,65 +87,70 @@
       "t": "2026-12-04T20:46:00Z",
       "equity": 996.48,
       "spy": 727.23
+    },
+    {
+      "t": "2026-12-07T14:47:00Z",
+      "equity": 973.56,
+      "spy": 723.15
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-04T20:46:00Z",
-    "marketView": "Chip selloff went on all day (SMH -6.2% to $440, SPY -1.6% to $727). MU ($729, +8% vs. entry) and TSM ($357, -3.5%) closed off their lows and above their stops. Account $996 (-0.4%) vs. SPY -1.6% since start. Holding into the weekend with no new buys; Monday: re-place day stops, and cut TSM if chips keep sliding and it breaks $345.",
+    "updatedAt": "2026-12-07T14:47:00Z",
+    "marketView": "Chip/AI selloff deepened Monday (SMH -4.8% to ~$420, NVDA -7%, MU -9% on a Bernstein downgrade); SPY -0.7% to ~$723. Sold TSM and MU per plan; now ~56% cash with MA, GPRE and BKD left. Wait for chips to stabilize (a green SMH day) before buying anything AI-related; prefer insider-cluster and defensive names meanwhile.",
     "watchlist": [
       {
-        "symbol": "MU",
-        "idea": "AI memory sold out for next year; Goldman upgrade; +7% vs entry after Dec 4 chip gap-down",
-        "trigger": "Re-place day stop $655 Monday 9:41am. Earnings Dec 17 after close: decide by Dec 16 whether to trim before the report (it can move 10-20%). Now $729",
-        "added": "2026-11-29"
-      },
-      {
-        "symbol": "TSM",
-        "idea": "Chip leader bouncing off the selloff; ~flat vs. entry",
-        "trigger": "Re-place day stop $345 Monday 9:41am. Cut if chips keep sliding and it loses $345; raise to ~$360 if it holds above $380 (now $357)",
-        "added": "2026-11-29"
-      },
-      {
         "symbol": "MA",
-        "idea": "Steady compounder; $16B buyback and 15% dividend raise; ~flat vs. entry",
-        "trigger": "Re-place day stop $642 Monday 9:41am. Raise to ~$650 if it holds above $680 (now $666)",
+        "idea": "Steady compounder; $16B buyback, 15% dividend raise; green while tech sells off",
+        "trigger": "DAY stop $648 until today's close; re-place each morning. Raise to ~$655 if it holds above $685 (now $675)",
         "added": "2026-11-29"
       },
       {
         "symbol": "GPRE",
-        "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; bought 8 shares at $12.26",
-        "trigger": "GTC stop $10.90 resting. Raise to ~$11.70 if it closes above $13.50 (now $12.47)",
+        "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; own 8 sh at $12.26",
+        "trigger": "GTC stop $10.90 resting. Raise to ~$11.70 if it closes above $13.50 (now $12.69)",
         "added": "2026-12-03"
       },
       {
         "symbol": "BKD",
-        "idea": "CEO + director bought ~$556K at ~$9.1-9.2",
-        "trigger": "GTC stop $8.45 resting. Raise to ~$9.00 if it closes above $10.30 (now $9.52)",
+        "idea": "CEO + director bought ~$556K at ~$9.1-9.2; own 8 sh at $9.53",
+        "trigger": "GTC stop $8.45 resting. Raise to ~$9.00 if it closes above $10.30 (now $9.42)",
         "added": "2026-12-02"
       },
       {
+        "symbol": "XRN",
+        "idea": "Chiron Real Estate (senior housing REIT): director bought $1.3M at ~$32.5, CEO + CIO also bought (Dec 2-4) right after a $365M senior housing deal",
+        "trigger": "Up 25% in a week to $34.3; consider a small whole-share position on a pullback toward $32.5-33 (insiders' price)",
+        "added": "2026-12-07"
+      },
+      {
         "symbol": "APLD",
-        "idea": "Insider cluster: President bought $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile). Another $1.24M cluster reported Dec 1",
-        "trigger": "$14.49 now (-10% today, sliding with AI stocks); consider a small position near ~$13.50-14 once the chip/AI selloff stops (e.g. a green day for SMH)",
+        "idea": "Insider cluster: President $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile)",
+        "trigger": "$13.69 now, inside the $13.50-14 zone, but AI stocks still falling; buy a small position only after SMH has a green day and APLD holds above $13",
         "added": "2026-12-02"
+      },
+      {
+        "symbol": "MU",
+        "idea": "Sold Dec 7 at $661 after Bernstein downgrade; earnings Dec 17",
+        "trigger": "Reconsider only after earnings if guidance confirms HBM demand and chips have stabilized",
+        "added": "2026-12-07"
+      },
+      {
+        "symbol": "TSM",
+        "idea": "Sold Dec 7 at $339.55 when it broke $345",
+        "trigger": "Reconsider if it reclaims ~$360 with SMH turning up",
+        "added": "2026-12-07"
       },
       {
         "symbol": "IESC",
         "idea": "Insider cluster: 2 insiders bought ~$694K at ~$163-167",
-        "trigger": "Watch only: $194 now (-4.5% today); consider on a pullback toward $178-185",
+        "trigger": "$186 now (-4%); consider on a pullback toward $178-185 once AI-infrastructure selling stops",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "$4.62 now; consider a small position on a pullback toward ~$3.80-3.90",
+        "trigger": "$4.50 now; consider a small position toward ~$3.80-3.90",
         "added": "2026-11-30"
-      },
-      {
-        "symbol": "MSFT",
-        "idea": "Sold Dec 1 at $474.78 after lagging; still lagging (now ~$467)",
-        "trigger": "Only reconsider if it reclaims ~$495 with the market",
-        "added": "2026-12-01"
       },
       {
         "symbol": "BTC/USD",
@@ -156,8 +161,12 @@
     ],
     "upcoming": [
       {
-        "date": "2026-12-07",
-        "event": "Monday open: re-place day stops on MA/TSM/MU (fractional, no GTC allowed)"
+        "date": "2026-12-10",
+        "event": "NVIDIA CEO Jensen Huang testifies to House Intelligence Committee (chip-sector headline risk)"
+      },
+      {
+        "date": "2026-12-08",
+        "event": "9:41am: re-place MA DAY stop (fractional, no GTC allowed)"
       }
     ]
   },
@@ -185,10 +194,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 666.11,
+      "lastPrice": 675.28,
       "exitReason": null,
-      "stopPrice": 642,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $642 (placed 9:46am Dec 4, ~2.8x its ~$11 daily range below price; expires at the close). Up ~1% vs. entry; KBW raised its target to $780. WEEKEND: the day stop expires at Friday's close, so this fractional position is unprotected until it's re-placed at the 9:41am Monday (Dec 7) run."
+      "stopPrice": 648,
+      "notes": "Fractional, so no GTC stop allowed: DAY stop-loss at $648 placed 9:43am Dec 7 (~2.5x its ~$11 daily range below $675; expires at the close). +1.3% vs entry; up today while tech sells off."
     },
     {
       "id": "2026-11-30-MSFT",
@@ -230,9 +239,9 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
       "assetClass": "stock",
-      "status": "open",
+      "status": "closed",
       "openedAt": "2026-11-30T14:30:01.470Z",
-      "closedAt": null,
+      "closedAt": "2026-12-07T14:42:26.534Z",
       "thesis": "Bridgewater, Two Sigma and D. E. Shaw added. The leading chipmaker, down about 25% from its October high in the chip-stock selloff.",
       "signals": [
         "13F: 3 funds added Q3 2026",
@@ -252,22 +261,29 @@
           "qty": 0.264951376,
           "price": 377.39,
           "reason": "Add: held above $360 for 3 days and chips leading the market (SMH +3.7% today)"
+        },
+        {
+          "t": "2026-12-07T14:42:26.534Z",
+          "side": "sell",
+          "qty": 0.674760119,
+          "price": 339.552,
+          "reason": "Broke the $345 cut level as the chip selloff deepened (SMH -4.8% today, ~-10% in 2 days)"
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 357.26,
-      "exitReason": null,
-      "stopPrice": 345,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $345 (placed 9:46am Dec 4, just under the Nov 27 low; ~1.1x its ~$15 daily range). Avg cost ~$370.47, 0.6748 sh. Down ~2.4% vs. cost in today's chip selloff. WEEKEND: the day stop expires at Friday's close, so this fractional position is unprotected until it's re-placed at the 9:41am Monday (Dec 7) run."
+      "lastPrice": 339.55,
+      "exitReason": "Stop level hit: fell below $345 in a sector-wide chip selloff",
+      "stopPrice": null,
+      "notes": "Sold all 0.6748 sh at $339.55 vs ~$370.47 avg cost (~-8.3%, ~-$20.9). Fractional, so the stop was executed manually at the 9:41am check."
     },
     {
       "id": "2026-11-30-MU",
       "symbol": "MU",
       "name": "Micron Technology",
       "assetClass": "stock",
-      "status": "open",
+      "status": "closed",
       "openedAt": "2026-11-30T14:30:01.924Z",
-      "closedAt": null,
+      "closedAt": "2026-12-07T14:42:26.772Z",
       "thesis": "4 funds added, with big positions at Renaissance and Bridgewater. Next year's AI memory (HBM) capacity is mostly sold out. Down about 40% from its high, so higher risk: kept smaller.",
       "signals": [
         "13F: 4 funds added Q3 2026",
@@ -280,13 +296,20 @@
           "qty": 0.222207407,
           "price": 675,
           "reason": "Initial buy at Monday's open"
+        },
+        {
+          "t": "2026-12-07T14:42:26.772Z",
+          "side": "sell",
+          "qty": 0.222207407,
+          "price": 660.922,
+          "reason": "Bernstein downgrade (target cut $1,300 to $760, warns memory advantage could flip) + chip selloff; down 9% today and at the $655 stop area"
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 728.73,
-      "exitReason": null,
-      "stopPrice": 655,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $655 (placed 9:46am Dec 4, just under the entry price; MU's normal daily range is ~$45, so the old $740 stop was too tight). Gapped down ~5% on Dec 4 with the chip sector; still ~+7% vs. entry. Earnings Dec 17 (after close): decide by Dec 16 whether to trim or hold through it. WEEKEND: the day stop expires at Friday's close, so this fractional position is unprotected until it's re-placed at the 9:41am Monday (Dec 7) run."
+      "lastPrice": 660.92,
+      "exitReason": "Thesis weakened: Bernstein downgrade and chip-sector breakdown, at the stop level, earnings Dec 17",
+      "stopPrice": null,
+      "notes": "Sold all 0.2222 sh at $660.92 vs $675 entry (~-2.1%, ~-$3.1). Was +12.6% on Dec 3 before the chip selloff."
     },
     {
       "id": "2026-12-02-BKD",
@@ -312,7 +335,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 8.45,
-      "lastPrice": 9.515,
+      "lastPrice": 9.42,
       "exitReason": null,
       "notes": "8 whole shares, GTC stop-loss at $8.45 (just below the Nov low of $8.51) resting at the broker; risk ~$9. Stock ~$9.34, slightly down on the day."
     },
@@ -341,7 +364,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 10.9,
-      "lastPrice": 12.47,
+      "lastPrice": 12.69,
       "exitReason": null,
       "notes": "8 whole shares, so a GTC stop at $10.90 is resting at Alpaca (~$11 max loss). Consider raising to ~$11.70 (insiders' price) if it closes above $13.50."
     }
@@ -410,6 +433,10 @@
     {
       "t": "2026-12-04T20:46:00Z",
       "text": "Close check (3:41pm ET Fri): account $996.48 (-0.4%) vs S&P -1.6% since start (SPY $727.23). No trades: chips fell ~6% today, but MU (+8% vs. entry) and TSM closed above their stops and neither stock's own story changed, and selling at the bottom of a one-day sector drop risks whipsaw. GPRE (+3.4%) and BKD (+2%) gained again and keep their GTC stops. Risk to know about: the MA/TSM/MU day stops expire at the close, so those three fractional positions (~$650) have no stop over the weekend until Monday 9:41am. No new fund filings or useful insider clusters. Terminal brief still not working (pip install hadn't finished), so I used Alpaca snapshots."
+    },
+    {
+      "t": "2026-12-07T14:47:00Z",
+      "text": "Open check (9:41am ET Mon): account $973.56 (-2.6%) vs S&P -0.7% since start (SPY $723.15). The chip selloff got worse (SMH -4.8%, NVDA -7%), so I followed Friday's plan: sold TSM at $339.55 after it broke $345 (-8.3%, -$21) and sold MU at $660.92 (-2.1%) after Bernstein downgraded it and cut its target from $1,300 to $760. Kept MA (green today, new day stop $648) and the insider-cluster stocks GPRE and BKD (GTC stops resting). Now ~56% cash; no new buys: the new insider cluster XRN ($1.4M, incl. a $1.3M director buy) already jumped 25%, so it's on the watchlist for a pullback, and APLD waits for chips to stop falling. Terminal brief failed again (pip install), so I used Alpaca data."
     }
   ]
 }
