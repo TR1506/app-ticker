@@ -511,7 +511,7 @@
     },
     {
       "t": "2026-12-08T20:46:00Z",
-      "text": "Close check (3:41pm ET): account $972.05 (-2.8%) vs S&P -0.5% since start (SPY $724.92). No trades: BKD jumped 6% (no news), MA +0.5%, GPRE and XRN flat, and no new fund filings or insider clusters changed any thesis. GPRE, BKD and XRN keep their GTC stops overnight; MA's day stop expires (fractional) and gets re-placed tomorrow morning. Chips were flat (SMH +0.1%), not the strong green day I'm waiting for before buying IESC/APLD. Terminal brief was still installing at log time, so I used Alpaca data."
+      "text": "Close check (3:41pm ET): account $972.05 (-2.8%) vs S&P -0.5% since start (SPY $724.92). No trades: BKD jumped 6% (no news), MA +0.5%, GPRE and XRN flat, and no new fund filings or insider clusters changed any thesis. GPRE, BKD and XRN keep their GTC stops overnight; MA's day stop expires (fractional) and gets re-placed tomorrow morning. Chips were flat (SMH +0.1%), not the strong green day I'm waiting for before buying IESC/APLD. Terminal brief failed (OpenBB install did not complete), so I used Alpaca data."
     }
   ]
 }
