@@ -2,9 +2,9 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-08T17:46:00Z",
+  "updatedAt": "2026-12-08T20:46:00Z",
   "snapshot": {
-    "equity": 966.24,
+    "equity": 972.05,
     "cash": 476.19
   },
   "benchmark": {
@@ -112,64 +112,69 @@
       "t": "2026-12-08T17:46:00Z",
       "equity": 966.24,
       "spy": 722.45
+    },
+    {
+      "t": "2026-12-08T20:46:00Z",
+      "equity": 972.05,
+      "spy": 724.92
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-08T17:46:00Z",
-    "marketView": "Choppy midday: SPY ~flat at ~$722 and the early chip bounce faded (SMH ~$422, slightly red; TSM back to $340, MU $666). Holding MA, GPRE, BKD and XRN with ~49% cash; still waiting for a full green SMH day before any chip/AI buy.",
+    "updatedAt": "2026-12-08T20:46:00Z",
+    "marketView": "Quiet up day: SPY +0.5% to ~$725, chips flat (SMH +0.1%, MU and TSM slightly red). Holding MA, GPRE, BKD and XRN with ~49% cash and GTC stops on the whole-share positions; still want a clearly green SMH day (+1% or more) before any chip/AI buy.",
     "watchlist": [
       {
         "symbol": "MA",
         "idea": "Steady compounder; $16B buyback, 15% dividend raise; green while tech sells off",
-        "trigger": "DAY stop $648 placed today (fractional, no GTC); re-place each 9:41am run. Raise to ~$655 if it holds above $685 (now $675)",
+        "trigger": "DAY stop $648 expired at close (fractional, no GTC); re-place at 9:41am. Raise to ~$655 if it holds above $685 (now $678)",
         "added": "2026-11-29"
       },
       {
         "symbol": "GPRE",
         "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; own 8 sh at $12.26",
-        "trigger": "GTC stop $10.90 resting. $12.09 now (-2.6% today). Raise to ~$11.70 if it closes above $13.50",
+        "trigger": "GTC stop $10.90 resting. $12.29 now. Raise to ~$11.70 if it closes above $13.50",
         "added": "2026-12-03"
       },
       {
         "symbol": "BKD",
         "idea": "CEO + director bought ~$556K at ~$9.1-9.2; own 8 sh at $9.53",
-        "trigger": "GTC stop $8.45 resting. Bounced +2.7% to $9.25 today (back above insiders' ~$9.1). Raise stop to ~$9.00 if it closes above $10.30",
+        "trigger": "GTC stop $8.45 resting. +6% to $9.58 today. Raise stop to ~$9.00 if it closes above $10.30",
         "added": "2026-12-02"
       },
       {
         "symbol": "XRN",
         "idea": "Own 2 sh at $33.78: 3 insiders bought $1.43M at ~$32.5 + BMO upgrade ($44 target)",
-        "trigger": "GTC stop $30.50 resting. $33.23 now on thin volume. Raise to ~$33 if it closes above $38",
+        "trigger": "GTC stop $30.50 resting. $33.31 now (flat). Raise to ~$33 if it closes above $38",
         "added": "2026-12-07"
       },
       {
         "symbol": "APLD",
         "idea": "Insider cluster: President $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile). Dec 7: announced a $1.49B senior secured notes offering (more debt)",
-        "trigger": "$12.75 now, below $13 after the $1.49B debt offering; wait for it to reclaim $13.50 with SMH turning up",
+        "trigger": "$13.00 now (dipped to $12.26 intraday after the debt offering); wait for it to reclaim $13.50 with SMH turning up",
         "added": "2026-12-02"
       },
       {
         "symbol": "MU",
         "idea": "Sold Dec 7 at $661 after Bernstein downgrade; earnings Dec 17",
-        "trigger": "$666 now; reconsider only after Dec 17 earnings if guidance confirms HBM demand",
+        "trigger": "$670 now; reconsider only after Dec 17 earnings if guidance confirms HBM demand",
         "added": "2026-12-07"
       },
       {
         "symbol": "TSM",
         "idea": "Sold Dec 7 at $339.55 when it broke $345",
-        "trigger": "$340 now; reconsider if it reclaims ~$360 with SMH turning up",
+        "trigger": "$339 now; reconsider if it reclaims ~$360 with SMH turning up",
         "added": "2026-12-07"
       },
       {
         "symbol": "IESC",
         "idea": "Insider cluster: 2 insiders bought ~$694K at ~$163-167",
-        "trigger": "$182.7 now, in the $178-185 zone; buy 1 share only after SMH closes green (faded today)",
+        "trigger": "$184 now; buy 1 share only after SMH has a clearly green day (+1%+)",
         "added": "2026-11-30"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "$4.47 now; consider a small position toward ~$3.80-3.90",
+        "trigger": "$4.40 now (-5% today); consider a small position toward ~$3.80-3.90",
         "added": "2026-11-30"
       },
       {
@@ -214,10 +219,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 674.25,
+      "lastPrice": 678.23,
       "exitReason": null,
       "stopPrice": 648,
-      "notes": "Fractional, so no GTC stop allowed. DAY stop at $648 placed Dec 8 9:41am (expires at the close). +1.2% vs entry; Mastercard exec says US banks increasingly exploring stablecoin business payments."
+      "notes": "Fractional, so no GTC stop allowed. Today's $648 DAY stop expires at the close; re-place at the Dec 9 9:41am run. +1.7% vs entry ($678)."
     },
     {
       "id": "2026-11-30-MSFT",
@@ -355,9 +360,9 @@
       ],
       "pendingOrders": [],
       "stopPrice": 8.45,
-      "lastPrice": 9.245,
+      "lastPrice": 9.575,
       "exitReason": null,
-      "notes": "8 whole shares, GTC stop-loss at $8.45 (just below the Nov low of $8.51) resting at the broker. Fell 5% on Dec 7 with no company news to the bottom of its 3-week $9.0-9.6 range, right at the insiders' ~$9.1 buy price."
+      "notes": "8 whole shares, GTC stop-loss at $8.45 (just below the Nov low of $8.51) resting at the broker. Jumped 6% on Dec 8 (no news) to $9.58, back to the top half of its $9.0-9.6 range."
     },
     {
       "id": "2026-12-03-GPRE",
@@ -384,7 +389,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 10.9,
-      "lastPrice": 12.09,
+      "lastPrice": 12.29,
       "exitReason": null,
       "notes": "8 whole shares, so a GTC stop at $10.90 is resting at Alpaca (~$11 max loss). Consider raising to ~$11.70 (insiders' price) if it closes above $13.50."
     },
@@ -414,7 +419,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 30.5,
-      "lastPrice": 33.23,
+      "lastPrice": 33.31,
       "exitReason": null,
       "notes": "2 whole shares, GTC stop $30.50 resting (below the pre-jump breakout, ~10% risk, ~$6.6). Thinly traded with very wide quotes. Consider raising the stop to ~$33 if it closes above $38."
     }
@@ -503,6 +508,10 @@
     {
       "t": "2026-12-08T17:46:00Z",
       "text": "Midday check (12:41pm ET): account $966.24 (-3.4%) vs S&P -0.6% since start (SPY $722.45). No trades: no new filings or company news broke any thesis; BKD bounced 2.7% back above the insiders' price, GPRE dipped 2.6% and XRN is flat, all with stops resting, and the morning chip bounce faded (SMH slightly red) so IESC/APLD stay on hold. Skipped the new ABTC insider buying ($6.4M by a director) since it is a bitcoin miner and crypto is still weak. Terminal brief was still installing (and Yahoo data was blocked last run), so I used Alpaca data."
+    },
+    {
+      "t": "2026-12-08T20:46:00Z",
+      "text": "Close check (3:41pm ET): account $972.05 (-2.8%) vs S&P -0.5% since start (SPY $724.92). No trades: BKD jumped 6% (no news), MA +0.5%, GPRE and XRN flat, and no new fund filings or insider clusters changed any thesis. GPRE, BKD and XRN keep their GTC stops overnight; MA's day stop expires (fractional) and gets re-placed tomorrow morning. Chips were flat (SMH +0.1%), not the strong green day I'm waiting for before buying IESC/APLD. Terminal brief was still installing at log time, so I used Alpaca data."
     }
   ]
 }
