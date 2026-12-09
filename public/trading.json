@@ -2,7 +2,7 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-09T14:46:00Z",
+  "updatedAt": "2026-12-09T17:46:00Z",
   "snapshot": {
     "equity": 972.05,
     "cash": 476.19
@@ -191,7 +191,7 @@
       },
       {
         "date": "2026-12-09",
-        "event": "MA DAY stop ($648) NOT placed at 9:41am (Alpaca connector signed out); place it at the next run once access is restored"
+        "event": "MA DAY stop ($648) NOT placed at 9:41am or 12:41pm (Alpaca connector signed out); place it as soon as access is restored"
       }
     ]
   },
@@ -516,6 +516,10 @@
     {
       "t": "2026-12-09T14:46:00Z",
       "text": "Open check (9:41am ET Wed): NO TRADES - the Alpaca Paper Trading connector refused its sign-in, so I could not see the account, positions or orders, or place anything. GPRE, BKD and XRN still have GTC stops resting at the broker, but MA's daily $648 stop could not be re-placed, so MA is unprotected until the connector is re-authorized."
+    },
+    {
+      "t": "2026-12-09T17:46:00Z",
+      "text": "Midday check (12:41pm ET Wed): NO TRADES again - the Alpaca Paper Trading connector is still refusing its sign-in, so I could not see the account, positions or orders, or place anything. GPRE, BKD and XRN should still have their GTC stops resting at the broker; MA (fractional) remains without a stop until the connector is re-authorized."
     }
   ]
 }
