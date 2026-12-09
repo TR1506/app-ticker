@@ -2,7 +2,7 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-08T20:46:00Z",
+  "updatedAt": "2026-12-09T14:46:00Z",
   "snapshot": {
     "equity": 972.05,
     "cash": 476.19
@@ -120,7 +120,7 @@
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-08T20:46:00Z",
+    "updatedAt": "2026-12-09T14:46:00Z",
     "marketView": "Quiet up day: SPY +0.5% to ~$725, chips flat (SMH +0.1%, MU and TSM slightly red). Holding MA, GPRE, BKD and XRN with ~49% cash and GTC stops on the whole-share positions; still want a clearly green SMH day (+1% or more) before any chip/AI buy.",
     "watchlist": [
       {
@@ -191,7 +191,7 @@
       },
       {
         "date": "2026-12-09",
-        "event": "9:41am: re-place MA DAY stop (fractional, no GTC allowed)"
+        "event": "MA DAY stop ($648) NOT placed at 9:41am (Alpaca connector signed out); place it at the next run once access is restored"
       }
     ]
   },
@@ -512,6 +512,10 @@
     {
       "t": "2026-12-08T20:46:00Z",
       "text": "Close check (3:41pm ET): account $972.05 (-2.8%) vs S&P -0.5% since start (SPY $724.92). No trades: BKD jumped 6% (no news), MA +0.5%, GPRE and XRN flat, and no new fund filings or insider clusters changed any thesis. GPRE, BKD and XRN keep their GTC stops overnight; MA's day stop expires (fractional) and gets re-placed tomorrow morning. Chips were flat (SMH +0.1%), not the strong green day I'm waiting for before buying IESC/APLD. Terminal brief failed (OpenBB install did not complete), so I used Alpaca data."
+    },
+    {
+      "t": "2026-12-09T14:46:00Z",
+      "text": "Open check (9:41am ET Wed): NO TRADES - the Alpaca Paper Trading connector refused its sign-in, so I could not see the account, positions or orders, or place anything. GPRE, BKD and XRN still have GTC stops resting at the broker, but MA's daily $648 stop could not be re-placed, so MA is unprotected until the connector is re-authorized."
     }
   ]
 }
