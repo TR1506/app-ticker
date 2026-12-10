@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-10T17:46:00Z",
+  "updatedAt": "2026-12-10T20:45:00Z",
   "snapshot": {
-    "equity": 960.66,
-    "cash": 286.24
+    "equity": 954.19,
+    "cash": 176.14
   },
   "benchmark": {
     "symbol": "SPY",
@@ -132,70 +132,81 @@
       "t": "2026-12-10T17:46:00Z",
       "equity": 960.66,
       "spy": 709.14
+    },
+    {
+      "t": "2026-12-10T20:45:00Z",
+      "equity": 954.19,
+      "spy": 706.25
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-10T17:46:00Z",
-    "marketView": "Broad risk-off midday Dec 10: SPY -2.1% to ~$709 (from $725), QQQ -2.3%, chips weakest (SMH -3.5%, TSM -4%, MU reversed from $776 to $737). No single headline found. Holdings all above their stops (IESC $183 vs $170 stop, MA $666 vs $648, BKD $9.54 vs $8.45); ~$286 cash kept as dry powder rather than buying into a falling market.",
+    "updatedAt": "2026-12-10T20:45:00Z",
+    "marketView": "Broad selloff Dec 10: SPY -2.5% to $706, QQQ -2.7%, chips -3.7% (SMH), with no single headline. Holdings all above their stops and fell less than the market except IESC (-4%). Added one small insider-driven position (CLF) and kept ~$176 cash; waiting for the market to stabilize before adding more.",
     "watchlist": [
       {
         "symbol": "MA",
         "idea": "Steady compounder; $16B buyback, 15% dividend raise; green while tech sells off",
-        "trigger": "$648 DAY stop placed Dec 10 (re-place each 9:41am). $666 midday; raise to ~$655 if it holds above $685",
+        "trigger": "$648 DAY stop expired at close - RE-PLACE at the 9:41am run. $663.65 close; raise to ~$655 if it holds above $685",
         "added": "2026-11-29"
       },
       {
         "symbol": "GPRE",
         "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; own 8 sh at $12.26",
-        "trigger": "GTC stop $10.90 resting. $12.56 midday. Raise to ~$11.70 if it closes above $13.50",
+        "trigger": "GTC stop $10.90 resting. $12.39 close (flat). Raise to ~$11.70 if it closes above $13.50",
         "added": "2026-12-03"
       },
       {
         "symbol": "BKD",
         "idea": "CEO + director bought ~$556K at ~$9.1-9.2; own 8 sh at $9.53",
-        "trigger": "GTC stop $8.45 resting. $9.54 midday (-4% today). Raise stop to ~$9.00 if it closes above $10.30",
+        "trigger": "GTC stop $8.45 resting. $9.44 close (-5% today). Raise stop to ~$9.00 if it closes above $10.30",
         "added": "2026-12-02"
       },
       {
         "symbol": "XRN",
         "idea": "Own 2 sh at $33.78: 3 insiders bought $1.43M at ~$32.5 + BMO upgrade ($44 target)",
-        "trigger": "GTC stop $30.50 resting. $32.52 midday. Raise to ~$33 if it closes above $38",
+        "trigger": "GTC stop $30.50 resting. $32.19 close. Raise to ~$33 if it closes above $38",
         "added": "2026-12-07"
       },
       {
         "symbol": "IESC",
         "idea": "Own 1 sh at $189.94: 3 insiders bought ~$1.16M, latest a director at $187.39 on Dec 7",
-        "trigger": "GTC stop $170 resting. $183 midday (sold off with the market). Raise to ~$185 if it closes above $205",
+        "trigger": "GTC stop $170 resting. $180 close (-4% with the market). Raise to ~$185 if it closes above $205",
         "added": "2026-11-30"
+      },
+      {
+        "symbol": "CLF",
+        "idea": "Own 10 sh at $11.01: CEO + CFO bought ~$2.2M at ~$11.1 on Dec 10",
+        "trigger": "GTC stop $9.95 resting. Raise to ~$11 if it closes above $12.75",
+        "added": "2026-12-10"
       },
       {
         "symbol": "CTRN",
         "idea": "Citi Trends: 5 directors bought ~$371K at ~$36-38 (Dec 4-7) after a slide from $46 to $35; ATR ~$2.3",
-        "trigger": "$36.68 midday, below the $37 line; buy 2 shares only on a close above $38.60 (stop ~$32.50) or a calm market day holding $37",
+        "trigger": "$35.73 close (-5%), now below most directors' $36-38 prices; buy 2 shares only on a close back above $38 (stop ~$32.50)",
         "added": "2026-12-10"
       },
       {
         "symbol": "APLD",
         "idea": "Insider cluster: President $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile). Dec 7: announced a $1.49B senior secured notes offering (more debt)",
-        "trigger": "$12.13 now (-7%); wait for it to reclaim $13.50",
+        "trigger": "$11.88 now (-9% today); wait for it to reclaim $13.50",
         "added": "2026-12-02"
       },
       {
         "symbol": "MU",
         "idea": "Sold Dec 7 at $661 after Bernstein downgrade; earnings Dec 17",
-        "trigger": "$737 (gave back a $776 high); reconsider only after Dec 17 earnings if guidance confirms HBM demand",
+        "trigger": "$724 (gave back a $776 high); reconsider only after Dec 17 earnings if guidance confirms HBM demand",
         "added": "2026-12-07"
       },
       {
         "symbol": "TSM",
         "idea": "Sold Dec 7 at $339.55 when it broke $345",
-        "trigger": "$327 now (-4%); reconsider if it reclaims ~$360",
+        "trigger": "$326 now; reconsider if it reclaims ~$360",
         "added": "2026-12-07"
       },
       {
         "symbol": "BORR",
         "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "$4.39 now; consider a small position toward ~$3.80-3.90",
+        "trigger": "$4.53 now (+6% on a down day); consider a small position toward ~$3.80-3.90 or on a breakout above $4.80",
         "added": "2026-11-30"
       },
       {
@@ -209,6 +220,10 @@
       {
         "date": "2026-12-11",
         "event": "Re-place MA $648 DAY stop at the 9:41am run"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "MU earnings (watchlist; sold Dec 7)"
       }
     ]
   },
@@ -236,10 +251,10 @@
         }
       ],
       "pendingOrders": [],
-      "lastPrice": 666.4,
+      "lastPrice": 663.65,
       "exitReason": null,
       "stopPrice": 648,
-      "notes": "Fractional, so no GTC stop allowed. $648 DAY stop placed at the Dec 10 open (expires at the close; re-place each morning). $673, +1% vs entry. Deutsche Bank raised target to $800 (Dec 10); EU digital-euro deal is a minor long-term headwind."
+      "notes": "Fractional, so no GTC stop allowed. $648 DAY stop expires at today's close; re-place each morning. $663.65 at the Dec 10 close (-1.9% on a -2.5% market day). Deutsche Bank raised target to $800 (Dec 10)."
     },
     {
       "id": "2026-11-30-MSFT",
@@ -377,7 +392,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 8.45,
-      "lastPrice": 9.535,
+      "lastPrice": 9.44,
       "exitReason": null,
       "notes": "8 whole shares, GTC stop $8.45 resting. +2.5% Dec 9 to $9.90 (high $10.05); Nov occupancy 83.3% reported Dec 8. Raise stop to ~$9.00 if it closes above $10.30."
     },
@@ -406,7 +421,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 10.9,
-      "lastPrice": 12.555,
+      "lastPrice": 12.385,
       "exitReason": null,
       "notes": "8 whole shares, GTC stop $10.90 resting. $12.74 (+3% today, +4% vs entry). Raise to ~$11.70 if it closes above $13.50."
     },
@@ -436,7 +451,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 30.5,
-      "lastPrice": 32.515,
+      "lastPrice": 32.19,
       "exitReason": null,
       "notes": "2 whole shares, GTC stop $30.50 resting. $32.07 on thin volume, just under insiders' ~$32.5. Huntington raised target $31->$34 (Market Perform). Raise stop to ~$33 if it closes above $38."
     },
@@ -466,9 +481,39 @@
       ],
       "pendingOrders": [],
       "stopPrice": 170,
-      "lastPrice": 183.44,
+      "lastPrice": 180.13,
       "exitReason": null,
-      "notes": "1 share, GTC stop $170 resting (~2x the ~$9.5 daily ATR, ~$20 max loss). Consider raising to ~$185 if it closes above $205."
+      "notes": "1 share, GTC stop $170 resting (~2x the ~$9.5 daily ATR). Fell to $180 with the Dec 10 market selloff (SPY -2.5%); no company news. Raise to ~$185 if it closes above $205."
+    },
+    {
+      "id": "2026-12-10-CLF",
+      "symbol": "CLF",
+      "name": "Cleveland-Cliffs",
+      "assetClass": "stock",
+      "direction": "long",
+      "status": "open",
+      "openedAt": "2026-12-10T20:42:16.589Z",
+      "closedAt": null,
+      "thesis": "The CEO and the CFO each bought 100,000 shares (~$1.1M each) on Dec 10 at ~$11.04-11.13, plus an EVP ~$100K - the largest same-day insider buying in the feed, at today's price. Steel maker has traded in a $10.5-14.5 range since summer and is near the bottom of it. Small position with a stop under the November lows.",
+      "signals": [
+        "CEO + CFO bought ~$2.2M on Dec 10 at ~$11.1",
+        "3 insiders total ~$2.3M",
+        "Near bottom of $10.5-14.5 range"
+      ],
+      "fills": [
+        {
+          "t": "2026-12-10T20:42:16.589Z",
+          "side": "buy",
+          "qty": 10,
+          "price": 11.01,
+          "reason": "Bought at/below the price the CEO and CFO paid the same day"
+        }
+      ],
+      "pendingOrders": [],
+      "stopPrice": 9.95,
+      "lastPrice": 11.015,
+      "exitReason": null,
+      "notes": "10 whole shares, GTC stop $9.95 resting (~2x the ~$0.50 daily ATR, under the Nov 24 low $10.36; max loss ~$11). Raise to ~$11 if it closes above $12.75."
     }
   ],
   "log": [
@@ -579,6 +624,10 @@
     {
       "t": "2026-12-10T17:46:00Z",
       "text": "Midday check (12:41pm ET Thu): account $960.66 (-3.9%) vs S&P -3.0% since start (SPY $709.14). No trades: the whole market sold off ~2% (chips -3.5%) with no stock-specific bad news on our holdings, and every position is still above its protective stop (IESC $183 vs $170, MA $666 vs $648 day stop). CTRN slipped to $36.68, below its $37 buy line, so I held off. Terminal brief had not finished in time, so I used Alpaca data."
+    },
+    {
+      "t": "2026-12-10T20:45:00Z",
+      "text": "Close check (3:41pm ET Thu): account $954.19 (-4.6%) vs S&P -2.5% since start (SPY $706.25). Bought 10 CLF at $11.01 because Cleveland-Cliffs' CEO and CFO each bought ~$1.1M of stock today at ~$11.1 (the biggest insider buy in the feed), with a GTC stop at $9.95 (~2x ATR, ~$11 max loss). Held everything else through a -2.5% market day: all positions remain above their resting stops and none had bad company news; MA's day stop expired at the close and must be re-placed at the open. CTRN fell to $35.73 so no buy. Terminal brief did not finish in time (Yahoo blocked), so I used Alpaca data."
     }
   ]
 }
