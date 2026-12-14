@@ -681,7 +681,7 @@
     },
     {
       "t": "2026-12-14T14:58:00Z",
-      "text": "Open check (9:41am ET Mon): account $957.01 (-4.3%) vs S&P -1.5% since start (SPY $710.38). Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN, IESC and CLF are resting and all holdings are above them with no bad news. No buys: new insider buys at Uranium Energy (CEO/CFO/EVP) and Matador (CEO $642K) came right after sharp drops with analysts cutting targets, so both went on the watchlist with price triggers instead; BKV gained a third insider buyer but is still below its $12.40 buy line. Terminal brief failed to install again (pip conflict), so I used Alpaca data."
+      "text": "Open check (9:41am ET Mon): account $957.01 (-4.3%) vs S&P -1.5% since start (SPY $710.38). Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN, IESC and CLF are resting and all holdings are above them with no bad news. No buys: new insider buys at Uranium Energy (CEO/CFO/EVP) and Matador (CEO $642K) came right after sharp drops with analysts cutting targets, so both went on the watchlist with price triggers instead; BKV gained a third insider buyer but is still below its $12.40 buy line. Terminal brief installed after fixing a pip conflict, but this environment's network blocks Yahoo Finance (proxy 403), so it returned no data; I used Alpaca data."
     }
   ]
 }
