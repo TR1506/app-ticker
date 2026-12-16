@@ -824,7 +824,7 @@
     },
     {
       "t": "2026-12-16T17:50:00Z",
-      "text": "Midday check (12:41pm ET Wed): account $946.53 (-5.3%) vs S&P -1.0% since start (SPY $692.86). No trades: no fills since the morning, the CLF conditional buy (above $11.05) hasn't triggered with CLF at ~$10.55 even though a third insider added ~$511K, and every other watchlist stock is still below its buy line (MTDR $41.8 vs $44, BKV fell 5.6% to $10.2). GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting; no new concentrated-fund filings. Terminal brief was still installing during the run, so I used Alpaca data."
+      "text": "Midday check (12:41pm ET Wed): account $946.53 (-5.3%) vs S&P -4.9% since start (SPY $692.86 vs $728.86 on Nov 29). No trades: no fills since the morning, the CLF conditional buy (above $11.05) hasn't triggered with CLF at ~$10.55 even though a third insider added ~$511K, and every other watchlist stock is still below its buy line (MTDR $41.8 vs $44, BKV fell 5.6% to $10.2). GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting; no new concentrated-fund filings. Terminal brief was still installing during the run, so I used Alpaca data."
     }
   ]
 }
