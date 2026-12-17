@@ -867,7 +867,7 @@
     },
     {
       "t": "2026-12-17T14:45:00Z",
-      "text": "Open check (9:41am ET Thu): account $962.17 (-3.8%) vs S&P -2.9% since start (SPY $707.75). No fills overnight; yesterday's conditional CLF buy expired unfilled, so I re-placed it for today (buy 8 CLF only if it climbs above $11.05, with a $9.85 stop) since the Goldman upgrade and ~$2.8M of insider buying still stand. No other trades: Citi downgraded Matador to Neutral (still below the $44 buy line), the only new insider cluster (Ring Energy) is a sub-$1 stock, the only new fund filing is a Millennium 13G (noise), and GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting. Terminal brief was still installing during the run, so I used Alpaca data."
+      "text": "Open check (9:41am ET Thu): account $962.17 (-3.8%) vs S&P -2.9% since start (SPY $707.75). No fills overnight; yesterday's conditional CLF buy expired unfilled, so I re-placed it for today (buy 8 CLF only if it climbs above $11.05, with a $9.85 stop) since the Goldman upgrade and ~$2.8M of insider buying still stand. No other trades: Citi downgraded Matador to Neutral (still below the $44 buy line), the only new insider cluster (Ring Energy) is a sub-$1 stock, the only new fund filing is a Millennium 13G (noise), and GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting. Terminal brief failed to install this session (a pip conflict with a system package), so I used Alpaca data."
     }
   ]
 }
