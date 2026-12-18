@@ -951,7 +951,7 @@
     },
     {
       "t": "2026-12-18T17:45:00Z",
-      "text": "Midday check (12:41pm ET Fri): account $974.50 (-2.6%) vs S&P +0.0% since start (SPY $726.02). No trades: the market is up ~1% and six of seven holdings are green (CLF +7.5%, LUMN +5%, BKD +4%), while Atlassian faded from my $132.40 buy to ~$124 with no news; its $118 GTC stop still protects it. Matador ($43.6 vs $44), Mastercard ($658 vs $665) and Expro ($10.77 vs $11.30) are close to their buy lines but those triggers are based on the close, so I'll decide at 3:41pm. No new concentrated-fund filings. Terminal brief failed again (openbb not installed), so I used Alpaca data."
+      "text": "Midday check (12:41pm ET Fri): account $974.50 (-2.6%) vs S&P -0.4% since start (SPY $726.02). No trades: the market is up ~1% and six of seven holdings are green (CLF +7.5%, LUMN +5%, BKD +4%), while Atlassian faded from my $132.40 buy to ~$124 with no news; its $118 GTC stop still protects it. Matador ($43.6 vs $44), Mastercard ($658 vs $665) and Expro ($10.77 vs $11.30) are close to their buy lines but those triggers are based on the close, so I'll decide at 3:41pm. No new concentrated-fund filings. Terminal brief failed again (openbb not installed), so I used Alpaca data."
     }
   ]
 }
