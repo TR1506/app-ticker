@@ -2,10 +2,10 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-21T17:45:00Z",
+  "updatedAt": "2026-12-21T20:46:00Z",
   "snapshot": {
-    "equity": 981.34,
-    "cash": 149.39
+    "equity": 982.84,
+    "cash": 73.94
   },
   "benchmark": {
     "symbol": "SPY",
@@ -237,136 +237,135 @@
       "t": "2026-12-21T17:45:00Z",
       "equity": 981.34,
       "spy": 730.87
+    },
+    {
+      "t": "2026-12-21T20:46:00Z",
+      "equity": 982.84,
+      "spy": 731.11
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-21T17:45:00Z",
-    "marketView": "SPY ~+0.5% midday Monday at ~$731, near highs; quiet holiday-week trade. Holdings mixed but all within normal ranges (CLF, BKD +2%; IESC slipping to ~$183). No new concentrated-fund filings since Berkshire's Delta buy; keep sizes small and lean on resting GTC stops.",
+    "updatedAt": "2026-12-21T20:46:00Z",
+    "marketView": "SPY ~$731 near Monday's close (+0.5%), Nasdaq slightly down, small caps slightly up; quiet holiday week. Cyclicals are leading (steel CLF, offshore driller BORR) while Bitcoin is weak (~$44.5K, -4%). About 92% invested with $74 cash, so be choosy: one more small buy at most unless something is sold.",
     "watchlist": [
       {
         "symbol": "DAL",
         "idea": "Own 1 sh at $82.16: Berkshire bought ~$308M at $79.4-82 (Dec 16-18), stake now 10.6%",
-        "trigger": "GTC stop $75.50 resting. Raise to ~$80 on a close above $88. Earnings ~mid-Jan",
+        "trigger": "GTC stop $75.50 resting. ~$82 Dec 21 close. Raise to ~$80 on a close above $88. Earnings ~mid-Jan",
         "added": "2026-12-21"
       },
       {
         "symbol": "TEAM",
         "idea": "Own 1 sh at $132.40: CEO/co-founder bought ~$7.1M in 4 rounds since Dec 2 ($124.5-149)",
-        "trigger": "GTC stop $118 resting. ~$126 Dec 18 close (faded from $132 buy, no news). Raise to ~$128 on a close above $145",
+        "trigger": "GTC stop $118 resting. ~$129.5 Dec 21 close. Raise to ~$128 on a close above $145",
         "added": "2026-12-18"
       },
       {
         "symbol": "CLF",
         "idea": "Own 8 sh at $11.05: Goldman Buy ($16 target) + CEO/CFO and a third insider bought ~$2.8M near $11",
-        "trigger": "GTC stop $9.85 resting. ~$11.84 Dec 18 close (+8%). Raise to ~$10.50 on a close above $12",
+        "trigger": "GTC stop $10.50 resting (raised Dec 21). ~$12.40 Dec 21 close. Raise to ~$11.10 (just above cost) on a close above $13",
         "added": "2026-12-14"
       },
       {
         "symbol": "LUMN",
         "idea": "Own 15 sh at $4.41: CEO, CTO and a director bought ~$406K at $3.50-3.88 (Nov 25-Dec 8)",
-        "trigger": "GTC stop $4.45 resting (raised Dec 18). ~$5.25 Dec 18 close. Raise to ~$4.80 on a close above $5.75",
+        "trigger": "GTC stop $4.45 resting. ~$5.27 Dec 21 close (high $5.51). Raise to ~$4.80 on a close above $5.75",
         "added": "2026-12-15"
       },
       {
         "symbol": "GPRE",
         "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; own 8 sh at $12.26",
-        "trigger": "GTC stop $10.90 resting. ~$12.67 Dec 18 close (-5%, no news). Raise to ~$11.70 if it closes above $13.50",
+        "trigger": "GTC stop $10.90 resting. ~$12.86 Dec 21 close. Raise to ~$11.70 if it closes above $13.50",
         "added": "2026-12-03"
       },
       {
         "symbol": "BKD",
         "idea": "CEO + director bought ~$556K at ~$9.1-9.2; own 8 sh at $9.53",
-        "trigger": "GTC stop $9.00 resting (raised Dec 18). ~$10.29 Dec 18 close. Raise to ~$9.50 on a close above $11",
+        "trigger": "GTC stop $9.00 resting. ~$10.42 Dec 21 close. Raise to ~$9.50 on a close above $11",
         "added": "2026-12-02"
       },
       {
         "symbol": "XRN",
         "idea": "Own 2 sh at $33.78: 3 insiders bought $1.43M at ~$32.5 + BMO upgrade ($44 target)",
-        "trigger": "GTC stop $34.00 resting. ~$39.0 Dec 18 close. Raise to ~$36 if it closes above $41",
+        "trigger": "GTC stop $34.00 resting. ~$37.7 Dec 21 close (-2%); ex-dividend $0.16 on Dec 22. Raise to ~$36 if it closes above $41",
         "added": "2026-12-07"
       },
       {
         "symbol": "IESC",
         "idea": "Own 1 sh at $189.94: 3 insiders bought ~$1.16M, latest a director at $187.39 on Dec 7",
-        "trigger": "GTC stop $170 resting. ~$187 Dec 21 open; another insider bought ~$445K Dec 16. Raise to ~$185 if it closes above $205",
+        "trigger": "GTC stop $170 resting. ~$182.5 Dec 21 close. Raise to ~$185 if it closes above $205",
         "added": "2026-11-30"
       },
       {
         "symbol": "BKV",
         "idea": "CEO + 2 directors have now bought ~$1.66M (a director added $582K, reported Dec 13) after a 36% fall on a $2B Eagle Ford deal and withdrawn share offering; Barclays Overweight. Deal funding still unclear.",
-        "trigger": "~$10.67 Dec 18 close; buy ~8 sh only on a close above $12.40; drop if it closes below $9.40",
+        "trigger": "~$10.62 Dec 21 close; buy ~6 sh only on a close above $12.40; drop if it closes below $9.40",
         "added": "2026-12-11"
       },
       {
         "symbol": "CTRN",
         "idea": "Citi Trends: 5 directors bought ~$371K at ~$36-38 (Dec 4-7) after a slide from $46 to $35; ATR ~$2.3",
-        "trigger": "~$36.3 Dec 21 midday (fading); buy 2 shares on a close above $38. Drop if it breaks $32",
+        "trigger": "~$36.4 Dec 21 close; buy 1-2 shares on a close above $38. Drop if it breaks $32",
         "added": "2026-12-10"
       },
       {
         "symbol": "APLD",
         "idea": "Insider cluster: President $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile). Dec 7: announced a $1.49B senior secured notes offering (more debt)",
-        "trigger": "~$11.6 Dec 21 midday (-5%); wait for it to reclaim $13.50. Earnings ~Jan 6",
+        "trigger": "~$11.4 Dec 21 close (-7%); wait for it to reclaim $13.50. Earnings Jan 6",
         "added": "2026-12-02"
       },
       {
         "symbol": "MU",
         "idea": "Sold Dec 7 at $661. Dec 17 results: record revenue $63.6B, $36B buyback, but flat margin outlook; stock -8% to ~$790 on Dec 18",
-        "trigger": "~$803 Dec 18 close (-7% post-earnings); reconsider only if it reclaims ~$840",
+        "trigger": "~$793 Dec 21 close; reconsider only if it reclaims ~$840 (fractional only at this account size)",
         "added": "2026-12-07"
       },
       {
         "symbol": "TSM",
         "idea": "Sold Dec 7 at $339.55 when it broke $345",
-        "trigger": "~$356 Dec 18 close; reconsider on a close above ~$360",
+        "trigger": "~$356.5 Dec 21 close (touched $363, faded); reconsider on a close above ~$360",
         "added": "2026-12-07"
       },
       {
         "symbol": "BORR",
-        "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "~$4.86 Dec 21 midday, right on the $4.85 line; buy ~15 sh only if it CLOSES above $4.85 with some margin (~$4.90), stop ~$4.35",
+        "idea": "Own 15 sh at $5.03: director bought ~$2.1M, analyst upgrade, breakout to a new 6-week high. Ignore the feed's 3-insider cluster: those were at $1.66, far below market, so likely option exercises",
+        "trigger": "GTC stop $4.35 resting. Raise to ~$4.70 on a close above $5.50",
         "added": "2026-11-30"
-      },
-      {
-        "symbol": "BTC/USD",
-        "idea": "Crypto weaker than stocks",
-        "trigger": "Consider a small position only once it holds above $61K",
-        "added": "2026-11-29"
       },
       {
         "symbol": "UEC",
         "idea": "Uranium Energy: CEO, CFO and an EVP bought ~$252K at ~$5.0-5.2 on Dec 11, right after a 16% drop on fiscal Q1 results/production outlook. But the trend is down ($7.5 to $5 since Nov) and RBC/Roth cut targets.",
-        "trigger": "~$5.67 Dec 21 midday (touched $6.04 early); a 4th insider buy was reported Dec 21 (cluster ~$352K). Buy ~15 shares only on a close above $6.00, stop ~$5.00. Drop if it closes below $4.90",
+        "trigger": "~$5.62 Dec 21 close (touched $6.04, faded); buy ~12 shares only on a close above $6.00, stop ~$5.00. Drop if it closes below $4.90",
         "added": "2026-12-14"
       },
       {
         "symbol": "MTDR",
         "idea": "Matador (Permian oil): 6 insiders ~$1.07M incl. CEO $642K at ~$44.25 and $190K at ~$42.3 (Dec 15). Citi downgraded to Neutral ($46 target) Dec 17",
-        "trigger": "~$43.7 Dec 21 midday (hit $44 high); buy 2 shares on a close above $44 (insiders' cost), stop ~$40",
+        "trigger": "~$43.93 Dec 21 close, just short of the line; buy 1 share (cash is limited) on a close above $44, stop ~$40",
         "added": "2026-12-14"
       },
       {
         "symbol": "GRNT",
         "idea": "Granite Ridge (oil & gas royalties): director bought $644K at ~$5.37 on Dec 11, plus 2 other directors; but price slipped to ~$4.85, below the insiders' cost",
-        "trigger": "~$4.93 Dec 18 close; buy ~12 shares only on a close above $5.40, stop ~$4.60",
+        "trigger": "~$5.02 Dec 21 close; buy ~12 shares only on a close above $5.40, stop ~$4.60",
         "added": "2026-12-15"
       },
       {
         "symbol": "MA",
         "idea": "Stopped out Dec 15 at $647.87; still a quality compounder ($16B buyback, 15% dividend raise)",
-        "trigger": "~$659 Dec 21 midday; consider re-buying only after a close above ~$665",
+        "trigger": "~$660 Dec 21 close; consider re-buying (fractional) only after a close above ~$665",
         "added": "2026-12-15"
       },
       {
         "symbol": "USAR",
         "idea": "USA Rare Earth: director Michael Blitzer bought 600K shares (~$2.8M, ~$4.66) on Dec 16 after a crash from $6.4 to $4.4 in three days (Dec 14-16); trend still sharply down from $10 in October, and a big block like this may be an offering allocation",
-        "trigger": "~$5.00 Dec 18 close; buy ~15 shares only on a close above $5.75, stop ~$4.40. Drop if it closes below $4.40",
+        "trigger": "~$5.24 Dec 21 close; Commerce Secretary said Dec 18 the US government has not funded it. Buy ~12 shares only on a close above $5.75, stop ~$4.40. Drop if it closes below $4.40",
         "added": "2026-12-17"
       },
       {
         "symbol": "XPRO",
         "idea": "Expro (oilfield services): CEO bought $258K and a director $102K at ~$10.2-10.3 on Dec 17, after a slide from $13.8 to $9.54",
-        "trigger": "~$10.90 Dec 21 midday; buy ~8 shares only on a close above $11.30, stop ~$9.50",
+        "trigger": "~$10.90 Dec 21 close (high $11.17); buy ~6 shares only on a close above $11.30, stop ~$9.50",
         "added": "2026-12-18"
       }
     ],
@@ -549,7 +548,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 9.0,
-      "lastPrice": 10.515,
+      "lastPrice": 10.42,
       "exitReason": null,
       "notes": "8 whole shares, GTC stop $8.45 resting. +2.5% Dec 9 to $9.90 (high $10.05); Nov occupancy 83.3% reported Dec 8. Raise stop to ~$9.00 if it closes above $10.30. Dec 18: BofA cut its target from $16 to $14 (still well above price). Dec 18 close check: +6% to ~$10.29, so raised the GTC stop from $8.45 to $9.00 (near the insiders' buy price). Raise to ~$9.50 (breakeven) on a close above $11."
     },
@@ -578,7 +577,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 10.9,
-      "lastPrice": 12.57,
+      "lastPrice": 12.855,
       "exitReason": null,
       "notes": "8 whole shares, GTC stop $10.90 resting. Dec 14: +4% at open to $12.58; being removed from a Tortoise decarbonization index (minor selling pressure). Raise to ~$11.70 if it closes above $13.50. Dec 18: gave back 5% to ~$12.67 (no news); still above cost."
     },
@@ -608,7 +607,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 34,
-      "lastPrice": 38.01,
+      "lastPrice": 37.68,
       "exitReason": null,
       "notes": "2 whole shares, GTC stop raised to $34.00 on Dec 15 close (~$38.12, about 3x the ~$1.3 ATR below; locks in a small gain over the $33.78 cost). Dec 11: agreed to sell its outpatient medical portfolio for up to $1.2B. Raise to ~$36 if it closes above $41. Dec 21: declared $0.16 dividend (ex-date Dec 22)."
     },
@@ -639,7 +638,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 170,
-      "lastPrice": 182.88,
+      "lastPrice": 182.5,
       "exitReason": null,
       "notes": "1 share, GTC stop $170 resting (~2x the ~$9.5 daily ATR). Fell to $180 with the Dec 10 market selloff (SPY -2.5%); no company news. Raise to ~$185 if it closes above $205."
     },
@@ -755,10 +754,10 @@
         }
       ],
       "pendingOrders": [],
-      "stopPrice": 9.85,
-      "lastPrice": 12.175,
+      "stopPrice": 10.5,
+      "lastPrice": 12.405,
       "exitReason": null,
-      "notes": "8 whole shares filled at $11.05 at 3:00pm ET Dec 17. Replaced the day stop with a GTC stop at $9.85 (~11% below; below the Dec 14 low). Raise to ~$10.50 on a close above $12. Dec 18: extended its asset-based credit facility to 2031 (eases funding worries)."
+      "notes": "8 whole shares filled at $11.05 at 3:00pm ET Dec 17. Replaced the day stop with a GTC stop at $9.85 (~11% below; below the Dec 14 low). Raise to ~$10.50 on a close above $12. Dec 18: extended its asset-based credit facility to 2031 (eases funding worries). Dec 21 close check: +4% to ~$12.40 (above $12), so raised the GTC stop from $9.85 to $10.50. Raise to ~$11.10 (just above cost) on a close above $13."
     },
     {
       "id": "2026-12-18-TEAM",
@@ -785,7 +784,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 118,
-      "lastPrice": 129.895,
+      "lastPrice": 129.54,
       "exitReason": null,
       "notes": "1 share, GTC stop $118 resting (just below the $120.6 Dec 15 low; ~11% risk, ~$14). Raise to ~$128 if it closes above $145."
     },
@@ -814,9 +813,39 @@
       ],
       "pendingOrders": [],
       "stopPrice": 75.5,
-      "lastPrice": 82.1,
+      "lastPrice": 81.965,
       "exitReason": null,
       "notes": "1 share at $82.16. GTC stop $75.50 (~2.5x the ~$2.7 daily range, below the Dec 8 low of $78.04). Raise to ~$80 on a close above $88."
+    },
+    {
+      "id": "2026-12-21-BORR",
+      "symbol": "BORR",
+      "name": "Borr Drilling",
+      "assetClass": "stock",
+      "direction": "long",
+      "status": "open",
+      "openedAt": "2026-12-21T20:42:04.412Z",
+      "closedAt": null,
+      "thesis": "Offshore oil driller on the watchlist since Nov 30 after a director bought ~$2.1M and an analyst upgrade. It cleared the planned $4.85-4.90 buy line and is trading near $5.03, its highest level in at least six weeks, after four straight up days. It has already run ~55% from its November low near $3.20, so this is a momentum entry and is kept small.",
+      "signals": [
+        "Director bought ~$2.1M",
+        "Analyst upgrade",
+        "Breakout above $4.90 to a 6-week high"
+      ],
+      "fills": [
+        {
+          "t": "2026-12-21T20:42:04.412Z",
+          "side": "buy",
+          "qty": 15,
+          "price": 5.03,
+          "reason": "Planned breakout trigger met near the close; whole shares so a GTC stop can rest"
+        }
+      ],
+      "pendingOrders": [],
+      "stopPrice": 4.35,
+      "lastPrice": 5.03,
+      "exitReason": null,
+      "notes": "15 shares, GTC stop $4.35 (~2.5-3x the ~$0.25 daily range below price; ~$10 risk). Recent CFO/COO/CAO buys in the insider feed were at $1.66, far below market, so they look like option exercises and were not counted as a signal. Raise to ~$4.70 on a close above $5.50."
     }
   ],
   "log": [
@@ -1011,6 +1040,10 @@
     {
       "t": "2026-12-21T17:45:00Z",
       "text": "Midday check (12:41pm ET Mon): account $981.34 (-1.9%) vs S&P +0.2% since start (SPY $730.87). No trades: no fills since the morning Delta buy, no bad news on any holding, and no watchlist name has closed above its buy line yet (BORR $4.86 sits right on its $4.85 line; UEC added a 4th insider buyer but trades $5.67 vs the $6 trigger), so those are judged at the 3:41pm close. All eight holdings have GTC stops. Terminal brief failed again (openbb not installed), so I used Alpaca data."
+    },
+    {
+      "t": "2026-12-21T20:46:00Z",
+      "text": "Close check (3:41pm ET Mon): account $982.84 (-1.7%) vs S&P +0.3% since start (SPY $731.11). Bought 15 shares of Borr Drilling (BORR) at $5.03 as it broke above its planned buy line, with a GTC stop at $4.35, and raised the Cleveland-Cliffs stop to $10.50 after another +4% day. Matador ($43.93 vs $44) just missed its line and UEC faded from $6.04 to $5.62, so I skipped both; all nine holdings have GTC stops overnight. Terminal brief returned no data (network policy blocks Yahoo Finance), so I used Alpaca data."
     }
   ]
 }
