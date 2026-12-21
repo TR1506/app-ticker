@@ -1,962 +1,1007 @@
 {
-  "account": "Alpaca paper trading",
-  "startingCash": 1000,
-  "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-18T20:45:00Z",
-  "snapshot": {
-    "equity": 977.94,
-    "cash": 231.56
+ "account": "Alpaca paper trading",
+ "startingCash": 1000,
+ "startedAt": "2026-11-29T22:24:00Z",
+ "updatedAt": "2026-12-21T14:45:00Z",
+ "snapshot": {
+  "equity": 985.83,
+  "cash": 149.39
+ },
+ "benchmark": {
+  "symbol": "SPY",
+  "name": "S&P 500 (SPY)",
+  "startPrice": 728.86
+ },
+ "equityHistory": [
+  {
+   "t": "2026-11-29T22:24:00Z",
+   "equity": 1000,
+   "spy": 728.86
   },
-  "benchmark": {
-    "symbol": "SPY",
-    "name": "S&P 500 (SPY)",
-    "startPrice": 728.86
+  {
+   "t": "2026-11-30T14:44:00Z",
+   "equity": 1000.19,
+   "spy": 730.99
   },
-  "equityHistory": [
-    {
-      "t": "2026-11-29T22:24:00Z",
-      "equity": 1000,
-      "spy": 728.86
-    },
-    {
-      "t": "2026-11-30T14:44:00Z",
-      "equity": 1000.19,
-      "spy": 730.99
-    },
-    {
-      "t": "2026-11-30T17:46:00Z",
-      "equity": 1001.59,
-      "spy": 732.89
-    },
-    {
-      "t": "2026-11-30T20:45:00Z",
-      "equity": 1002.51,
-      "spy": 734.18
-    },
-    {
-      "t": "2026-12-01T14:50:00Z",
-      "equity": 999.51,
-      "spy": 735.55
-    },
-    {
-      "t": "2026-12-01T17:46:00Z",
-      "equity": 1005.04,
-      "spy": 738.59
-    },
-    {
-      "t": "2026-12-01T20:45:00Z",
-      "equity": 1009.98,
-      "spy": 739.71
-    },
-    {
-      "t": "2026-12-02T14:45:00Z",
-      "equity": 1006.14,
-      "spy": 737.74
-    },
-    {
-      "t": "2026-12-02T17:45:00Z",
-      "equity": 1010.78,
-      "spy": 740.56
-    },
-    {
-      "t": "2026-12-02T20:44:00Z",
-      "equity": 1008.58,
-      "spy": 740.2
-    },
-    {
-      "t": "2026-12-03T14:42:00Z",
-      "equity": 1009.64,
-      "spy": 735.44
-    },
-    {
-      "t": "2026-12-03T20:42:00Z",
-      "equity": 1010.45,
-      "spy": 738.88
-    },
-    {
-      "t": "2026-12-04T14:47:00Z",
-      "equity": 998.17,
-      "spy": 734.43
-    },
-    {
-      "t": "2026-12-04T17:46:00Z",
-      "equity": 998.26,
-      "spy": 730.1
-    },
-    {
-      "t": "2026-12-04T20:46:00Z",
-      "equity": 996.48,
-      "spy": 727.23
-    },
-    {
-      "t": "2026-12-07T14:47:00Z",
-      "equity": 973.56,
-      "spy": 723.15
-    },
-    {
-      "t": "2026-12-07T17:46:00Z",
-      "equity": 969.59,
-      "spy": 719.79
-    },
-    {
-      "t": "2026-12-07T20:46:00Z",
-      "equity": 968.98,
-      "spy": 720.66
-    },
-    {
-      "t": "2026-12-08T14:46:00Z",
-      "equity": 968.56,
-      "spy": 724.05
-    },
-    {
-      "t": "2026-12-08T17:46:00Z",
-      "equity": 966.24,
-      "spy": 722.45
-    },
-    {
-      "t": "2026-12-08T20:46:00Z",
-      "equity": 972.05,
-      "spy": 724.92
-    },
-    {
-      "t": "2026-12-09T20:46:00Z",
-      "equity": 972.4,
-      "spy": 718.46
-    },
-    {
-      "t": "2026-12-10T14:48:00Z",
-      "equity": 970.22,
-      "spy": 724.78
-    },
-    {
-      "t": "2026-12-10T17:46:00Z",
-      "equity": 960.66,
-      "spy": 709.14
-    },
-    {
-      "t": "2026-12-10T20:45:00Z",
-      "equity": 954.19,
-      "spy": 706.25
-    },
-    {
-      "t": "2026-12-11T14:52:00Z",
-      "equity": 948.13,
-      "spy": 702.97
-    },
-    {
-      "t": "2026-12-11T17:46:00Z",
-      "equity": 948.98,
-      "spy": 708.86
-    },
-    {
-      "t": "2026-12-11T20:45:00Z",
-      "equity": 952.05,
-      "spy": 707.27
-    },
-    {
-      "t": "2026-12-14T14:58:00Z",
-      "equity": 957.01,
-      "spy": 710.38
-    },
-    {
-      "t": "2026-12-14T17:48:00Z",
-      "equity": 950.18,
-      "spy": 701.14
-    },
-    {
-      "t": "2026-12-14T20:46:00Z",
-      "equity": 953.32,
-      "spy": 700.05
-    },
-    {
-      "t": "2026-12-15T14:50:00Z",
-      "equity": 955.65,
-      "spy": 700.03
-    },
-    {
-      "t": "2026-12-15T17:50:00Z",
-      "equity": 945.77,
-      "spy": 692.13
-    },
-    {
-      "t": "2026-12-15T20:45:00Z",
-      "equity": 941.97,
-      "spy": 692.04
-    },
-    {
-      "t": "2026-12-16T14:50:00Z",
-      "equity": 951.94,
-      "spy": 690.72
-    },
-    {
-      "t": "2026-12-16T17:50:00Z",
-      "equity": 946.53,
-      "spy": 692.86
-    },
-    {
-      "t": "2026-12-16T20:45:00Z",
-      "equity": 954.11,
-      "spy": 697.53
-    },
-    {
-      "t": "2026-12-17T14:45:00Z",
-      "equity": 962.17,
-      "spy": 707.75
-    },
-    {
-      "t": "2026-12-17T17:50:00Z",
-      "equity": 966.91,
-      "spy": 716.13
-    },
-    {
-      "t": "2026-12-17T20:45:00Z",
-      "equity": 968.66,
-      "spy": 717.54
-    },
-    {
-      "t": "2026-12-18T14:46:00Z",
-      "equity": 971.6,
-      "spy": 716.74
-    },
-    {
-      "t": "2026-12-18T17:45:00Z",
-      "equity": 974.5,
-      "spy": 726.02
-    },
-    {
-      "t": "2026-12-18T20:45:00Z",
-      "equity": 977.94,
-      "spy": 727.14
-    }
+  {
+   "t": "2026-11-30T17:46:00Z",
+   "equity": 1001.59,
+   "spy": 732.89
+  },
+  {
+   "t": "2026-11-30T20:45:00Z",
+   "equity": 1002.51,
+   "spy": 734.18
+  },
+  {
+   "t": "2026-12-01T14:50:00Z",
+   "equity": 999.51,
+   "spy": 735.55
+  },
+  {
+   "t": "2026-12-01T17:46:00Z",
+   "equity": 1005.04,
+   "spy": 738.59
+  },
+  {
+   "t": "2026-12-01T20:45:00Z",
+   "equity": 1009.98,
+   "spy": 739.71
+  },
+  {
+   "t": "2026-12-02T14:45:00Z",
+   "equity": 1006.14,
+   "spy": 737.74
+  },
+  {
+   "t": "2026-12-02T17:45:00Z",
+   "equity": 1010.78,
+   "spy": 740.56
+  },
+  {
+   "t": "2026-12-02T20:44:00Z",
+   "equity": 1008.58,
+   "spy": 740.2
+  },
+  {
+   "t": "2026-12-03T14:42:00Z",
+   "equity": 1009.64,
+   "spy": 735.44
+  },
+  {
+   "t": "2026-12-03T20:42:00Z",
+   "equity": 1010.45,
+   "spy": 738.88
+  },
+  {
+   "t": "2026-12-04T14:47:00Z",
+   "equity": 998.17,
+   "spy": 734.43
+  },
+  {
+   "t": "2026-12-04T17:46:00Z",
+   "equity": 998.26,
+   "spy": 730.1
+  },
+  {
+   "t": "2026-12-04T20:46:00Z",
+   "equity": 996.48,
+   "spy": 727.23
+  },
+  {
+   "t": "2026-12-07T14:47:00Z",
+   "equity": 973.56,
+   "spy": 723.15
+  },
+  {
+   "t": "2026-12-07T17:46:00Z",
+   "equity": 969.59,
+   "spy": 719.79
+  },
+  {
+   "t": "2026-12-07T20:46:00Z",
+   "equity": 968.98,
+   "spy": 720.66
+  },
+  {
+   "t": "2026-12-08T14:46:00Z",
+   "equity": 968.56,
+   "spy": 724.05
+  },
+  {
+   "t": "2026-12-08T17:46:00Z",
+   "equity": 966.24,
+   "spy": 722.45
+  },
+  {
+   "t": "2026-12-08T20:46:00Z",
+   "equity": 972.05,
+   "spy": 724.92
+  },
+  {
+   "t": "2026-12-09T20:46:00Z",
+   "equity": 972.4,
+   "spy": 718.46
+  },
+  {
+   "t": "2026-12-10T14:48:00Z",
+   "equity": 970.22,
+   "spy": 724.78
+  },
+  {
+   "t": "2026-12-10T17:46:00Z",
+   "equity": 960.66,
+   "spy": 709.14
+  },
+  {
+   "t": "2026-12-10T20:45:00Z",
+   "equity": 954.19,
+   "spy": 706.25
+  },
+  {
+   "t": "2026-12-11T14:52:00Z",
+   "equity": 948.13,
+   "spy": 702.97
+  },
+  {
+   "t": "2026-12-11T17:46:00Z",
+   "equity": 948.98,
+   "spy": 708.86
+  },
+  {
+   "t": "2026-12-11T20:45:00Z",
+   "equity": 952.05,
+   "spy": 707.27
+  },
+  {
+   "t": "2026-12-14T14:58:00Z",
+   "equity": 957.01,
+   "spy": 710.38
+  },
+  {
+   "t": "2026-12-14T17:48:00Z",
+   "equity": 950.18,
+   "spy": 701.14
+  },
+  {
+   "t": "2026-12-14T20:46:00Z",
+   "equity": 953.32,
+   "spy": 700.05
+  },
+  {
+   "t": "2026-12-15T14:50:00Z",
+   "equity": 955.65,
+   "spy": 700.03
+  },
+  {
+   "t": "2026-12-15T17:50:00Z",
+   "equity": 945.77,
+   "spy": 692.13
+  },
+  {
+   "t": "2026-12-15T20:45:00Z",
+   "equity": 941.97,
+   "spy": 692.04
+  },
+  {
+   "t": "2026-12-16T14:50:00Z",
+   "equity": 951.94,
+   "spy": 690.72
+  },
+  {
+   "t": "2026-12-16T17:50:00Z",
+   "equity": 946.53,
+   "spy": 692.86
+  },
+  {
+   "t": "2026-12-16T20:45:00Z",
+   "equity": 954.11,
+   "spy": 697.53
+  },
+  {
+   "t": "2026-12-17T14:45:00Z",
+   "equity": 962.17,
+   "spy": 707.75
+  },
+  {
+   "t": "2026-12-17T17:50:00Z",
+   "equity": 966.91,
+   "spy": 716.13
+  },
+  {
+   "t": "2026-12-17T20:45:00Z",
+   "equity": 968.66,
+   "spy": 717.54
+  },
+  {
+   "t": "2026-12-18T14:46:00Z",
+   "equity": 971.6,
+   "spy": 716.74
+  },
+  {
+   "t": "2026-12-18T17:45:00Z",
+   "equity": 974.5,
+   "spy": 726.02
+  },
+  {
+   "t": "2026-12-18T20:45:00Z",
+   "equity": 977.94,
+   "spy": 727.14
+  },
+  {
+   "t": "2026-12-21T14:45:00Z",
+   "equity": 985.83,
+   "spy": 730.5
+  }
+ ],
+ "plan": {
+  "updatedAt": "2026-12-21T14:45:00Z",
+  "marketView": "SPY opened Monday ~+0.4% at ~$730, a new high for this account's tracking period. Holiday week (early close Dec 24) means thin trading; all holdings flat to slightly up with no bad news. Added Delta after Berkshire's $308M open-market buy; keep sizes small and lean on resting stops.",
+  "watchlist": [
+   {
+    "symbol": "DAL",
+    "idea": "Own 1 sh at $82.16: Berkshire bought ~$308M at $79.4-82 (Dec 16-18), stake now 10.6%",
+    "trigger": "GTC stop $75.50 resting. Raise to ~$80 on a close above $88. Earnings ~mid-Jan",
+    "added": "2026-12-21"
+   },
+   {
+    "symbol": "TEAM",
+    "idea": "Own 1 sh at $132.40: CEO/co-founder bought ~$7.1M in 4 rounds since Dec 2 ($124.5-149)",
+    "trigger": "GTC stop $118 resting. ~$126 Dec 18 close (faded from $132 buy, no news). Raise to ~$128 on a close above $145",
+    "added": "2026-12-18"
+   },
+   {
+    "symbol": "CLF",
+    "idea": "Own 8 sh at $11.05: Goldman Buy ($16 target) + CEO/CFO and a third insider bought ~$2.8M near $11",
+    "trigger": "GTC stop $9.85 resting. ~$11.84 Dec 18 close (+8%). Raise to ~$10.50 on a close above $12",
+    "added": "2026-12-14"
+   },
+   {
+    "symbol": "LUMN",
+    "idea": "Own 15 sh at $4.41: CEO, CTO and a director bought ~$406K at $3.50-3.88 (Nov 25-Dec 8)",
+    "trigger": "GTC stop $4.45 resting (raised Dec 18). ~$5.25 Dec 18 close. Raise to ~$4.80 on a close above $5.75",
+    "added": "2026-12-15"
+   },
+   {
+    "symbol": "GPRE",
+    "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; own 8 sh at $12.26",
+    "trigger": "GTC stop $10.90 resting. ~$12.67 Dec 18 close (-5%, no news). Raise to ~$11.70 if it closes above $13.50",
+    "added": "2026-12-03"
+   },
+   {
+    "symbol": "BKD",
+    "idea": "CEO + director bought ~$556K at ~$9.1-9.2; own 8 sh at $9.53",
+    "trigger": "GTC stop $9.00 resting (raised Dec 18). ~$10.29 Dec 18 close. Raise to ~$9.50 on a close above $11",
+    "added": "2026-12-02"
+   },
+   {
+    "symbol": "XRN",
+    "idea": "Own 2 sh at $33.78: 3 insiders bought $1.43M at ~$32.5 + BMO upgrade ($44 target)",
+    "trigger": "GTC stop $34.00 resting. ~$39.0 Dec 18 close. Raise to ~$36 if it closes above $41",
+    "added": "2026-12-07"
+   },
+   {
+    "symbol": "IESC",
+    "idea": "Own 1 sh at $189.94: 3 insiders bought ~$1.16M, latest a director at $187.39 on Dec 7",
+    "trigger": "GTC stop $170 resting. ~$187 Dec 21 open; another insider bought ~$445K Dec 16. Raise to ~$185 if it closes above $205",
+    "added": "2026-11-30"
+   },
+   {
+    "symbol": "BKV",
+    "idea": "CEO + 2 directors have now bought ~$1.66M (a director added $582K, reported Dec 13) after a 36% fall on a $2B Eagle Ford deal and withdrawn share offering; Barclays Overweight. Deal funding still unclear.",
+    "trigger": "~$10.67 Dec 18 close; buy ~8 sh only on a close above $12.40; drop if it closes below $9.40",
+    "added": "2026-12-11"
+   },
+   {
+    "symbol": "CTRN",
+    "idea": "Citi Trends: 5 directors bought ~$371K at ~$36-38 (Dec 4-7) after a slide from $46 to $35; ATR ~$2.3",
+    "trigger": "~$36.9 Dec 21 morning; buy 2 shares on a close above $38. Drop if it breaks $32",
+    "added": "2026-12-10"
+   },
+   {
+    "symbol": "APLD",
+    "idea": "Insider cluster: President $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile). Dec 7: announced a $1.49B senior secured notes offering (more debt)",
+    "trigger": "~$12.11 Dec 18 close; wait for it to reclaim $13.50. Earnings ~Jan 6",
+    "added": "2026-12-02"
+   },
+   {
+    "symbol": "MU",
+    "idea": "Sold Dec 7 at $661. Dec 17 results: record revenue $63.6B, $36B buyback, but flat margin outlook; stock -8% to ~$790 on Dec 18",
+    "trigger": "~$803 Dec 18 close (-7% post-earnings); reconsider only if it reclaims ~$840",
+    "added": "2026-12-07"
+   },
+   {
+    "symbol": "TSM",
+    "idea": "Sold Dec 7 at $339.55 when it broke $345",
+    "trigger": "~$356 Dec 18 close; reconsider on a close above ~$360",
+    "added": "2026-12-07"
+   },
+   {
+    "symbol": "BORR",
+    "idea": "Director bought ~$2.1M; analyst upgrade",
+    "trigger": "~$4.92 Dec 21 morning, above the $4.85 line intraday; buy ~15 sh only if it CLOSES above $4.85 (stop ~$4.35)",
+    "added": "2026-11-30"
+   },
+   {
+    "symbol": "BTC/USD",
+    "idea": "Crypto weaker than stocks",
+    "trigger": "Consider a small position only once it holds above $61K",
+    "added": "2026-11-29"
+   },
+   {
+    "symbol": "UEC",
+    "idea": "Uranium Energy: CEO, CFO and an EVP bought ~$252K at ~$5.0-5.2 on Dec 11, right after a 16% drop on fiscal Q1 results/production outlook. But the trend is down ($7.5 to $5 since Nov) and RBC/Roth cut targets.",
+    "trigger": "~$5.86 Dec 21 morning (touched $6.04); buy ~15 shares only on a close above $6.00, stop ~$5.00. Drop if it closes below $4.90",
+    "added": "2026-12-14"
+   },
+   {
+    "symbol": "MTDR",
+    "idea": "Matador (Permian oil): 6 insiders ~$1.07M incl. CEO $642K at ~$44.25 and $190K at ~$42.3 (Dec 15). Citi downgraded to Neutral ($46 target) Dec 17",
+    "trigger": "~$43.2 Dec 18 close; buy 2 shares on a close above $44 (insiders' cost), stop ~$40",
+    "added": "2026-12-14"
+   },
+   {
+    "symbol": "GRNT",
+    "idea": "Granite Ridge (oil & gas royalties): director bought $644K at ~$5.37 on Dec 11, plus 2 other directors; but price slipped to ~$4.85, below the insiders' cost",
+    "trigger": "~$4.93 Dec 18 close; buy ~12 shares only on a close above $5.40, stop ~$4.60",
+    "added": "2026-12-15"
+   },
+   {
+    "symbol": "MA",
+    "idea": "Stopped out Dec 15 at $647.87; still a quality compounder ($16B buyback, 15% dividend raise)",
+    "trigger": "~$654.6 Dec 18 close; consider re-buying only after a close above ~$665",
+    "added": "2026-12-15"
+   },
+   {
+    "symbol": "USAR",
+    "idea": "USA Rare Earth: director Michael Blitzer bought 600K shares (~$2.8M, ~$4.66) on Dec 16 after a crash from $6.4 to $4.4 in three days (Dec 14-16); trend still sharply down from $10 in October, and a big block like this may be an offering allocation",
+    "trigger": "~$5.00 Dec 18 close; buy ~15 shares only on a close above $5.75, stop ~$4.40. Drop if it closes below $4.40",
+    "added": "2026-12-17"
+   },
+   {
+    "symbol": "XPRO",
+    "idea": "Expro (oilfield services): CEO bought $258K and a director $102K at ~$10.2-10.3 on Dec 17, after a slide from $13.8 to $9.54",
+    "trigger": "~$11.05 Dec 21 morning; buy ~8 shares only on a close above $11.30, stop ~$9.50",
+    "added": "2026-12-18"
+   }
   ],
-  "plan": {
-    "updatedAt": "2026-12-18T20:45:00Z",
-    "marketView": "SPY closed the week strong (~$727, +1.1% Fri) despite triple-witching chop. Holdings mostly green (LUMN +8.7%, CLF +8%, BKD +6%); GPRE -5% and TEAM -2% with no news. Holiday-shortened week ahead (early close Dec 24) usually means thin trading; keep sizes small and lean on resting stops.",
-    "watchlist": [
-      {
-        "symbol": "TEAM",
-        "idea": "Own 1 sh at $132.40: CEO/co-founder bought ~$7.1M in 4 rounds since Dec 2 ($124.5-149)",
-        "trigger": "GTC stop $118 resting. ~$126 Dec 18 close (faded from $132 buy, no news). Raise to ~$128 on a close above $145",
-        "added": "2026-12-18"
-      },
-      {
-        "symbol": "CLF",
-        "idea": "Own 8 sh at $11.05: Goldman Buy ($16 target) + CEO/CFO and a third insider bought ~$2.8M near $11",
-        "trigger": "GTC stop $9.85 resting. ~$11.84 Dec 18 close (+8%). Raise to ~$10.50 on a close above $12",
-        "added": "2026-12-14"
-      },
-      {
-        "symbol": "LUMN",
-        "idea": "Own 15 sh at $4.41: CEO, CTO and a director bought ~$406K at $3.50-3.88 (Nov 25-Dec 8)",
-        "trigger": "GTC stop $4.45 resting (raised Dec 18). ~$5.25 Dec 18 close. Raise to ~$4.80 on a close above $5.75",
-        "added": "2026-12-15"
-      },
-      {
-        "symbol": "GPRE",
-        "idea": "Insider cluster: 5 insiders incl. CEO and CFO bought ~$347K at ~$11.70; own 8 sh at $12.26",
-        "trigger": "GTC stop $10.90 resting. ~$12.67 Dec 18 close (-5%, no news). Raise to ~$11.70 if it closes above $13.50",
-        "added": "2026-12-03"
-      },
-      {
-        "symbol": "BKD",
-        "idea": "CEO + director bought ~$556K at ~$9.1-9.2; own 8 sh at $9.53",
-        "trigger": "GTC stop $9.00 resting (raised Dec 18). ~$10.29 Dec 18 close. Raise to ~$9.50 on a close above $11",
-        "added": "2026-12-02"
-      },
-      {
-        "symbol": "XRN",
-        "idea": "Own 2 sh at $33.78: 3 insiders bought $1.43M at ~$32.5 + BMO upgrade ($44 target)",
-        "trigger": "GTC stop $34.00 resting. ~$39.0 Dec 18 close. Raise to ~$36 if it closes above $41",
-        "added": "2026-12-07"
-      },
-      {
-        "symbol": "IESC",
-        "idea": "Own 1 sh at $189.94: 3 insiders bought ~$1.16M, latest a director at $187.39 on Dec 7",
-        "trigger": "GTC stop $170 resting. ~$185.1 Dec 18 close. Raise to ~$185 if it closes above $205",
-        "added": "2026-11-30"
-      },
-      {
-        "symbol": "BKV",
-        "idea": "CEO + 2 directors have now bought ~$1.66M (a director added $582K, reported Dec 13) after a 36% fall on a $2B Eagle Ford deal and withdrawn share offering; Barclays Overweight. Deal funding still unclear.",
-        "trigger": "~$10.67 Dec 18 close; buy ~8 sh only on a close above $12.40; drop if it closes below $9.40",
-        "added": "2026-12-11"
-      },
-      {
-        "symbol": "CTRN",
-        "idea": "Citi Trends: 5 directors bought ~$371K at ~$36-38 (Dec 4-7) after a slide from $46 to $35; ATR ~$2.3",
-        "trigger": "~$37.47 Dec 18 close (+5%), just under; buy 2 shares on a close above $38. Drop if it breaks $32",
-        "added": "2026-12-10"
-      },
-      {
-        "symbol": "APLD",
-        "idea": "Insider cluster: President $968K at $12.91, director $276K at $13.79 (AI data centers; very volatile). Dec 7: announced a $1.49B senior secured notes offering (more debt)",
-        "trigger": "~$12.11 Dec 18 close; wait for it to reclaim $13.50. Earnings ~Jan 6",
-        "added": "2026-12-02"
-      },
-      {
-        "symbol": "MU",
-        "idea": "Sold Dec 7 at $661. Dec 17 results: record revenue $63.6B, $36B buyback, but flat margin outlook; stock -8% to ~$790 on Dec 18",
-        "trigger": "~$803 Dec 18 close (-7% post-earnings); reconsider only if it reclaims ~$840",
-        "added": "2026-12-07"
-      },
-      {
-        "symbol": "TSM",
-        "idea": "Sold Dec 7 at $339.55 when it broke $345",
-        "trigger": "~$356 Dec 18 close; reconsider on a close above ~$360",
-        "added": "2026-12-07"
-      },
-      {
-        "symbol": "BORR",
-        "idea": "Director bought ~$2.1M; analyst upgrade",
-        "trigger": "~$4.82 Dec 18 close, just under the line; buy ~15 sh on a CLOSE above $4.85 (stop ~$4.35)",
-        "added": "2026-11-30"
-      },
-      {
-        "symbol": "BTC/USD",
-        "idea": "Crypto weaker than stocks",
-        "trigger": "Consider a small position only once it holds above $61K",
-        "added": "2026-11-29"
-      },
-      {
-        "symbol": "UEC",
-        "idea": "Uranium Energy: CEO, CFO and an EVP bought ~$252K at ~$5.0-5.2 on Dec 11, right after a 16% drop on fiscal Q1 results/production outlook. But the trend is down ($7.5 to $5 since Nov) and RBC/Roth cut targets.",
-        "trigger": "~$5.66 Dec 18 close; buy ~15 shares only on a close above $6.00, stop ~$5.00. Drop if it closes below $4.90",
-        "added": "2026-12-14"
-      },
-      {
-        "symbol": "MTDR",
-        "idea": "Matador (Permian oil): 6 insiders ~$1.07M incl. CEO $642K at ~$44.25 and $190K at ~$42.3 (Dec 15). Citi downgraded to Neutral ($46 target) Dec 17",
-        "trigger": "~$43.2 Dec 18 close; buy 2 shares on a close above $44 (insiders' cost), stop ~$40",
-        "added": "2026-12-14"
-      },
-      {
-        "symbol": "GRNT",
-        "idea": "Granite Ridge (oil & gas royalties): director bought $644K at ~$5.37 on Dec 11, plus 2 other directors; but price slipped to ~$4.85, below the insiders' cost",
-        "trigger": "~$4.93 Dec 18 close; buy ~12 shares only on a close above $5.40, stop ~$4.60",
-        "added": "2026-12-15"
-      },
-      {
-        "symbol": "MA",
-        "idea": "Stopped out Dec 15 at $647.87; still a quality compounder ($16B buyback, 15% dividend raise)",
-        "trigger": "~$654.6 Dec 18 close; consider re-buying only after a close above ~$665",
-        "added": "2026-12-15"
-      },
-      {
-        "symbol": "USAR",
-        "idea": "USA Rare Earth: director Michael Blitzer bought 600K shares (~$2.8M, ~$4.66) on Dec 16 after a crash from $6.4 to $4.4 in three days (Dec 14-16); trend still sharply down from $10 in October, and a big block like this may be an offering allocation",
-        "trigger": "~$5.00 Dec 18 close; buy ~15 shares only on a close above $5.75, stop ~$4.40. Drop if it closes below $4.40",
-        "added": "2026-12-17"
-      },
-      {
-        "symbol": "XPRO",
-        "idea": "Expro (oilfield services): CEO bought $258K and a director $102K at ~$10.2-10.3 on Dec 17, after a slide from $13.8 to $9.54",
-        "trigger": "~$10.78 Dec 18 close; buy ~8 shares only on a close above $11.30, stop ~$9.50",
-        "added": "2026-12-18"
-      }
-    ],
-    "upcoming": [
-      {
-        "date": "2026-12-24",
-        "event": "Christmas Eve: early 1pm ET close; markets closed Dec 25"
-      }
-    ]
-  },
-  "trades": [
-    {
-      "id": "2026-11-30-MA",
-      "symbol": "MA",
-      "name": "Mastercard",
-      "assetClass": "stock",
-      "status": "closed",
-      "openedAt": "2026-11-30T14:30:00.853Z",
-      "closedAt": "2026-12-15T15:12:23Z",
-      "thesis": "4 tracked funds bought or added last quarter (Citadel, Bridgewater, Renaissance, Point72). Strongest trend of the group, near its high, analysts raising targets, strong Black Friday spending data.",
-      "signals": [
-        "13F: 4 funds new/added Q3 2026",
-        "Uptrend near all-time high"
-      ],
-      "fills": [
-        {
-          "t": "2026-11-30T14:30:00.853Z",
-          "side": "buy",
-          "qty": 0.374971875,
-          "price": 666.69,
-          "reason": "Initial buy at Monday's open"
-        },
-        {
-          "t": "2026-12-15T15:12:23Z",
-          "side": "sell",
-          "qty": 0.374971875,
-          "price": 647.874,
-          "reason": "Protective $648 day stop triggered as MA slid with the market (SPY -0.7%); no company-specific bad news"
-        }
-      ],
-      "pendingOrders": [],
-      "lastPrice": 643.27,
-      "exitReason": "Stop-loss hit at $647.87 (-2.8%, about -$7.06) after breaking below its early-December range",
-      "stopPrice": 648,
-      "notes": "Fractional, so no GTC stop allowed. $648 DAY stop re-placed at the Dec 15 9:41am run (expires at the close). UBS, BofA and Deutsche Bank targets $800."
-    },
-    {
-      "id": "2026-11-30-MSFT",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "assetClass": "stock",
-      "status": "closed",
-      "openedAt": "2026-11-30T14:30:00.894Z",
-      "closedAt": "2026-12-01T17:44:22.483Z",
-      "thesis": "Citadel, Two Sigma and Point72 all added; it's a top position for Two Sigma and Point72. About 10% below its October high after the November market drop.",
-      "signals": [
-        "13F: 3 funds added Q3 2026",
-        "Pullback from highs"
-      ],
-      "fills": [
-        {
-          "t": "2026-11-30T14:30:00.894Z",
-          "side": "buy",
-          "qty": 0.404625096,
-          "price": 494.26,
-          "reason": "Initial buy at Monday's open"
-        },
-        {
-          "t": "2026-12-01T17:44:22.483Z",
-          "side": "sell",
-          "qty": 0.404625096,
-          "price": 474.776,
-          "reason": "Cut: lagging a rising market 3 days in a row"
-        }
-      ],
-      "pendingOrders": [],
-      "lastPrice": 474.78,
-      "exitReason": "Thesis broke: fell ~4% while the S&P and Nasdaq rose for three straight days, with no news to explain it. Lost ~$7.88 (-3.9%); money moved into the stronger chip trade (TSM).",
-      "stopPrice": null,
-      "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $468 placed each morning run."
-    },
-    {
-      "id": "2026-11-30-TSM",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "assetClass": "stock",
-      "status": "closed",
-      "openedAt": "2026-11-30T14:30:01.470Z",
-      "closedAt": "2026-12-07T14:42:26.534Z",
-      "thesis": "Bridgewater, Two Sigma and D. E. Shaw added. The leading chipmaker, down about 25% from its October high in the chip-stock selloff.",
-      "signals": [
-        "13F: 3 funds added Q3 2026",
-        "Chip selloff, starting to bounce"
-      ],
-      "fills": [
-        {
-          "t": "2026-11-30T14:30:01.470Z",
-          "side": "buy",
-          "qty": 0.409808743,
-          "price": 366,
-          "reason": "Initial buy at Monday's open"
-        },
-        {
-          "t": "2026-12-01T17:44:22.711Z",
-          "side": "buy",
-          "qty": 0.264951376,
-          "price": 377.39,
-          "reason": "Add: held above $360 for 3 days and chips leading the market (SMH +3.7% today)"
-        },
-        {
-          "t": "2026-12-07T14:42:26.534Z",
-          "side": "sell",
-          "qty": 0.674760119,
-          "price": 339.552,
-          "reason": "Broke the $345 cut level as the chip selloff deepened (SMH -4.8% today, ~-10% in 2 days)"
-        }
-      ],
-      "pendingOrders": [],
-      "lastPrice": 339.55,
-      "exitReason": "Stop level hit: fell below $345 in a sector-wide chip selloff",
-      "stopPrice": null,
-      "notes": "Sold all 0.6748 sh at $339.55 vs ~$370.47 avg cost (~-8.3%, ~-$20.9). Fractional, so the stop was executed manually at the 9:41am check."
-    },
-    {
-      "id": "2026-11-30-MU",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "assetClass": "stock",
-      "status": "closed",
-      "openedAt": "2026-11-30T14:30:01.924Z",
-      "closedAt": "2026-12-07T14:42:26.772Z",
-      "thesis": "4 funds added, with big positions at Renaissance and Bridgewater. Next year's AI memory (HBM) capacity is mostly sold out. Down about 40% from its high, so higher risk: kept smaller.",
-      "signals": [
-        "13F: 4 funds added Q3 2026",
-        "HBM capacity booked for next year"
-      ],
-      "fills": [
-        {
-          "t": "2026-11-30T14:30:01.924Z",
-          "side": "buy",
-          "qty": 0.222207407,
-          "price": 675,
-          "reason": "Initial buy at Monday's open"
-        },
-        {
-          "t": "2026-12-07T14:42:26.772Z",
-          "side": "sell",
-          "qty": 0.222207407,
-          "price": 660.922,
-          "reason": "Bernstein downgrade (target cut $1,300 to $760, warns memory advantage could flip) + chip selloff; down 9% today and at the $655 stop area"
-        }
-      ],
-      "pendingOrders": [],
-      "lastPrice": 660.92,
-      "exitReason": "Thesis weakened: Bernstein downgrade and chip-sector breakdown, at the stop level, earnings Dec 17",
-      "stopPrice": null,
-      "notes": "Sold all 0.2222 sh at $660.92 vs $675 entry (~-2.1%, ~-$3.1). Was +12.6% on Dec 3 before the chip selloff."
-    },
-    {
-      "id": "2026-12-02-BKD",
-      "symbol": "BKD",
-      "name": "Brookdale Senior Living",
-      "assetClass": "stock",
-      "status": "open",
-      "openedAt": "2026-12-02T17:44:37.759Z",
-      "closedAt": null,
-      "thesis": "CEO and a director bought ~$556K of stock on Dec 1 at $9.10-9.22, after a slide from $14 to ~$9. The stock has been basing around $9 for 3 weeks; aging population is a long-term tailwind for senior living. Small speculative position bought within ~4% of the insiders' price.",
-      "signals": [
-        "Insider cluster: CEO + director bought ~$556K at ~$9.1-9.2",
-        "Basing near $9 after 35% drop"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-02T17:44:37.759Z",
-          "side": "buy",
-          "qty": 8,
-          "price": 9.53,
-          "reason": "Insider cluster buy near the insiders' price; whole shares so a GTC stop can rest at the broker"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 9.0,
-      "lastPrice": 10.29,
-      "exitReason": null,
-      "notes": "8 whole shares, GTC stop $8.45 resting. +2.5% Dec 9 to $9.90 (high $10.05); Nov occupancy 83.3% reported Dec 8. Raise stop to ~$9.00 if it closes above $10.30. Dec 18: BofA cut its target from $16 to $14 (still well above price). Dec 18 close check: +6% to ~$10.29, so raised the GTC stop from $8.45 to $9.00 (near the insiders' buy price). Raise to ~$9.50 (breakeven) on a close above $11."
-    },
-    {
-      "id": "2026-12-03-GPRE",
-      "symbol": "GPRE",
-      "name": "Green Plains",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "open",
-      "openedAt": "2026-12-03T17:19:43.323Z",
-      "closedAt": null,
-      "thesis": "Five insiders (CEO, CFO, SVP Trading and 2 directors) bought ~$347K of stock on Dec 2 at ~$11.66-11.74, the largest insider cluster in the feed. Company also started a strategic review of its Fluid Quip unit (possible sale) on Nov 30. Small, volatile ethanol producer, so kept to a small position.",
-      "signals": [
-        "5 insiders bought ~$347K (Dec 2)",
-        "Strategic review of Fluid Quip unit"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-03T17:19:43.323Z",
-          "side": "buy",
-          "qty": 8,
-          "price": 12.26,
-          "reason": "Initial buy on insider cluster (placed manually at user's request)"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 10.9,
-      "lastPrice": 12.67,
-      "exitReason": null,
-      "notes": "8 whole shares, GTC stop $10.90 resting. Dec 14: +4% at open to $12.58; being removed from a Tortoise decarbonization index (minor selling pressure). Raise to ~$11.70 if it closes above $13.50. Dec 18: gave back 5% to ~$12.67 (no news); still above cost."
-    },
-    {
-      "id": "2026-12-07-XRN",
-      "symbol": "XRN",
-      "name": "Chiron Real Estate",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "open",
-      "openedAt": "2026-12-08T14:42:08.079Z",
-      "closedAt": null,
-      "thesis": "Three insiders (a director with $1.3M, plus the CEO and CIO) bought ~$1.43M of stock Dec 2-4 at ~$32.5, right after a $365M senior housing acquisition. Trying to buy near the insiders' price rather than chase last week's 25% jump. Thinly traded, so a limit order and a tiny position.",
-      "signals": [
-        "3 insiders bought ~$1.43M (Dec 2-4)",
-        "$365M senior housing deal",
-        "BMO upgrade to Outperform, $44 target (Dec 7)"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-08T14:42:08.079Z",
-          "side": "buy",
-          "qty": 2,
-          "price": 33.78,
-          "reason": "Raised limit from $33 to $34.25 after BMO upgraded XRN to Outperform ($44 target) overnight; filled at $33.78, ~4% above the insiders' ~$32.5"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 34,
-      "lastPrice": 39.01,
-      "exitReason": null,
-      "notes": "2 whole shares, GTC stop raised to $34.00 on Dec 15 close (~$38.12, about 3x the ~$1.3 ATR below; locks in a small gain over the $33.78 cost). Dec 11: agreed to sell its outpatient medical portfolio for up to $1.2B. Raise to ~$36 if it closes above $41."
-    },
-    {
-      "id": "2026-12-10-IESC",
-      "symbol": "IESC",
-      "name": "IES Holdings",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "open",
-      "openedAt": "2026-12-10T14:46:55.195Z",
-      "closedAt": null,
-      "thesis": "Three insiders have now bought ~$1.16M: a director $653K at $163 and the CEO at $167 (Nov 24), and another director $468K at $187.39 on Dec 7 - right at today's price, after a pullback from $210 to ~$183. Electrical contractor benefiting from data-center buildout; chips (SMH) and memory (MU +5%) firm this morning.",
-      "signals": [
-        "3 insiders bought ~$1.16M (Nov 24 - Dec 7)",
-        "Director bought $468K at $187.39 on Dec 7",
-        "Bounced off $180 after 13% pullback"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-10T14:46:55.195Z",
-          "side": "buy",
-          "qty": 1,
-          "price": 189.94,
-          "reason": "Fresh director buy at the current price strengthened the insider cluster; bought 1 whole share so a GTC stop can rest"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 170,
-      "lastPrice": 185.14,
-      "exitReason": null,
-      "notes": "1 share, GTC stop $170 resting (~2x the ~$9.5 daily ATR). Fell to $180 with the Dec 10 market selloff (SPY -2.5%); no company news. Raise to ~$185 if it closes above $205."
-    },
-    {
-      "id": "2026-12-10-CLF",
-      "symbol": "CLF",
-      "name": "Cleveland-Cliffs",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "closed",
-      "openedAt": "2026-12-10T20:42:16.589Z",
-      "closedAt": "2026-12-14T16:38:32.638Z",
-      "thesis": "The CEO and the CFO each bought 100,000 shares (~$1.1M each) on Dec 10 at ~$11.04-11.13, plus an EVP ~$100K - the largest same-day insider buying in the feed, at today's price. Steel maker has traded in a $10.5-14.5 range since summer and is near the bottom of it. Small position with a stop under the November lows.",
-      "signals": [
-        "CEO + CFO bought ~$2.2M on Dec 10 at ~$11.1",
-        "3 insiders total ~$2.3M",
-        "Near bottom of $10.5-14.5 range"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-10T20:42:16.589Z",
-          "side": "buy",
-          "qty": 10,
-          "price": 11.01,
-          "reason": "Bought at/below the price the CEO and CFO paid the same day"
-        },
-        {
-          "t": "2026-12-14T16:38:32.638Z",
-          "side": "sell",
-          "qty": 10,
-          "price": 9.95,
-          "reason": "GTC protective stop at $9.95 triggered as CLF broke its November low"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 9.95,
-      "lastPrice": 9.95,
-      "exitReason": "Protective stop hit at $9.95 (-$10.60, -9.6%): stock fell through the November low despite the CEO/CFO buying; no company news",
-      "notes": "10 whole shares, GTC stop $9.95 resting (~2x the ~$0.50 daily ATR, under the Nov 24 low $10.36; max loss ~$11). Raise to ~$11 if it closes above $12.75."
-    },
-    {
-      "id": "2026-12-15-LUMN",
-      "symbol": "LUMN",
-      "name": "Lumen Technologies",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "open",
-      "openedAt": "2026-12-15T14:42:19.905Z",
-      "closedAt": null,
-      "thesis": "Three insiders bought ~$406K: a director at $3.50 (Nov 25), the CTO at ~$3.88 (Dec 4) and the CEO $201K at ~$3.81 (Dec 8), near the bottom of a slide from $6.57 to $3.44. The stock has since rebounded ~16% to $4.41 and is holding above the insiders' prices, so the buying looks well-timed. Fiber/AI-networking turnaround story with a lot of debt, so kept small.",
-      "signals": [
-        "3 insiders bought ~$406K incl. CEO $201K (Nov 25 - Dec 8)",
-        "Price back above insiders' cost after 45% slide"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-15T14:42:19.905Z",
-          "side": "buy",
-          "qty": 15,
-          "price": 4.41,
-          "reason": "Insider cluster with price holding above the CEO's buy price; whole shares so a GTC stop can rest"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 4.45,
-      "lastPrice": 5.25,
-      "exitReason": null,
-      "notes": "15 whole shares. Dec 16 close check: +9.6% today to ~$4.78, so raised the GTC stop from $3.79 to $4.10 (~2x daily range below price) to cut the downside if the bounce fails. Raise to ~$4.40 (breakeven+) on a close above $5.00. Dec 18 close check: +8.7% to ~$5.25 (above $5), so raised the GTC stop from $4.10 to $4.45 (just above the $4.41 cost). Raise to ~$4.80 on a close above $5.75."
-    },
-    {
-      "id": "2026-12-16-CLF",
-      "symbol": "CLF",
-      "name": "Cleveland-Cliffs",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "closed",
-      "openedAt": null,
-      "closedAt": "2026-12-16T21:00:54Z",
-      "thesis": "Goldman Sachs upgraded CLF to Buy with a $16 target this morning, on top of the CEO and CFO buying ~$2.2M at ~$11.1 on Dec 10. Re-entering only if the stock reclaims ~$11 (the insiders' price), as planned after the Dec 14 stop-out.",
-      "signals": [
-        "Goldman upgrade to Buy, $16 target (Dec 16)",
-        "CEO + CFO bought ~$2.2M at ~$11.1 (Dec 10)",
-        "Third insider bought ~$511K (Dec 15; cluster now ~$2.8M)"
-      ],
-      "fills": [],
-      "pendingOrders": [],
-      "stopPrice": 9.85,
-      "lastPrice": 10.645,
-      "exitReason": "Order not filled",
-      "notes": "Day stop-limit buy above $11.05 expired unfilled Dec 16 (CLF closed ~$10.71). Re-placed as a new trade Dec 17."
-    },
-    {
-      "id": "2026-12-17-CLF",
-      "symbol": "CLF",
-      "name": "Cleveland-Cliffs",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "open",
-      "openedAt": "2026-12-17T20:00:47.452Z",
-      "closedAt": null,
-      "thesis": "Goldman upgraded CLF to Buy ($16 target) Dec 16, and three insiders (CEO, CFO and another) have bought ~$2.8M near $11. Buying only if the stock reclaims ~$11.05 (above the insiders' price), so the market confirms the turn.",
-      "signals": [
-        "Goldman upgrade to Buy, $16 target (Dec 16)",
-        "3 insiders bought ~$2.8M at ~$11 (Dec 10-15)"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-17T20:00:47.452Z",
-          "side": "buy",
-          "qty": 8,
-          "price": 11.05,
-          "reason": "Conditional buy triggered when CLF climbed back above $11.05 (the insiders' ~$11 cost) after the Goldman upgrade"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 9.85,
-      "lastPrice": 11.84,
-      "exitReason": null,
-      "notes": "8 whole shares filled at $11.05 at 3:00pm ET Dec 17. Replaced the day stop with a GTC stop at $9.85 (~11% below; below the Dec 14 low). Raise to ~$10.50 on a close above $12. Dec 18: extended its asset-based credit facility to 2031 (eases funding worries)."
-    },
-    {
-      "id": "2026-12-18-TEAM",
-      "symbol": "TEAM",
-      "name": "Atlassian",
-      "assetClass": "stock",
-      "direction": "long",
-      "status": "open",
-      "openedAt": "2026-12-18T14:43:41.042Z",
-      "closedAt": null,
-      "thesis": "Co-founder/CEO Mike Cannon-Brookes has bought ~$7.1M of stock on the open market in four rounds since Dec 2 ($149, $131, $126, $124.5) as the shares slid from ~$150 to ~$121. This week the stock bounced ~9% off $120.6, above his latest buys. Quality software franchise; buying a small 1-share position with a stop below the recent low.",
-      "signals": [
-        "CEO/co-founder bought ~$7.1M in 4 rounds (Dec 2-16)",
-        "Bounced off $120.6 low, back above CEO's last buy price"
-      ],
-      "fills": [
-        {
-          "t": "2026-12-18T14:43:41.042Z",
-          "side": "buy",
-          "qty": 1,
-          "price": 132.4,
-          "reason": "Repeated CEO buying with price recovering above his latest purchase; 1 whole share so a GTC stop can rest"
-        }
-      ],
-      "pendingOrders": [],
-      "stopPrice": 118,
-      "lastPrice": 126.07,
-      "exitReason": null,
-      "notes": "1 share, GTC stop $118 resting (just below the $120.6 Dec 15 low; ~11% risk, ~$14). Raise to ~$128 if it closes above $145."
-    }
-  ],
-  "log": [
-    {
-      "t": "2026-11-29T22:25:00Z",
-      "text": "Started with $1,000. Queued 4 buys for Monday's open based on stocks several tracked funds bought last quarter. Keeping $250 cash for new signals. Skipped crypto: Bitcoin and Ethereum are still falling while stocks have started to recover."
-    },
-    {
-      "t": "2026-11-30T14:44:00Z",
-      "text": "All 4 opening buys filled (MA $666.69, MSFT $494.26, TSM $366.00, MU $675.00); account $1,000.19. Placed day-only stop-losses since fractional shares can't have GTC stops. No new trades: positions are minutes old, and no fresh fund filings; the only insider cluster (IESC) already jumped 6% today."
-    },
-    {
-      "t": "2026-11-30T17:46:00Z",
-      "text": "Midday check: account $1,001.59 (+0.16%) vs S&P +0.55% since start. No trades: positions are only a few hours old and their reasons still hold, no new fund filings, and the only notable new insider buy (Borr Drilling, $2.1M) comes after a 35% run-up, so it went on the watchlist instead."
-    },
-    {
-      "t": "2026-11-30T20:45:00Z",
-      "text": "Close check: account $1,002.51 (+0.25%) vs S&P +0.73% since start. No trades: no new filings, insider clusters or news, and every position's reason still holds. Day-only stops expire at the close and can't be made GTC on fractional shares, so they'll be re-placed (Micron's raised to ~$650) at tomorrow's 9:41am run."
-    },
-    {
-      "t": "2026-12-01T14:50:00Z",
-      "text": "Morning check: account $999.51 (-0.05%) vs S&P +0.94% since start. Re-placed day-only stop-losses on all four positions, raising Micron's to $650 to lock in part of its gain. No trades: no new filings from the concentrated funds, and the new insider buys are tiny companies (Loop at $0.17, Strata Critical Medical), so Strata just went on the watchlist. Microsoft is lagging and is on notice."
-    },
-    {
-      "t": "2026-12-01T17:46:00Z",
-      "text": "Midday check: account $1,005.04 (+0.5%) vs S&P +1.3% since start. Sold Microsoft (-3.9%, ~$7.88 loss) because it kept falling while the market rose for three days with no news, and put $100 into TSMC, which met its 'holds above $360' trigger as chips lead. Raised Micron's stop to $680 (breakeven) and reset TSMC's stop to $350 for the larger position; no other trades since there were no new fund filings and the insider-buy stocks already jumped."
-    },
-    {
-      "t": "2026-12-01T20:45:00Z",
-      "text": "Close check: account $1,009.98 (+1.0%) vs S&P +1.5% since start. No trades: no new fund filings or insider clusters, and all three holdings rose today (Micron +6.5% on its CEO saying memory supply stays tight through 2028, TSMC +3.7%). Today's day-only stops expire at the close (fractional shares can't have GTC stops), so they'll be re-placed at tomorrow's 9:41am run."
-    },
-    {
-      "t": "2026-12-02T14:45:00Z",
-      "text": "Morning check: account $1,006.14 (+0.6%) vs S&P +1.2% since start. Day-only stops from Dec 1 had expired, so the three holdings were unprotected; re-placed DAY stops at MA $632, MU $680 and TSM $350. No trades: MU and TSM are each down about 1.5% but well above their stops, MA is up about 2% on its buyback news, and the new insider cluster (EONR, ~$98K from 2 insiders) is too small to act on. No watchlist trigger was hit."
-    },
-    {
-      "t": "2026-12-02T17:45:00Z",
-      "text": "Midday check: account $1,010.78 (+1.1%) vs S&P +1.6% since start. Bought 8 shares of Brookdale Senior Living ($9.53) because its CEO and a director just bought ~$556K at about $9.15, with a GTC stop at $8.45 (risking ~$9). Raised Micron's stop to $700 since it held above $730; no Berkshire/activist filings are new, and Applied Digital's insider cluster went on the watchlist because the stock is already 20% above where insiders bought. Dropped Strata from the watchlist (too small and illiquid)."
-    },
-    {
-      "t": "2026-12-02T20:44:00Z",
-      "text": "Close check (3:41pm ET): account $1,008.58 (+0.9%) vs S&P +1.6% since start (SPY $740.20). No trades: no new concentrated-fund filings or insider clusters since midday, no new news on the holdings that changes the thesis, and no watchlist trigger was hit (APLD $15.67 and BORR $4.42 are still above their pullback zones). MA, MU and TSM keep day stops at $632, $700 and $350 that expire at the close, to be re-placed at 9:41am; BKD keeps its GTC stop at $8.45. Micron's earnings are Dec 17, and I'll decide before then whether to hold through them."
-    },
-    {
-      "t": "2026-12-03T14:42:00Z",
-      "text": "Open check (9:42am ET): account $1,009.64 (+0.9%) vs S&P +0.9% since start (SPY $735.44). No overnight fills. Re-placed day stops that expired at yesterday's close: MA $632, MU raised to $720 (Goldman upgraded Micron to Buy and it's up ~4.6% today), TSM $350. No trades: no watchlist trigger was hit (MA is below its $680 raise zone, TSM is under $380, APLD and BORR are above their pullback zones), and no new concentrated-fund filings or insider clusters beyond ones already reviewed. BKD keeps its GTC stop at $8.45."
-    },
-    {
-      "t": "2026-12-03T17:20:00Z",
-      "text": "Bought 8 shares of Green Plains (GPRE) at $12.26 (~$98) at the user's request, after 5 insiders including the CEO and CFO bought ~$347K at ~$11.70 on Dec 2. Placed a GTC stop at $10.90, risking about $11. Other watchlist names (APLD, IESC, BORR, MSFT) are still away from their triggers."
-    },
-    {
-      "t": "2026-12-03T20:42:00Z",
-      "text": "Close check (3:41pm ET): account $1,010.45 (+1.0%) vs S&P +1.4% since start (SPY $738.88). No trades. Nothing new cleared a bar: the only new insider clusters are tiny (BMNR, BZUN, OXBR), TMS fell 28% today on thin volume, and APLD and BORR are still above their pullback zones. MU is up 12.6% since entry, but its earnings are Dec 17 and I'll decide by Dec 16 whether to trim. Note: the 12:41pm run raised MU's stop to $740 but didn't record it, so I've updated the record. Caveat: MA, TSM and MU have DAY stops that expire at today's close because fractional shares can't have GTC stops, so they're unprotected overnight until the 9:41am re-placement. BKD and GPRE keep their GTC stops."
-    },
-    {
-      "t": "2026-12-04T14:47:00Z",
-      "text": "Open check (9:46am ET): account $998.17 (-0.2%) vs S&P -0.6% since start (SPY $734.43). Chip stocks are down hard (SMH -5%, NVDA -7%); MU gapped from $761 to ~$720, below yesterday's $740 stop level, but that stop had expired at the close and was only about half a normal day's move away. Its news is still positive, so I re-placed day stops based on typical daily ranges: MU $655 (just under entry), TSM $345, MA $642; BKD and GPRE keep GTC stops. No new buys: no new fund filings, and the new insider buys (JBS controlling family, American Bitcoin) don't fit. Terminal brief failed: the network blocks Yahoo Finance, so I used Alpaca daily bars for the ATR math instead."
-    },
-    {
-      "t": "2026-12-04T17:46:00Z",
-      "text": "Midday check (12:41pm ET): account $998.26 (-0.2%) vs S&P -0.8% since start (SPY $730.10). No trades: chips are still down ~5.5% but MU and TSM are holding above this morning's lows and their day stops ($655/$345), MA and the two insider-cluster stocks (GPRE +3.6%, BKD +2%) are green, and no watchlist name reached its buy zone (APLD $14.74 is close to the $13.50-14 zone but falling with AI stocks). No new fund filings or meaningful insider clusters. Terminal brief failed again (pip install error), so I used Alpaca snapshots."
-    },
-    {
-      "t": "2026-12-04T20:46:00Z",
-      "text": "Close check (3:41pm ET Fri): account $996.48 (-0.4%) vs S&P -1.6% since start (SPY $727.23). No trades: chips fell ~6% today, but MU (+8% vs. entry) and TSM closed above their stops and neither stock's own story changed, and selling at the bottom of a one-day sector drop risks whipsaw. GPRE (+3.4%) and BKD (+2%) gained again and keep their GTC stops. Risk to know about: the MA/TSM/MU day stops expire at the close, so those three fractional positions (~$650) have no stop over the weekend until Monday 9:41am. No new fund filings or useful insider clusters. Terminal brief still not working (pip install hadn't finished), so I used Alpaca snapshots."
-    },
-    {
-      "t": "2026-12-07T14:47:00Z",
-      "text": "Open check (9:41am ET Mon): account $973.56 (-2.6%) vs S&P -0.7% since start (SPY $723.15). The chip selloff got worse (SMH -4.8%, NVDA -7%), so I followed Friday's plan: sold TSM at $339.55 after it broke $345 (-8.3%, -$21) and sold MU at $660.92 (-2.1%) after Bernstein downgraded it and cut its target from $1,300 to $760. Kept MA (green today, new day stop $648) and the insider-cluster stocks GPRE and BKD (GTC stops resting). Now ~56% cash; no new buys: the new insider cluster XRN ($1.4M, incl. a $1.3M director buy) already jumped 25%, so it's on the watchlist for a pullback, and APLD waits for chips to stop falling. Terminal brief failed again (pip install), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-07T17:46:00Z",
-      "text": "Midday check (12:41pm ET): account $969.59 (-3.0%) vs S&P -1.2% since start (SPY $719.79). No sells: MA is up 1.2% today, GPRE is flat, and BKD fell 4% on no news but is still inside its 3-week range and above its $8.45 stop. Placed one small limit order to buy 2 shares of XRN at $33.00 (near the ~$32.5 price where 3 insiders bought $1.43M), instead of chasing it at $33.69; still not buying chip/AI names while SMH keeps falling. Skipped the new insider clusters TMS (tiny, swings 20%+ a day) and BWFG (only ~$100K). Terminal brief failed again (pip install conflict), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-07T20:46:00Z",
-      "text": "Close check (3:41pm ET): account $968.98 (-3.1%) vs S&P -1.4% since start (SPY $720.66). No sells: MA (+1.1% today) stays without an overnight stop (fractional, DAY stop re-placed tomorrow), GPRE was flat and BKD fell 5% on no news to the insiders' ~$9.1 buy price, still above its $8.45 GTC stop. XRN's $33 limit buy didn't fill (closed ~$33.65), so I replaced it with a good-till-cancelled limit at the same price; still no chip/AI buys after another -4% day for SMH, and APLD announced a $1.49B debt offering so it stays on hold. SEC data was ~3h old (refresh started) and the terminal brief was still installing, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-08T14:46:00Z",
-      "text": "Open check (9:41am ET Tue): account $968.56 (-3.1%) vs S&P -0.4% since start (SPY $724.05). Bought 2 shares of XRN at $33.78: BMO upgraded it to Outperform with a $44 target overnight, on top of 3 insiders buying $1.43M at ~$32.5, so I raised my limit from $33 rather than miss it; GTC stop at $30.50. Re-placed MA's $648 day stop; GPRE and BKD keep their GTC stops. Chips are bouncing early (SMH +0.9%) but I'm waiting for a full green day before buying IESC/APLD (APLD slipped below $13). Terminal brief: the install now works (fixed a blinker package conflict), but the network blocks Yahoo Finance (proxy 403), so it returned no price data; used Alpaca data instead."
-    },
-    {
-      "t": "2026-12-08T17:46:00Z",
-      "text": "Midday check (12:41pm ET): account $966.24 (-3.4%) vs S&P -0.6% since start (SPY $722.45). No trades: no new filings or company news broke any thesis; BKD bounced 2.7% back above the insiders' price, GPRE dipped 2.6% and XRN is flat, all with stops resting, and the morning chip bounce faded (SMH slightly red) so IESC/APLD stay on hold. Skipped the new ABTC insider buying ($6.4M by a director) since it is a bitcoin miner and crypto is still weak. Terminal brief was still installing (and Yahoo data was blocked last run), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-08T20:46:00Z",
-      "text": "Close check (3:41pm ET): account $972.05 (-2.8%) vs S&P -0.5% since start (SPY $724.92). No trades: BKD jumped 6% (no news), MA +0.5%, GPRE and XRN flat, and no new fund filings or insider clusters changed any thesis. GPRE, BKD and XRN keep their GTC stops overnight; MA's day stop expires (fractional) and gets re-placed tomorrow morning. Chips were flat (SMH +0.1%), not the strong green day I'm waiting for before buying IESC/APLD. Terminal brief failed (OpenBB install did not complete), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-09T14:46:00Z",
-      "text": "Open check (9:41am ET Wed): NO TRADES - the Alpaca Paper Trading connector refused its sign-in, so I could not see the account, positions or orders, or place anything. GPRE, BKD and XRN still have GTC stops resting at the broker, but MA's daily $648 stop could not be re-placed, so MA is unprotected until the connector is re-authorized."
-    },
-    {
-      "t": "2026-12-09T17:46:00Z",
-      "text": "Midday check (12:41pm ET Wed): NO TRADES again - the Alpaca Paper Trading connector is still refusing its sign-in, so I could not see the account, positions or orders, or place anything. GPRE, BKD and XRN should still have their GTC stops resting at the broker; MA (fractional) remains without a stop until the connector is re-authorized."
-    },
-    {
-      "t": "2026-12-09T20:46:00Z",
-      "text": "Close check (3:41pm ET Wed): account $972.40 (-2.8%) vs S&P -1.4% since start (SPY $718.46). The Alpaca connector works again; GTC stops on GPRE ($10.90), BKD ($8.45) and XRN ($30.50) are all still resting. No trades: SPY fell 0.8% but holdings were mixed (BKD +2.5%, GPRE +1.9%, XRN -2.5% on thin volume, MA flat) with no news breaking a thesis, and chips (SMH +0.3%) still lack the strong day I want before buying IESC/APLD. MA has no stop overnight (fractional; a day stop would expire in minutes) - re-place it at the open. Terminal brief was still installing, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-10T14:48:00Z",
-      "text": "Open check (9:41am ET Thu): account $970.22 (-3.0%) vs S&P -0.9% since start (SPY $724.78). Placed MA's $648 day stop and bought 1 IESC at $189.94 because a third insider (a director, $468K) bought at $187 on Dec 7, right at today's price; GTC stop at $170 (~2x ATR). Held GPRE, BKD, XRN (stops resting); added CTRN (5 directors buying) to the watchlist. Terminal brief: OpenBB now installs (needed --ignore-installed blinker) but Yahoo Finance is blocked by this environment's network policy, so ATR came from Alpaca bars."
-    },
-    {
-      "t": "2026-12-10T17:46:00Z",
-      "text": "Midday check (12:41pm ET Thu): account $960.66 (-3.9%) vs S&P -3.0% since start (SPY $709.14). No trades: the whole market sold off ~2% (chips -3.5%) with no stock-specific bad news on our holdings, and every position is still above its protective stop (IESC $183 vs $170, MA $666 vs $648 day stop). CTRN slipped to $36.68, below its $37 buy line, so I held off. Terminal brief had not finished in time, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-10T20:45:00Z",
-      "text": "Close check (3:41pm ET Thu): account $954.19 (-4.6%) vs S&P -2.5% since start (SPY $706.25). Bought 10 CLF at $11.01 because Cleveland-Cliffs' CEO and CFO each bought ~$1.1M of stock today at ~$11.1 (the biggest insider buy in the feed), with a GTC stop at $9.95 (~2x ATR, ~$11 max loss). Held everything else through a -2.5% market day: all positions remain above their resting stops and none had bad company news; MA's day stop expired at the close and must be re-placed at the open. CTRN fell to $35.73 so no buy. Terminal brief did not finish in time (Yahoo blocked), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-11T14:52:00Z",
-      "text": "Open check (9:41am ET Fri): account $948.13 (-5.2%) vs S&P -2.1% since start (SPY $702.97). Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN, IESC and CLF are all resting. No trades: XRN jumped 6% on news it will sell its outpatient medical portfolio for up to $1.2B (helps the thesis), others are within normal moves above their stops, and the new BKV insider cluster ($1.08M) still has an unresolved $2B deal-funding question, so it went on the watchlist instead. Terminal brief failed (openbb module not installed), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-11T17:46:00Z",
-      "text": "Midday check (12:41pm ET Fri): account $948.98 (-5.1%) vs S&P -1.2% since start (SPY $708.86). No trades: no new fund filings or insider clusters beyond what we already hold or watch, BKV (+8% to $11.84) and CTRN ($36.52) haven't reached their buy lines, and CLF's 4% drop to its November low came with no company news, so I'm leaving its $9.95 stop to do its job. All protective stops (5 GTC + MA's day stop at $648) are resting; terminal brief was still installing, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-11T20:45:00Z",
-      "text": "Close check (3:41pm ET Fri): account $952.05 (-4.8%) vs S&P -1.4% since start (SPY $707.27). Only change: raised XRN's protective stop from $30.50 to $32.00 to protect part of today's +9% jump on its $1.2B asset sale. No buys: BKV faded from $12.06 to $11.35 and CTRN ($36.66) stayed below their buy lines, and no new insider clusters stood out; CLF is on its November low but its $9.95 stop rests. MA's day stop expires at the close, so it has no broker stop over the weekend. Terminal brief failed again (openbb would not install); the SEC data on the site was ~3 hours old and I used it as-is because of the close."
-    },
-    {
-      "t": "2026-12-14T14:58:00Z",
-      "text": "Open check (9:41am ET Mon): account $957.01 (-4.3%) vs S&P -1.5% since start (SPY $710.38). Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN, IESC and CLF are resting and all holdings are above them with no bad news. No buys: new insider buys at Uranium Energy (CEO/CFO/EVP) and Matador (CEO $642K) came right after sharp drops with analysts cutting targets, so both went on the watchlist with price triggers instead; BKV gained a third insider buyer but is still below its $12.40 buy line. Terminal brief installed after fixing a pip conflict, but this environment's network blocks Yahoo Finance (proxy 403), so it returned no data; I used Alpaca data."
-    },
-    {
-      "t": "2026-12-14T17:48:00Z",
-      "text": "Midday check (12:41pm ET Mon): account $950.18 (-5.0%) vs S&P -1.4% since start (SPY $701.14). CLF's protective stop sold all 10 shares at $9.95 (-$10.60) when it broke its November low with no news; I didn't re-buy because the price action contradicted the insider signal, but it stays on the watchlist above $11. No new buys: the market turned lower, no watchlist trigger was hit (BKV, CTRN, UEC, MTDR all below their buy lines) and there were no new fund filings; stops on BKD, GPRE, XRN, IESC (GTC) and MA (day) are resting. Terminal brief failed again (pip install conflict), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-14T20:46:00Z",
-      "text": "Close check (3:41pm ET Mon): account $953.32 (-4.7%) vs S&P -1.6% since start (SPY $700.05). No trades: no watchlist buy line was hit (BKV $11.11, CTRN $36.26, UEC $5.43, MTDR $42.69 all below), BKD ($10.18) and XRN ($37.09) are just short of their stop-raise levels, and the SEC data (3 hours old) showed no new fund filings or insider clusters. GTC stops on BKD, GPRE, XRN and IESC rest overnight; MA's day stop expires at the close (fractional shares can't hold a GTC stop) and gets re-placed tomorrow morning. Terminal brief was still installing when I finished, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-15T14:50:00Z",
-      "text": "Open check (9:41am ET Tue): account $955.65 (-4.4%) vs S&P -1.6% since start (SPY $700.03). Bought 15 LUMN at $4.41 (GTC stop $3.79): its CEO, CTO and a director bought ~$406K near the lows and the stock is now holding above their prices. Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN and IESC are resting and nothing hit a watchlist trigger (BKV $11.2, UEC $5.39, MTDR $42.2 still below buy lines); added GRNT (director bought $644K) to the watchlist since it trades below the insiders' price. Refreshed SEC data (site copy was 12 hours old): only small new insider buys (a second Matador insider, $32K); no new fund filings. Terminal brief produced no output this run, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-15T17:50:00Z",
-      "text": "Midday check (12:41pm ET Tue): account $945.77 (-5.4%) vs S&P -2.5% since start (SPY $692.13). MA's protective $648 stop sold the whole position at $647.87 (-$7.06) as it slid with a weaker market; no company news, so it moves back to the watchlist above ~$665. No buys: no watchlist trigger was hit (BKV, CTRN, UEC, MTDR all still below their lines) and today's new SEC insider clusters (COFS, OPAL, BLBD, DAKT) are small (<$200K) or penny stocks; GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting, leaving ~$452 cash. Terminal brief produced no output again, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-15T20:45:00Z",
-      "text": "Close check (3:41pm ET Tue): account $941.97 (-5.8%) vs S&P -2.5% since start (SPY $692.04). No buys or sells: the market fell for a second day, no watchlist buy line was hit (BKV $10.95, CTRN $33.86, UEC $5.16, MTDR $41.79, GRNT $4.75 all below) and there were no new fund filings or strong new insider clusters. XRN closed above $38, so I raised its GTC stop from $32 to $34 to lock in a small gain; GTC stops on BKD, GPRE, IESC and LUMN rest overnight. Terminal brief had not produced output by the end of the run, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-16T14:50:00Z",
-      "text": "Open check (9:41am ET Wed): account $951.94 (-4.8%) vs S&P -2.8% since start (SPY $690.72). Goldman upgraded Cleveland-Cliffs to Buy ($16 target) on top of last week's ~$2.2M CEO/CFO buying, so I placed a conditional order to buy 8 CLF only if it climbs back above $11.05 (with a $9.85 stop attached); it's ~$10.72 now. No other trades: GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting, Matador's insider cluster grew to 5 buyers (~$856K) but the stock (~$42.4) is still under the insiders' ~$43-44 cost, and there were no new fund filings. Terminal brief: fixed the install, but this session's network blocks Yahoo Finance, so it only returned SEC insider data; I used Alpaca data."
-    },
-    {
-      "t": "2026-12-16T17:50:00Z",
-      "text": "Midday check (12:41pm ET Wed): account $946.53 (-5.3%) vs S&P -4.9% since start (SPY $692.86 vs $728.86 on Nov 29). No trades: no fills since the morning, the CLF conditional buy (above $11.05) hasn't triggered with CLF at ~$10.55 even though a third insider added ~$511K, and every other watchlist stock is still below its buy line (MTDR $41.8 vs $44, BKV fell 5.6% to $10.2). GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting; no new concentrated-fund filings. Terminal brief was still installing during the run, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-16T20:45:00Z",
-      "text": "Close check (3:41pm ET Wed): account $954.11 (-4.6%) vs S&P -4.3% since start (SPY $697.53). No buys or sells: no watchlist buy line was hit (CLF $10.65 vs $11.05 so its conditional buy expires today; MTDR $42.3 vs $44; BKV fell 9% to $9.82) and the only new insider cluster (LifeMD) is a $1.65 penny stock. LUMN jumped 9.6%, so I raised its GTC stop from $3.79 to $4.10; GTC stops on BKD, GPRE, XRN and IESC rest overnight. Terminal brief produced no output during the run, so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-17T14:45:00Z",
-      "text": "Open check (9:41am ET Thu): account $962.17 (-3.8%) vs S&P -2.9% since start (SPY $707.75). No fills overnight; yesterday's conditional CLF buy expired unfilled, so I re-placed it for today (buy 8 CLF only if it climbs above $11.05, with a $9.85 stop) since the Goldman upgrade and ~$2.8M of insider buying still stand. No other trades: Citi downgraded Matador to Neutral (still below the $44 buy line), the only new insider cluster (Ring Energy) is a sub-$1 stock, the only new fund filing is a Millennium 13G (noise), and GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting. Terminal brief failed to install this session (a pip conflict with a system package), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-17T17:50:00Z",
-      "text": "Midday check (12:41pm ET Thu): account $966.91 (-3.3%) vs S&P -1.7% since start (SPY $716.13). No trades: every holding is up today and protected by resting GTC stops, the CLF conditional buy (above $11.05) hasn't triggered yet with CLF at $10.92, and no other watchlist stock hit its buy line. New signal: a USA Rare Earth director bought ~$2.8M at ~$4.66, but the stock just crashed 30% in three days and is in a steep downtrend, so I added it to the watchlist (buy only above $5.75) instead of buying. I skipped buying MU/TSM ahead of Micron's earnings tonight. Terminal brief failed again (openbb not installed), so I used Alpaca data; refreshed SEC data locally since the site was 3 hours old."
-    },
-    {
-      "t": "2026-12-17T20:45:00Z",
-      "text": "Close check (3:41pm ET Thu): account $968.66 (-3.1%) vs S&P -1.6% since start (SPY $717.54). The conditional CLF buy filled at $11.05 (8 shares) as the stock reclaimed the insiders' price, so I swapped its day-only stop for a GTC stop at $9.85 to protect it overnight. No other trades: no watchlist stock closed above its buy line (BORR faded to $4.69 vs $4.85, TSM $356 vs $360), I'm not buying MU before tonight's earnings, and there were no new concentrated-fund filings; GTC stops rest on all six holdings. Terminal brief failed again (no output), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-18T14:46:00Z",
-      "text": "Open check (9:41am ET Fri): account $971.60 (-2.8%) vs S&P -1.7% since start (SPY $716.74). Bought 1 share of Atlassian (TEAM) at $132.40 because its co-founder/CEO has bought ~$7.1M of stock in four rounds since Dec 2 and the price is recovering above his latest buys; a GTC stop at $118 rests below the recent low. No other trades: Micron fell ~8% after earnings despite a beat (flat margin outlook), so I skipped MU/TSM; added Expro (CEO + director buying) to the watchlist; all seven holdings have GTC stops. Terminal brief failed again (openbb install blocked by a system 'blinker' package conflict), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-18T17:45:00Z",
-      "text": "Midday check (12:41pm ET Fri): account $974.50 (-2.6%) vs S&P -0.4% since start (SPY $726.02). No trades: the market is up ~1% and six of seven holdings are green (CLF +7.5%, LUMN +5%, BKD +4%), while Atlassian faded from my $132.40 buy to ~$124 with no news; its $118 GTC stop still protects it. Matador ($43.6 vs $44), Mastercard ($658 vs $665) and Expro ($10.77 vs $11.30) are close to their buy lines but those triggers are based on the close, so I'll decide at 3:41pm. No new concentrated-fund filings. Terminal brief failed again (openbb not installed), so I used Alpaca data."
-    },
-    {
-      "t": "2026-12-18T20:45:00Z",
-      "text": "Close check (3:41pm ET Fri): account $977.94 (-2.2%) vs S&P -0.2% since start (SPY $727.14). No buys: no watchlist stock closed above its buy line (BORR $4.82 vs $4.85 and Citi Trends $37.47 vs $38 came closest; Matador $43.2, Mastercard $655, Expro $10.78 fell short). Raised protective GTC stops on two winners: Lumen to $4.45 (just above cost) and Brookdale to $9.00; all seven holdings have GTC stops for the weekend. Terminal brief failed again (openbb not installed), so I used Alpaca data."
-    }
+  "upcoming": [
+   {
+    "date": "2026-12-24",
+    "event": "Christmas Eve: early 1pm ET close; markets closed Dec 25"
+   }
   ]
+ },
+ "trades": [
+  {
+   "id": "2026-11-30-MA",
+   "symbol": "MA",
+   "name": "Mastercard",
+   "assetClass": "stock",
+   "status": "closed",
+   "openedAt": "2026-11-30T14:30:00.853Z",
+   "closedAt": "2026-12-15T15:12:23Z",
+   "thesis": "4 tracked funds bought or added last quarter (Citadel, Bridgewater, Renaissance, Point72). Strongest trend of the group, near its high, analysts raising targets, strong Black Friday spending data.",
+   "signals": [
+    "13F: 4 funds new/added Q3 2026",
+    "Uptrend near all-time high"
+   ],
+   "fills": [
+    {
+     "t": "2026-11-30T14:30:00.853Z",
+     "side": "buy",
+     "qty": 0.374971875,
+     "price": 666.69,
+     "reason": "Initial buy at Monday's open"
+    },
+    {
+     "t": "2026-12-15T15:12:23Z",
+     "side": "sell",
+     "qty": 0.374971875,
+     "price": 647.874,
+     "reason": "Protective $648 day stop triggered as MA slid with the market (SPY -0.7%); no company-specific bad news"
+    }
+   ],
+   "pendingOrders": [],
+   "lastPrice": 643.27,
+   "exitReason": "Stop-loss hit at $647.87 (-2.8%, about -$7.06) after breaking below its early-December range",
+   "stopPrice": 648,
+   "notes": "Fractional, so no GTC stop allowed. $648 DAY stop re-placed at the Dec 15 9:41am run (expires at the close). UBS, BofA and Deutsche Bank targets $800."
+  },
+  {
+   "id": "2026-11-30-MSFT",
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "assetClass": "stock",
+   "status": "closed",
+   "openedAt": "2026-11-30T14:30:00.894Z",
+   "closedAt": "2026-12-01T17:44:22.483Z",
+   "thesis": "Citadel, Two Sigma and Point72 all added; it's a top position for Two Sigma and Point72. About 10% below its October high after the November market drop.",
+   "signals": [
+    "13F: 3 funds added Q3 2026",
+    "Pullback from highs"
+   ],
+   "fills": [
+    {
+     "t": "2026-11-30T14:30:00.894Z",
+     "side": "buy",
+     "qty": 0.404625096,
+     "price": 494.26,
+     "reason": "Initial buy at Monday's open"
+    },
+    {
+     "t": "2026-12-01T17:44:22.483Z",
+     "side": "sell",
+     "qty": 0.404625096,
+     "price": 474.776,
+     "reason": "Cut: lagging a rising market 3 days in a row"
+    }
+   ],
+   "pendingOrders": [],
+   "lastPrice": 474.78,
+   "exitReason": "Thesis broke: fell ~4% while the S&P and Nasdaq rose for three straight days, with no news to explain it. Lost ~$7.88 (-3.9%); money moved into the stronger chip trade (TSM).",
+   "stopPrice": null,
+   "notes": "Fractional position, so no GTC stop allowed: DAY stop-loss at $468 placed each morning run."
+  },
+  {
+   "id": "2026-11-30-TSM",
+   "symbol": "TSM",
+   "name": "Taiwan Semiconductor (TSMC)",
+   "assetClass": "stock",
+   "status": "closed",
+   "openedAt": "2026-11-30T14:30:01.470Z",
+   "closedAt": "2026-12-07T14:42:26.534Z",
+   "thesis": "Bridgewater, Two Sigma and D. E. Shaw added. The leading chipmaker, down about 25% from its October high in the chip-stock selloff.",
+   "signals": [
+    "13F: 3 funds added Q3 2026",
+    "Chip selloff, starting to bounce"
+   ],
+   "fills": [
+    {
+     "t": "2026-11-30T14:30:01.470Z",
+     "side": "buy",
+     "qty": 0.409808743,
+     "price": 366,
+     "reason": "Initial buy at Monday's open"
+    },
+    {
+     "t": "2026-12-01T17:44:22.711Z",
+     "side": "buy",
+     "qty": 0.264951376,
+     "price": 377.39,
+     "reason": "Add: held above $360 for 3 days and chips leading the market (SMH +3.7% today)"
+    },
+    {
+     "t": "2026-12-07T14:42:26.534Z",
+     "side": "sell",
+     "qty": 0.674760119,
+     "price": 339.552,
+     "reason": "Broke the $345 cut level as the chip selloff deepened (SMH -4.8% today, ~-10% in 2 days)"
+    }
+   ],
+   "pendingOrders": [],
+   "lastPrice": 339.55,
+   "exitReason": "Stop level hit: fell below $345 in a sector-wide chip selloff",
+   "stopPrice": null,
+   "notes": "Sold all 0.6748 sh at $339.55 vs ~$370.47 avg cost (~-8.3%, ~-$20.9). Fractional, so the stop was executed manually at the 9:41am check."
+  },
+  {
+   "id": "2026-11-30-MU",
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "assetClass": "stock",
+   "status": "closed",
+   "openedAt": "2026-11-30T14:30:01.924Z",
+   "closedAt": "2026-12-07T14:42:26.772Z",
+   "thesis": "4 funds added, with big positions at Renaissance and Bridgewater. Next year's AI memory (HBM) capacity is mostly sold out. Down about 40% from its high, so higher risk: kept smaller.",
+   "signals": [
+    "13F: 4 funds added Q3 2026",
+    "HBM capacity booked for next year"
+   ],
+   "fills": [
+    {
+     "t": "2026-11-30T14:30:01.924Z",
+     "side": "buy",
+     "qty": 0.222207407,
+     "price": 675,
+     "reason": "Initial buy at Monday's open"
+    },
+    {
+     "t": "2026-12-07T14:42:26.772Z",
+     "side": "sell",
+     "qty": 0.222207407,
+     "price": 660.922,
+     "reason": "Bernstein downgrade (target cut $1,300 to $760, warns memory advantage could flip) + chip selloff; down 9% today and at the $655 stop area"
+    }
+   ],
+   "pendingOrders": [],
+   "lastPrice": 660.92,
+   "exitReason": "Thesis weakened: Bernstein downgrade and chip-sector breakdown, at the stop level, earnings Dec 17",
+   "stopPrice": null,
+   "notes": "Sold all 0.2222 sh at $660.92 vs $675 entry (~-2.1%, ~-$3.1). Was +12.6% on Dec 3 before the chip selloff."
+  },
+  {
+   "id": "2026-12-02-BKD",
+   "symbol": "BKD",
+   "name": "Brookdale Senior Living",
+   "assetClass": "stock",
+   "status": "open",
+   "openedAt": "2026-12-02T17:44:37.759Z",
+   "closedAt": null,
+   "thesis": "CEO and a director bought ~$556K of stock on Dec 1 at $9.10-9.22, after a slide from $14 to ~$9. The stock has been basing around $9 for 3 weeks; aging population is a long-term tailwind for senior living. Small speculative position bought within ~4% of the insiders' price.",
+   "signals": [
+    "Insider cluster: CEO + director bought ~$556K at ~$9.1-9.2",
+    "Basing near $9 after 35% drop"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-02T17:44:37.759Z",
+     "side": "buy",
+     "qty": 8,
+     "price": 9.53,
+     "reason": "Insider cluster buy near the insiders' price; whole shares so a GTC stop can rest at the broker"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 9.0,
+   "lastPrice": 10.285,
+   "exitReason": null,
+   "notes": "8 whole shares, GTC stop $8.45 resting. +2.5% Dec 9 to $9.90 (high $10.05); Nov occupancy 83.3% reported Dec 8. Raise stop to ~$9.00 if it closes above $10.30. Dec 18: BofA cut its target from $16 to $14 (still well above price). Dec 18 close check: +6% to ~$10.29, so raised the GTC stop from $8.45 to $9.00 (near the insiders' buy price). Raise to ~$9.50 (breakeven) on a close above $11."
+  },
+  {
+   "id": "2026-12-03-GPRE",
+   "symbol": "GPRE",
+   "name": "Green Plains",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "open",
+   "openedAt": "2026-12-03T17:19:43.323Z",
+   "closedAt": null,
+   "thesis": "Five insiders (CEO, CFO, SVP Trading and 2 directors) bought ~$347K of stock on Dec 2 at ~$11.66-11.74, the largest insider cluster in the feed. Company also started a strategic review of its Fluid Quip unit (possible sale) on Nov 30. Small, volatile ethanol producer, so kept to a small position.",
+   "signals": [
+    "5 insiders bought ~$347K (Dec 2)",
+    "Strategic review of Fluid Quip unit"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-03T17:19:43.323Z",
+     "side": "buy",
+     "qty": 8,
+     "price": 12.26,
+     "reason": "Initial buy on insider cluster (placed manually at user's request)"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 10.9,
+   "lastPrice": 12.745,
+   "exitReason": null,
+   "notes": "8 whole shares, GTC stop $10.90 resting. Dec 14: +4% at open to $12.58; being removed from a Tortoise decarbonization index (minor selling pressure). Raise to ~$11.70 if it closes above $13.50. Dec 18: gave back 5% to ~$12.67 (no news); still above cost."
+  },
+  {
+   "id": "2026-12-07-XRN",
+   "symbol": "XRN",
+   "name": "Chiron Real Estate",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "open",
+   "openedAt": "2026-12-08T14:42:08.079Z",
+   "closedAt": null,
+   "thesis": "Three insiders (a director with $1.3M, plus the CEO and CIO) bought ~$1.43M of stock Dec 2-4 at ~$32.5, right after a $365M senior housing acquisition. Trying to buy near the insiders' price rather than chase last week's 25% jump. Thinly traded, so a limit order and a tiny position.",
+   "signals": [
+    "3 insiders bought ~$1.43M (Dec 2-4)",
+    "$365M senior housing deal",
+    "BMO upgrade to Outperform, $44 target (Dec 7)"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-08T14:42:08.079Z",
+     "side": "buy",
+     "qty": 2,
+     "price": 33.78,
+     "reason": "Raised limit from $33 to $34.25 after BMO upgraded XRN to Outperform ($44 target) overnight; filled at $33.78, ~4% above the insiders' ~$32.5"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 34,
+   "lastPrice": 38.88,
+   "exitReason": null,
+   "notes": "2 whole shares, GTC stop raised to $34.00 on Dec 15 close (~$38.12, about 3x the ~$1.3 ATR below; locks in a small gain over the $33.78 cost). Dec 11: agreed to sell its outpatient medical portfolio for up to $1.2B. Raise to ~$36 if it closes above $41. Dec 21: declared $0.16 dividend (ex-date Dec 22)."
+  },
+  {
+   "id": "2026-12-10-IESC",
+   "symbol": "IESC",
+   "name": "IES Holdings",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "open",
+   "openedAt": "2026-12-10T14:46:55.195Z",
+   "closedAt": null,
+   "thesis": "Three insiders have now bought ~$1.16M: a director $653K at $163 and the CEO at $167 (Nov 24), and another director $468K at $187.39 on Dec 7 - right at today's price, after a pullback from $210 to ~$183. Electrical contractor benefiting from data-center buildout; chips (SMH) and memory (MU +5%) firm this morning.",
+   "signals": [
+    "3 insiders bought ~$1.16M (Nov 24 - Dec 7)",
+    "Director bought $468K at $187.39 on Dec 7",
+    "Bounced off $180 after 13% pullback",
+    "Another insider buy ~$445K on Dec 16 (cluster now ~$1.6M)"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-10T14:46:55.195Z",
+     "side": "buy",
+     "qty": 1,
+     "price": 189.94,
+     "reason": "Fresh director buy at the current price strengthened the insider cluster; bought 1 whole share so a GTC stop can rest"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 170,
+   "lastPrice": 187.08,
+   "exitReason": null,
+   "notes": "1 share, GTC stop $170 resting (~2x the ~$9.5 daily ATR). Fell to $180 with the Dec 10 market selloff (SPY -2.5%); no company news. Raise to ~$185 if it closes above $205."
+  },
+  {
+   "id": "2026-12-10-CLF",
+   "symbol": "CLF",
+   "name": "Cleveland-Cliffs",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "closed",
+   "openedAt": "2026-12-10T20:42:16.589Z",
+   "closedAt": "2026-12-14T16:38:32.638Z",
+   "thesis": "The CEO and the CFO each bought 100,000 shares (~$1.1M each) on Dec 10 at ~$11.04-11.13, plus an EVP ~$100K - the largest same-day insider buying in the feed, at today's price. Steel maker has traded in a $10.5-14.5 range since summer and is near the bottom of it. Small position with a stop under the November lows.",
+   "signals": [
+    "CEO + CFO bought ~$2.2M on Dec 10 at ~$11.1",
+    "3 insiders total ~$2.3M",
+    "Near bottom of $10.5-14.5 range"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-10T20:42:16.589Z",
+     "side": "buy",
+     "qty": 10,
+     "price": 11.01,
+     "reason": "Bought at/below the price the CEO and CFO paid the same day"
+    },
+    {
+     "t": "2026-12-14T16:38:32.638Z",
+     "side": "sell",
+     "qty": 10,
+     "price": 9.95,
+     "reason": "GTC protective stop at $9.95 triggered as CLF broke its November low"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 9.95,
+   "lastPrice": 9.95,
+   "exitReason": "Protective stop hit at $9.95 (-$10.60, -9.6%): stock fell through the November low despite the CEO/CFO buying; no company news",
+   "notes": "10 whole shares, GTC stop $9.95 resting (~2x the ~$0.50 daily ATR, under the Nov 24 low $10.36; max loss ~$11). Raise to ~$11 if it closes above $12.75."
+  },
+  {
+   "id": "2026-12-15-LUMN",
+   "symbol": "LUMN",
+   "name": "Lumen Technologies",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "open",
+   "openedAt": "2026-12-15T14:42:19.905Z",
+   "closedAt": null,
+   "thesis": "Three insiders bought ~$406K: a director at $3.50 (Nov 25), the CTO at ~$3.88 (Dec 4) and the CEO $201K at ~$3.81 (Dec 8), near the bottom of a slide from $6.57 to $3.44. The stock has since rebounded ~16% to $4.41 and is holding above the insiders' prices, so the buying looks well-timed. Fiber/AI-networking turnaround story with a lot of debt, so kept small.",
+   "signals": [
+    "3 insiders bought ~$406K incl. CEO $201K (Nov 25 - Dec 8)",
+    "Price back above insiders' cost after 45% slide"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-15T14:42:19.905Z",
+     "side": "buy",
+     "qty": 15,
+     "price": 4.41,
+     "reason": "Insider cluster with price holding above the CEO's buy price; whole shares so a GTC stop can rest"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 4.45,
+   "lastPrice": 5.335,
+   "exitReason": null,
+   "notes": "15 whole shares. Dec 16 close check: +9.6% today to ~$4.78, so raised the GTC stop from $3.79 to $4.10 (~2x daily range below price) to cut the downside if the bounce fails. Raise to ~$4.40 (breakeven+) on a close above $5.00. Dec 18 close check: +8.7% to ~$5.25 (above $5), so raised the GTC stop from $4.10 to $4.45 (just above the $4.41 cost). Raise to ~$4.80 on a close above $5.75."
+  },
+  {
+   "id": "2026-12-16-CLF",
+   "symbol": "CLF",
+   "name": "Cleveland-Cliffs",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "closed",
+   "openedAt": null,
+   "closedAt": "2026-12-16T21:00:54Z",
+   "thesis": "Goldman Sachs upgraded CLF to Buy with a $16 target this morning, on top of the CEO and CFO buying ~$2.2M at ~$11.1 on Dec 10. Re-entering only if the stock reclaims ~$11 (the insiders' price), as planned after the Dec 14 stop-out.",
+   "signals": [
+    "Goldman upgrade to Buy, $16 target (Dec 16)",
+    "CEO + CFO bought ~$2.2M at ~$11.1 (Dec 10)",
+    "Third insider bought ~$511K (Dec 15; cluster now ~$2.8M)"
+   ],
+   "fills": [],
+   "pendingOrders": [],
+   "stopPrice": 9.85,
+   "lastPrice": 10.645,
+   "exitReason": "Order not filled",
+   "notes": "Day stop-limit buy above $11.05 expired unfilled Dec 16 (CLF closed ~$10.71). Re-placed as a new trade Dec 17."
+  },
+  {
+   "id": "2026-12-17-CLF",
+   "symbol": "CLF",
+   "name": "Cleveland-Cliffs",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "open",
+   "openedAt": "2026-12-17T20:00:47.452Z",
+   "closedAt": null,
+   "thesis": "Goldman upgraded CLF to Buy ($16 target) Dec 16, and three insiders (CEO, CFO and another) have bought ~$2.8M near $11. Buying only if the stock reclaims ~$11.05 (above the insiders' price), so the market confirms the turn.",
+   "signals": [
+    "Goldman upgrade to Buy, $16 target (Dec 16)",
+    "3 insiders bought ~$2.8M at ~$11 (Dec 10-15)"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-17T20:00:47.452Z",
+     "side": "buy",
+     "qty": 8,
+     "price": 11.05,
+     "reason": "Conditional buy triggered when CLF climbed back above $11.05 (the insiders' ~$11 cost) after the Goldman upgrade"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 9.85,
+   "lastPrice": 11.975,
+   "exitReason": null,
+   "notes": "8 whole shares filled at $11.05 at 3:00pm ET Dec 17. Replaced the day stop with a GTC stop at $9.85 (~11% below; below the Dec 14 low). Raise to ~$10.50 on a close above $12. Dec 18: extended its asset-based credit facility to 2031 (eases funding worries)."
+  },
+  {
+   "id": "2026-12-18-TEAM",
+   "symbol": "TEAM",
+   "name": "Atlassian",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "open",
+   "openedAt": "2026-12-18T14:43:41.042Z",
+   "closedAt": null,
+   "thesis": "Co-founder/CEO Mike Cannon-Brookes has bought ~$7.1M of stock on the open market in four rounds since Dec 2 ($149, $131, $126, $124.5) as the shares slid from ~$150 to ~$121. This week the stock bounced ~9% off $120.6, above his latest buys. Quality software franchise; buying a small 1-share position with a stop below the recent low.",
+   "signals": [
+    "CEO/co-founder bought ~$7.1M in 4 rounds (Dec 2-16)",
+    "Bounced off $120.6 low, back above CEO's last buy price"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-18T14:43:41.042Z",
+     "side": "buy",
+     "qty": 1,
+     "price": 132.4,
+     "reason": "Repeated CEO buying with price recovering above his latest purchase; 1 whole share so a GTC stop can rest"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 118,
+   "lastPrice": 129.73,
+   "exitReason": null,
+   "notes": "1 share, GTC stop $118 resting (just below the $120.6 Dec 15 low; ~11% risk, ~$14). Raise to ~$128 if it closes above $145."
+  },
+  {
+   "id": "2026-12-21-DAL",
+   "symbol": "DAL",
+   "name": "Delta Air Lines",
+   "assetClass": "stock",
+   "direction": "long",
+   "status": "open",
+   "openedAt": "2026-12-21T14:42:26.604Z",
+   "closedAt": null,
+   "thesis": "Berkshire Hathaway bought ~3.8M Delta shares (~$308M) on the open market Dec 16-18 at $79.40-81.97, taking its stake above 10%. That is a fresh, large buy from the most concentrated fund we track, and the price ($82) is still at Berkshire's cost after a pullback from $92 in November. Analysts are positive (Raymond James Buy $100, Seaport target raised to $103). Earnings due mid-January.",
+   "signals": [
+    "Form 4: Berkshire bought ~$308M of DAL (Dec 16-18), stake now 10.6%",
+    "Seaport target $103, Raymond James Buy $100"
+   ],
+   "fills": [
+    {
+     "t": "2026-12-21T14:42:26.604Z",
+     "side": "buy",
+     "qty": 1,
+     "price": 82.16,
+     "reason": "Follow Berkshire's fresh open-market buying at ~its cost; 1 whole share so a GTC stop can rest"
+    }
+   ],
+   "pendingOrders": [],
+   "stopPrice": 75.5,
+   "lastPrice": 82.2,
+   "exitReason": null,
+   "notes": "1 share at $82.16. GTC stop $75.50 (~2.5x the ~$2.7 daily range, below the Dec 8 low of $78.04). Raise to ~$80 on a close above $88."
+  }
+ ],
+ "log": [
+  {
+   "t": "2026-11-29T22:25:00Z",
+   "text": "Started with $1,000. Queued 4 buys for Monday's open based on stocks several tracked funds bought last quarter. Keeping $250 cash for new signals. Skipped crypto: Bitcoin and Ethereum are still falling while stocks have started to recover."
+  },
+  {
+   "t": "2026-11-30T14:44:00Z",
+   "text": "All 4 opening buys filled (MA $666.69, MSFT $494.26, TSM $366.00, MU $675.00); account $1,000.19. Placed day-only stop-losses since fractional shares can't have GTC stops. No new trades: positions are minutes old, and no fresh fund filings; the only insider cluster (IESC) already jumped 6% today."
+  },
+  {
+   "t": "2026-11-30T17:46:00Z",
+   "text": "Midday check: account $1,001.59 (+0.16%) vs S&P +0.55% since start. No trades: positions are only a few hours old and their reasons still hold, no new fund filings, and the only notable new insider buy (Borr Drilling, $2.1M) comes after a 35% run-up, so it went on the watchlist instead."
+  },
+  {
+   "t": "2026-11-30T20:45:00Z",
+   "text": "Close check: account $1,002.51 (+0.25%) vs S&P +0.73% since start. No trades: no new filings, insider clusters or news, and every position's reason still holds. Day-only stops expire at the close and can't be made GTC on fractional shares, so they'll be re-placed (Micron's raised to ~$650) at tomorrow's 9:41am run."
+  },
+  {
+   "t": "2026-12-01T14:50:00Z",
+   "text": "Morning check: account $999.51 (-0.05%) vs S&P +0.94% since start. Re-placed day-only stop-losses on all four positions, raising Micron's to $650 to lock in part of its gain. No trades: no new filings from the concentrated funds, and the new insider buys are tiny companies (Loop at $0.17, Strata Critical Medical), so Strata just went on the watchlist. Microsoft is lagging and is on notice."
+  },
+  {
+   "t": "2026-12-01T17:46:00Z",
+   "text": "Midday check: account $1,005.04 (+0.5%) vs S&P +1.3% since start. Sold Microsoft (-3.9%, ~$7.88 loss) because it kept falling while the market rose for three days with no news, and put $100 into TSMC, which met its 'holds above $360' trigger as chips lead. Raised Micron's stop to $680 (breakeven) and reset TSMC's stop to $350 for the larger position; no other trades since there were no new fund filings and the insider-buy stocks already jumped."
+  },
+  {
+   "t": "2026-12-01T20:45:00Z",
+   "text": "Close check: account $1,009.98 (+1.0%) vs S&P +1.5% since start. No trades: no new fund filings or insider clusters, and all three holdings rose today (Micron +6.5% on its CEO saying memory supply stays tight through 2028, TSMC +3.7%). Today's day-only stops expire at the close (fractional shares can't have GTC stops), so they'll be re-placed at tomorrow's 9:41am run."
+  },
+  {
+   "t": "2026-12-02T14:45:00Z",
+   "text": "Morning check: account $1,006.14 (+0.6%) vs S&P +1.2% since start. Day-only stops from Dec 1 had expired, so the three holdings were unprotected; re-placed DAY stops at MA $632, MU $680 and TSM $350. No trades: MU and TSM are each down about 1.5% but well above their stops, MA is up about 2% on its buyback news, and the new insider cluster (EONR, ~$98K from 2 insiders) is too small to act on. No watchlist trigger was hit."
+  },
+  {
+   "t": "2026-12-02T17:45:00Z",
+   "text": "Midday check: account $1,010.78 (+1.1%) vs S&P +1.6% since start. Bought 8 shares of Brookdale Senior Living ($9.53) because its CEO and a director just bought ~$556K at about $9.15, with a GTC stop at $8.45 (risking ~$9). Raised Micron's stop to $700 since it held above $730; no Berkshire/activist filings are new, and Applied Digital's insider cluster went on the watchlist because the stock is already 20% above where insiders bought. Dropped Strata from the watchlist (too small and illiquid)."
+  },
+  {
+   "t": "2026-12-02T20:44:00Z",
+   "text": "Close check (3:41pm ET): account $1,008.58 (+0.9%) vs S&P +1.6% since start (SPY $740.20). No trades: no new concentrated-fund filings or insider clusters since midday, no new news on the holdings that changes the thesis, and no watchlist trigger was hit (APLD $15.67 and BORR $4.42 are still above their pullback zones). MA, MU and TSM keep day stops at $632, $700 and $350 that expire at the close, to be re-placed at 9:41am; BKD keeps its GTC stop at $8.45. Micron's earnings are Dec 17, and I'll decide before then whether to hold through them."
+  },
+  {
+   "t": "2026-12-03T14:42:00Z",
+   "text": "Open check (9:42am ET): account $1,009.64 (+0.9%) vs S&P +0.9% since start (SPY $735.44). No overnight fills. Re-placed day stops that expired at yesterday's close: MA $632, MU raised to $720 (Goldman upgraded Micron to Buy and it's up ~4.6% today), TSM $350. No trades: no watchlist trigger was hit (MA is below its $680 raise zone, TSM is under $380, APLD and BORR are above their pullback zones), and no new concentrated-fund filings or insider clusters beyond ones already reviewed. BKD keeps its GTC stop at $8.45."
+  },
+  {
+   "t": "2026-12-03T17:20:00Z",
+   "text": "Bought 8 shares of Green Plains (GPRE) at $12.26 (~$98) at the user's request, after 5 insiders including the CEO and CFO bought ~$347K at ~$11.70 on Dec 2. Placed a GTC stop at $10.90, risking about $11. Other watchlist names (APLD, IESC, BORR, MSFT) are still away from their triggers."
+  },
+  {
+   "t": "2026-12-03T20:42:00Z",
+   "text": "Close check (3:41pm ET): account $1,010.45 (+1.0%) vs S&P +1.4% since start (SPY $738.88). No trades. Nothing new cleared a bar: the only new insider clusters are tiny (BMNR, BZUN, OXBR), TMS fell 28% today on thin volume, and APLD and BORR are still above their pullback zones. MU is up 12.6% since entry, but its earnings are Dec 17 and I'll decide by Dec 16 whether to trim. Note: the 12:41pm run raised MU's stop to $740 but didn't record it, so I've updated the record. Caveat: MA, TSM and MU have DAY stops that expire at today's close because fractional shares can't have GTC stops, so they're unprotected overnight until the 9:41am re-placement. BKD and GPRE keep their GTC stops."
+  },
+  {
+   "t": "2026-12-04T14:47:00Z",
+   "text": "Open check (9:46am ET): account $998.17 (-0.2%) vs S&P -0.6% since start (SPY $734.43). Chip stocks are down hard (SMH -5%, NVDA -7%); MU gapped from $761 to ~$720, below yesterday's $740 stop level, but that stop had expired at the close and was only about half a normal day's move away. Its news is still positive, so I re-placed day stops based on typical daily ranges: MU $655 (just under entry), TSM $345, MA $642; BKD and GPRE keep GTC stops. No new buys: no new fund filings, and the new insider buys (JBS controlling family, American Bitcoin) don't fit. Terminal brief failed: the network blocks Yahoo Finance, so I used Alpaca daily bars for the ATR math instead."
+  },
+  {
+   "t": "2026-12-04T17:46:00Z",
+   "text": "Midday check (12:41pm ET): account $998.26 (-0.2%) vs S&P -0.8% since start (SPY $730.10). No trades: chips are still down ~5.5% but MU and TSM are holding above this morning's lows and their day stops ($655/$345), MA and the two insider-cluster stocks (GPRE +3.6%, BKD +2%) are green, and no watchlist name reached its buy zone (APLD $14.74 is close to the $13.50-14 zone but falling with AI stocks). No new fund filings or meaningful insider clusters. Terminal brief failed again (pip install error), so I used Alpaca snapshots."
+  },
+  {
+   "t": "2026-12-04T20:46:00Z",
+   "text": "Close check (3:41pm ET Fri): account $996.48 (-0.4%) vs S&P -1.6% since start (SPY $727.23). No trades: chips fell ~6% today, but MU (+8% vs. entry) and TSM closed above their stops and neither stock's own story changed, and selling at the bottom of a one-day sector drop risks whipsaw. GPRE (+3.4%) and BKD (+2%) gained again and keep their GTC stops. Risk to know about: the MA/TSM/MU day stops expire at the close, so those three fractional positions (~$650) have no stop over the weekend until Monday 9:41am. No new fund filings or useful insider clusters. Terminal brief still not working (pip install hadn't finished), so I used Alpaca snapshots."
+  },
+  {
+   "t": "2026-12-07T14:47:00Z",
+   "text": "Open check (9:41am ET Mon): account $973.56 (-2.6%) vs S&P -0.7% since start (SPY $723.15). The chip selloff got worse (SMH -4.8%, NVDA -7%), so I followed Friday's plan: sold TSM at $339.55 after it broke $345 (-8.3%, -$21) and sold MU at $660.92 (-2.1%) after Bernstein downgraded it and cut its target from $1,300 to $760. Kept MA (green today, new day stop $648) and the insider-cluster stocks GPRE and BKD (GTC stops resting). Now ~56% cash; no new buys: the new insider cluster XRN ($1.4M, incl. a $1.3M director buy) already jumped 25%, so it's on the watchlist for a pullback, and APLD waits for chips to stop falling. Terminal brief failed again (pip install), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-07T17:46:00Z",
+   "text": "Midday check (12:41pm ET): account $969.59 (-3.0%) vs S&P -1.2% since start (SPY $719.79). No sells: MA is up 1.2% today, GPRE is flat, and BKD fell 4% on no news but is still inside its 3-week range and above its $8.45 stop. Placed one small limit order to buy 2 shares of XRN at $33.00 (near the ~$32.5 price where 3 insiders bought $1.43M), instead of chasing it at $33.69; still not buying chip/AI names while SMH keeps falling. Skipped the new insider clusters TMS (tiny, swings 20%+ a day) and BWFG (only ~$100K). Terminal brief failed again (pip install conflict), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-07T20:46:00Z",
+   "text": "Close check (3:41pm ET): account $968.98 (-3.1%) vs S&P -1.4% since start (SPY $720.66). No sells: MA (+1.1% today) stays without an overnight stop (fractional, DAY stop re-placed tomorrow), GPRE was flat and BKD fell 5% on no news to the insiders' ~$9.1 buy price, still above its $8.45 GTC stop. XRN's $33 limit buy didn't fill (closed ~$33.65), so I replaced it with a good-till-cancelled limit at the same price; still no chip/AI buys after another -4% day for SMH, and APLD announced a $1.49B debt offering so it stays on hold. SEC data was ~3h old (refresh started) and the terminal brief was still installing, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-08T14:46:00Z",
+   "text": "Open check (9:41am ET Tue): account $968.56 (-3.1%) vs S&P -0.4% since start (SPY $724.05). Bought 2 shares of XRN at $33.78: BMO upgraded it to Outperform with a $44 target overnight, on top of 3 insiders buying $1.43M at ~$32.5, so I raised my limit from $33 rather than miss it; GTC stop at $30.50. Re-placed MA's $648 day stop; GPRE and BKD keep their GTC stops. Chips are bouncing early (SMH +0.9%) but I'm waiting for a full green day before buying IESC/APLD (APLD slipped below $13). Terminal brief: the install now works (fixed a blinker package conflict), but the network blocks Yahoo Finance (proxy 403), so it returned no price data; used Alpaca data instead."
+  },
+  {
+   "t": "2026-12-08T17:46:00Z",
+   "text": "Midday check (12:41pm ET): account $966.24 (-3.4%) vs S&P -0.6% since start (SPY $722.45). No trades: no new filings or company news broke any thesis; BKD bounced 2.7% back above the insiders' price, GPRE dipped 2.6% and XRN is flat, all with stops resting, and the morning chip bounce faded (SMH slightly red) so IESC/APLD stay on hold. Skipped the new ABTC insider buying ($6.4M by a director) since it is a bitcoin miner and crypto is still weak. Terminal brief was still installing (and Yahoo data was blocked last run), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-08T20:46:00Z",
+   "text": "Close check (3:41pm ET): account $972.05 (-2.8%) vs S&P -0.5% since start (SPY $724.92). No trades: BKD jumped 6% (no news), MA +0.5%, GPRE and XRN flat, and no new fund filings or insider clusters changed any thesis. GPRE, BKD and XRN keep their GTC stops overnight; MA's day stop expires (fractional) and gets re-placed tomorrow morning. Chips were flat (SMH +0.1%), not the strong green day I'm waiting for before buying IESC/APLD. Terminal brief failed (OpenBB install did not complete), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-09T14:46:00Z",
+   "text": "Open check (9:41am ET Wed): NO TRADES - the Alpaca Paper Trading connector refused its sign-in, so I could not see the account, positions or orders, or place anything. GPRE, BKD and XRN still have GTC stops resting at the broker, but MA's daily $648 stop could not be re-placed, so MA is unprotected until the connector is re-authorized."
+  },
+  {
+   "t": "2026-12-09T17:46:00Z",
+   "text": "Midday check (12:41pm ET Wed): NO TRADES again - the Alpaca Paper Trading connector is still refusing its sign-in, so I could not see the account, positions or orders, or place anything. GPRE, BKD and XRN should still have their GTC stops resting at the broker; MA (fractional) remains without a stop until the connector is re-authorized."
+  },
+  {
+   "t": "2026-12-09T20:46:00Z",
+   "text": "Close check (3:41pm ET Wed): account $972.40 (-2.8%) vs S&P -1.4% since start (SPY $718.46). The Alpaca connector works again; GTC stops on GPRE ($10.90), BKD ($8.45) and XRN ($30.50) are all still resting. No trades: SPY fell 0.8% but holdings were mixed (BKD +2.5%, GPRE +1.9%, XRN -2.5% on thin volume, MA flat) with no news breaking a thesis, and chips (SMH +0.3%) still lack the strong day I want before buying IESC/APLD. MA has no stop overnight (fractional; a day stop would expire in minutes) - re-place it at the open. Terminal brief was still installing, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-10T14:48:00Z",
+   "text": "Open check (9:41am ET Thu): account $970.22 (-3.0%) vs S&P -0.9% since start (SPY $724.78). Placed MA's $648 day stop and bought 1 IESC at $189.94 because a third insider (a director, $468K) bought at $187 on Dec 7, right at today's price; GTC stop at $170 (~2x ATR). Held GPRE, BKD, XRN (stops resting); added CTRN (5 directors buying) to the watchlist. Terminal brief: OpenBB now installs (needed --ignore-installed blinker) but Yahoo Finance is blocked by this environment's network policy, so ATR came from Alpaca bars."
+  },
+  {
+   "t": "2026-12-10T17:46:00Z",
+   "text": "Midday check (12:41pm ET Thu): account $960.66 (-3.9%) vs S&P -3.0% since start (SPY $709.14). No trades: the whole market sold off ~2% (chips -3.5%) with no stock-specific bad news on our holdings, and every position is still above its protective stop (IESC $183 vs $170, MA $666 vs $648 day stop). CTRN slipped to $36.68, below its $37 buy line, so I held off. Terminal brief had not finished in time, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-10T20:45:00Z",
+   "text": "Close check (3:41pm ET Thu): account $954.19 (-4.6%) vs S&P -2.5% since start (SPY $706.25). Bought 10 CLF at $11.01 because Cleveland-Cliffs' CEO and CFO each bought ~$1.1M of stock today at ~$11.1 (the biggest insider buy in the feed), with a GTC stop at $9.95 (~2x ATR, ~$11 max loss). Held everything else through a -2.5% market day: all positions remain above their resting stops and none had bad company news; MA's day stop expired at the close and must be re-placed at the open. CTRN fell to $35.73 so no buy. Terminal brief did not finish in time (Yahoo blocked), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-11T14:52:00Z",
+   "text": "Open check (9:41am ET Fri): account $948.13 (-5.2%) vs S&P -2.1% since start (SPY $702.97). Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN, IESC and CLF are all resting. No trades: XRN jumped 6% on news it will sell its outpatient medical portfolio for up to $1.2B (helps the thesis), others are within normal moves above their stops, and the new BKV insider cluster ($1.08M) still has an unresolved $2B deal-funding question, so it went on the watchlist instead. Terminal brief failed (openbb module not installed), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-11T17:46:00Z",
+   "text": "Midday check (12:41pm ET Fri): account $948.98 (-5.1%) vs S&P -1.2% since start (SPY $708.86). No trades: no new fund filings or insider clusters beyond what we already hold or watch, BKV (+8% to $11.84) and CTRN ($36.52) haven't reached their buy lines, and CLF's 4% drop to its November low came with no company news, so I'm leaving its $9.95 stop to do its job. All protective stops (5 GTC + MA's day stop at $648) are resting; terminal brief was still installing, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-11T20:45:00Z",
+   "text": "Close check (3:41pm ET Fri): account $952.05 (-4.8%) vs S&P -1.4% since start (SPY $707.27). Only change: raised XRN's protective stop from $30.50 to $32.00 to protect part of today's +9% jump on its $1.2B asset sale. No buys: BKV faded from $12.06 to $11.35 and CTRN ($36.66) stayed below their buy lines, and no new insider clusters stood out; CLF is on its November low but its $9.95 stop rests. MA's day stop expires at the close, so it has no broker stop over the weekend. Terminal brief failed again (openbb would not install); the SEC data on the site was ~3 hours old and I used it as-is because of the close."
+  },
+  {
+   "t": "2026-12-14T14:58:00Z",
+   "text": "Open check (9:41am ET Mon): account $957.01 (-4.3%) vs S&P -1.5% since start (SPY $710.38). Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN, IESC and CLF are resting and all holdings are above them with no bad news. No buys: new insider buys at Uranium Energy (CEO/CFO/EVP) and Matador (CEO $642K) came right after sharp drops with analysts cutting targets, so both went on the watchlist with price triggers instead; BKV gained a third insider buyer but is still below its $12.40 buy line. Terminal brief installed after fixing a pip conflict, but this environment's network blocks Yahoo Finance (proxy 403), so it returned no data; I used Alpaca data."
+  },
+  {
+   "t": "2026-12-14T17:48:00Z",
+   "text": "Midday check (12:41pm ET Mon): account $950.18 (-5.0%) vs S&P -1.4% since start (SPY $701.14). CLF's protective stop sold all 10 shares at $9.95 (-$10.60) when it broke its November low with no news; I didn't re-buy because the price action contradicted the insider signal, but it stays on the watchlist above $11. No new buys: the market turned lower, no watchlist trigger was hit (BKV, CTRN, UEC, MTDR all below their buy lines) and there were no new fund filings; stops on BKD, GPRE, XRN, IESC (GTC) and MA (day) are resting. Terminal brief failed again (pip install conflict), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-14T20:46:00Z",
+   "text": "Close check (3:41pm ET Mon): account $953.32 (-4.7%) vs S&P -1.6% since start (SPY $700.05). No trades: no watchlist buy line was hit (BKV $11.11, CTRN $36.26, UEC $5.43, MTDR $42.69 all below), BKD ($10.18) and XRN ($37.09) are just short of their stop-raise levels, and the SEC data (3 hours old) showed no new fund filings or insider clusters. GTC stops on BKD, GPRE, XRN and IESC rest overnight; MA's day stop expires at the close (fractional shares can't hold a GTC stop) and gets re-placed tomorrow morning. Terminal brief was still installing when I finished, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-15T14:50:00Z",
+   "text": "Open check (9:41am ET Tue): account $955.65 (-4.4%) vs S&P -1.6% since start (SPY $700.03). Bought 15 LUMN at $4.41 (GTC stop $3.79): its CEO, CTO and a director bought ~$406K near the lows and the stock is now holding above their prices. Re-placed MA's $648 day stop; GTC stops on BKD, GPRE, XRN and IESC are resting and nothing hit a watchlist trigger (BKV $11.2, UEC $5.39, MTDR $42.2 still below buy lines); added GRNT (director bought $644K) to the watchlist since it trades below the insiders' price. Refreshed SEC data (site copy was 12 hours old): only small new insider buys (a second Matador insider, $32K); no new fund filings. Terminal brief produced no output this run, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-15T17:50:00Z",
+   "text": "Midday check (12:41pm ET Tue): account $945.77 (-5.4%) vs S&P -2.5% since start (SPY $692.13). MA's protective $648 stop sold the whole position at $647.87 (-$7.06) as it slid with a weaker market; no company news, so it moves back to the watchlist above ~$665. No buys: no watchlist trigger was hit (BKV, CTRN, UEC, MTDR all still below their lines) and today's new SEC insider clusters (COFS, OPAL, BLBD, DAKT) are small (<$200K) or penny stocks; GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting, leaving ~$452 cash. Terminal brief produced no output again, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-15T20:45:00Z",
+   "text": "Close check (3:41pm ET Tue): account $941.97 (-5.8%) vs S&P -2.5% since start (SPY $692.04). No buys or sells: the market fell for a second day, no watchlist buy line was hit (BKV $10.95, CTRN $33.86, UEC $5.16, MTDR $41.79, GRNT $4.75 all below) and there were no new fund filings or strong new insider clusters. XRN closed above $38, so I raised its GTC stop from $32 to $34 to lock in a small gain; GTC stops on BKD, GPRE, IESC and LUMN rest overnight. Terminal brief had not produced output by the end of the run, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-16T14:50:00Z",
+   "text": "Open check (9:41am ET Wed): account $951.94 (-4.8%) vs S&P -2.8% since start (SPY $690.72). Goldman upgraded Cleveland-Cliffs to Buy ($16 target) on top of last week's ~$2.2M CEO/CFO buying, so I placed a conditional order to buy 8 CLF only if it climbs back above $11.05 (with a $9.85 stop attached); it's ~$10.72 now. No other trades: GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting, Matador's insider cluster grew to 5 buyers (~$856K) but the stock (~$42.4) is still under the insiders' ~$43-44 cost, and there were no new fund filings. Terminal brief: fixed the install, but this session's network blocks Yahoo Finance, so it only returned SEC insider data; I used Alpaca data."
+  },
+  {
+   "t": "2026-12-16T17:50:00Z",
+   "text": "Midday check (12:41pm ET Wed): account $946.53 (-5.3%) vs S&P -4.9% since start (SPY $692.86 vs $728.86 on Nov 29). No trades: no fills since the morning, the CLF conditional buy (above $11.05) hasn't triggered with CLF at ~$10.55 even though a third insider added ~$511K, and every other watchlist stock is still below its buy line (MTDR $41.8 vs $44, BKV fell 5.6% to $10.2). GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting; no new concentrated-fund filings. Terminal brief was still installing during the run, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-16T20:45:00Z",
+   "text": "Close check (3:41pm ET Wed): account $954.11 (-4.6%) vs S&P -4.3% since start (SPY $697.53). No buys or sells: no watchlist buy line was hit (CLF $10.65 vs $11.05 so its conditional buy expires today; MTDR $42.3 vs $44; BKV fell 9% to $9.82) and the only new insider cluster (LifeMD) is a $1.65 penny stock. LUMN jumped 9.6%, so I raised its GTC stop from $3.79 to $4.10; GTC stops on BKD, GPRE, XRN and IESC rest overnight. Terminal brief produced no output during the run, so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-17T14:45:00Z",
+   "text": "Open check (9:41am ET Thu): account $962.17 (-3.8%) vs S&P -2.9% since start (SPY $707.75). No fills overnight; yesterday's conditional CLF buy expired unfilled, so I re-placed it for today (buy 8 CLF only if it climbs above $11.05, with a $9.85 stop) since the Goldman upgrade and ~$2.8M of insider buying still stand. No other trades: Citi downgraded Matador to Neutral (still below the $44 buy line), the only new insider cluster (Ring Energy) is a sub-$1 stock, the only new fund filing is a Millennium 13G (noise), and GTC stops on BKD, GPRE, XRN, IESC and LUMN are resting. Terminal brief failed to install this session (a pip conflict with a system package), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-17T17:50:00Z",
+   "text": "Midday check (12:41pm ET Thu): account $966.91 (-3.3%) vs S&P -1.7% since start (SPY $716.13). No trades: every holding is up today and protected by resting GTC stops, the CLF conditional buy (above $11.05) hasn't triggered yet with CLF at $10.92, and no other watchlist stock hit its buy line. New signal: a USA Rare Earth director bought ~$2.8M at ~$4.66, but the stock just crashed 30% in three days and is in a steep downtrend, so I added it to the watchlist (buy only above $5.75) instead of buying. I skipped buying MU/TSM ahead of Micron's earnings tonight. Terminal brief failed again (openbb not installed), so I used Alpaca data; refreshed SEC data locally since the site was 3 hours old."
+  },
+  {
+   "t": "2026-12-17T20:45:00Z",
+   "text": "Close check (3:41pm ET Thu): account $968.66 (-3.1%) vs S&P -1.6% since start (SPY $717.54). The conditional CLF buy filled at $11.05 (8 shares) as the stock reclaimed the insiders' price, so I swapped its day-only stop for a GTC stop at $9.85 to protect it overnight. No other trades: no watchlist stock closed above its buy line (BORR faded to $4.69 vs $4.85, TSM $356 vs $360), I'm not buying MU before tonight's earnings, and there were no new concentrated-fund filings; GTC stops rest on all six holdings. Terminal brief failed again (no output), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-18T14:46:00Z",
+   "text": "Open check (9:41am ET Fri): account $971.60 (-2.8%) vs S&P -1.7% since start (SPY $716.74). Bought 1 share of Atlassian (TEAM) at $132.40 because its co-founder/CEO has bought ~$7.1M of stock in four rounds since Dec 2 and the price is recovering above his latest buys; a GTC stop at $118 rests below the recent low. No other trades: Micron fell ~8% after earnings despite a beat (flat margin outlook), so I skipped MU/TSM; added Expro (CEO + director buying) to the watchlist; all seven holdings have GTC stops. Terminal brief failed again (openbb install blocked by a system 'blinker' package conflict), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-18T17:45:00Z",
+   "text": "Midday check (12:41pm ET Fri): account $974.50 (-2.6%) vs S&P -0.4% since start (SPY $726.02). No trades: the market is up ~1% and six of seven holdings are green (CLF +7.5%, LUMN +5%, BKD +4%), while Atlassian faded from my $132.40 buy to ~$124 with no news; its $118 GTC stop still protects it. Matador ($43.6 vs $44), Mastercard ($658 vs $665) and Expro ($10.77 vs $11.30) are close to their buy lines but those triggers are based on the close, so I'll decide at 3:41pm. No new concentrated-fund filings. Terminal brief failed again (openbb not installed), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-18T20:45:00Z",
+   "text": "Close check (3:41pm ET Fri): account $977.94 (-2.2%) vs S&P -0.2% since start (SPY $727.14). No buys: no watchlist stock closed above its buy line (BORR $4.82 vs $4.85 and Citi Trends $37.47 vs $38 came closest; Matador $43.2, Mastercard $655, Expro $10.78 fell short). Raised protective GTC stops on two winners: Lumen to $4.45 (just above cost) and Brookdale to $9.00; all seven holdings have GTC stops for the weekend. Terminal brief failed again (openbb not installed), so I used Alpaca data."
+  },
+  {
+   "t": "2026-12-21T14:45:00Z",
+   "text": "Open check (9:41am ET Mon): account ~$986 (-1.4%) vs S&P +0.2% since start (SPY $730.5). Bought 1 share of Delta (DAL) at $82.16 because Berkshire Hathaway disclosed buying ~$308M of it last week at $79-82, about today's price; a GTC stop at $75.50 protects it. No other trades: holdings are flat to up with no bad news, and watchlist names near their lines (BORR, UEC) are judged on the close. Terminal brief: the install now works with `--ignore-installed blinker`, but this environment's network policy blocks Yahoo Finance (HTTP 403), so it returned no data and I used Alpaca data instead."
+  }
+ ]
 }
