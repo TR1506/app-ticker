@@ -2,9 +2,9 @@
   "account": "Alpaca paper trading",
   "startingCash": 1000,
   "startedAt": "2026-11-29T22:24:00Z",
-  "updatedAt": "2026-12-31T21:02:00Z",
+  "updatedAt": "2027-01-01T14:58:00Z",
   "snapshot": {
-    "equity": 955.65,
+    "equity": 955.26,
     "cash": 86.86
   },
   "benchmark": {
@@ -362,11 +362,16 @@
       "t": "2026-12-31T21:02:00Z",
       "equity": 955.65,
       "spy": 723.07
+    },
+    {
+      "t": "2027-01-01T14:58:00Z",
+      "equity": 955.26,
+      "spy": 723.07
     }
   ],
   "plan": {
-    "updatedAt": "2026-12-31T21:02:00Z",
-    "marketView": "Stocks fell for a second straight day on Dec 31 but recovered part of the midday loss (SPY ~$723, -0.9%, off a $718.72 low; Nasdaq -1.1%; small caps -1.0%). Oil kept a ~4.5% gain (USO ~$136) on a New York Times report that the US is weighing major new strikes on Iran; no final decision had been reported at the last check, and Iran said tankers hit mines near the Strait of Hormuz. Expect a possible gap either way on Mon Jan 4 after the three-day weekend; holding ~$87 cash (~9%).",
+    "updatedAt": "2027-01-01T14:58:00Z",
+    "marketView": "US stocks are closed for New Year's Day and reopen Mon Jan 4. SPY ended 2026 at $723.07 (-0.9% on Dec 31). Brent oil closed up about 7% at ~$90 on reports that Trump is weighing major new strikes on Iran; on Jan 1 Euronews reported unexplained explosions in Iran, while Trump reportedly said nothing was imminent. No new US strike was confirmed at this check, so expect a possible gap either way on Monday; holding ~$87 cash (~9%). Bitcoin is flat near $48,900.",
     "watchlist": [
       {
         "symbol": "MA",
@@ -382,7 +387,7 @@
       },
       {
         "symbol": "TEAM",
-        "idea": "Own 1 sh at $132.40: CEO/co-founder bought ~$17.3M in 10 rounds since Dec 2 ($124.5-149), latest ~$1.72M at ~$128.19 on Dec 29",
+        "idea": "Own 1 sh at $132.40: CEO/co-founder bought ~$20.7M in 12 rounds since Dec 2 ($124.5-149), latest ~$1.70M at ~$127.09 on Dec 31",
         "trigger": "GTC stop $118 resting. ~$127.77 at the Dec 31 close. Raise to ~$128 on a close above $145",
         "added": "2026-12-18"
       },
@@ -487,13 +492,15 @@
         "idea": "Universal Technical Institute (trade schools): Coliseum Capital, a board member's fund, bought 950,613 shares (~$25.2M at ~$26.56), reported Dec 28. Truist Buy, $30 target. But the stock is already up ~49% since Nov 30 and jumped at the open",
         "trigger": "~$27.71 at the Dec 31 close. FIRST in line for the ~$87 cash: buy 1-2 shares on a pullback that holds ~$26.50, stop ~$23.50. Don't chase; drop if it closes below $24",
         "added": "2026-12-29"
+      },
+      {
+        "symbol": "NESR",
+        "idea": "National Energy Services Reunited (Middle East oilfield services): director Al-Nowais bought 468,453 shares (~$10.1M at ~$21.62) by Dec 30; $350M of new Kuwait/North Africa contracts (Dec 21). Price is now slightly below the director's cost, but it is up ~17% from mid-December and works in the region at risk from Iran strikes",
+        "trigger": "~$21.19 at the Dec 31 close. SECOND in line for the ~$87 cash, after UTI: buy 2-3 shares only if it reclaims ~$21.70 with no Gulf escalation, stop ~$19.20 (~2.5x the ~$0.9 daily range). BORR already gives ~11% oil exposure, so keep it small. Drop below $19",
+        "added": "2027-01-01"
       }
     ],
     "upcoming": [
-      {
-        "date": "2027-01-01",
-        "event": "New Year's Day: US stock market closed"
-      },
       {
         "date": "2027-01-04",
         "event": "First session after the three-day weekend: check Iran/oil headlines first, then Delta (sell if it opens well below ~$79) and BORR (~$4.67 vs $4.35 stops). ~$87 cash: UTI only on a pullback that holds ~$26.50. After the close, queue Mastercard's next day stop"
@@ -891,7 +898,7 @@
       ],
       "pendingOrders": [],
       "stopPrice": 11.8,
-      "lastPrice": 13.26,
+      "lastPrice": 13.21,
       "exitReason": null,
       "notes": "8 whole shares filled at $11.05 at 3:00pm ET Dec 17. Replaced the day stop with a GTC stop at $9.85 (~11% below; below the Dec 14 low). Raise to ~$10.50 on a close above $12. Dec 18: extended its asset-based credit facility to 2031 (eases funding worries). Dec 21 close check: +4% to ~$12.40 (above $12), so raised the GTC stop from $9.85 to $10.50. Raise to ~$11.10 (just above cost) on a close above $13. Dec 22 close check: +3% to ~$12.92, up ~27% in a week, so raised the GTC stop from $10.50 to $11.10 (just above cost) slightly before the planned $13 close. Raise to ~$12.00 on a close above $14. Dec 23 open check: +4.7% to ~$13.53 after steelworker union contracts were ratified, so raised the GTC stop from $11.10 to $11.80 (~2.5x the ~$0.7 daily range below price; locks in ~$6). Raise to ~$12.40 on a close above $14. Dec 31 midday: -4.5% to ~$13.05 in the broad selloff, no company news found; still ~10% above the $11.80 stop."
     },
@@ -912,7 +919,9 @@
         "CEO bought another ~$1.72M at ~$128.14 (Dec 22)",
         "CEO bought another ~$3.4M at ~$125.5 and ~$128.4 (Dec 23-24)",
         "CEO bought another ~$1.71M at ~$127.57 (Dec 28)",
-        "CEO bought another ~$1.72M at ~$128.19 (Dec 29)"
+        "CEO bought another ~$1.72M at ~$128.19 (Dec 29)",
+        "CEO bought another ~$1.72M at ~$128.73 (Dec 30)",
+        "CEO bought another ~$1.70M at ~$127.09 (Dec 31)"
       ],
       "fills": [
         {
@@ -927,7 +936,7 @@
       "stopPrice": 118,
       "lastPrice": 127.77,
       "exitReason": null,
-      "notes": "1 share, GTC stop $118 resting (just below the $120.6 Dec 15 low; ~11% risk, ~$14). Raise to ~$128 if it closes above $145. Dec 23: CEO reported another ~$1.73M buy at ~$129.45 (Dec 21), a fifth round; thesis intact, stop unchanged. Dec 24: CEO reported a sixth round, ~$1.72M at ~$128.14 (Dec 22); stock +3.5% early to ~$129.69, stop unchanged. Dec 29: CEO reported a seventh and eighth round (~$1.68M on Dec 23, ~$1.72M on Dec 24); stop unchanged. Dec 30: CEO reported a ninth round (~$1.71M on Dec 28 at ~$127.57); stop unchanged. Dec 31: CEO reported a tenth round (~$1.72M on Dec 29 at ~$128.19); stop unchanged."
+      "notes": "1 share, GTC stop $118 resting (just below the $120.6 Dec 15 low; ~11% risk, ~$14). Raise to ~$128 if it closes above $145. Dec 23: CEO reported another ~$1.73M buy at ~$129.45 (Dec 21), a fifth round; thesis intact, stop unchanged. Dec 24: CEO reported a sixth round, ~$1.72M at ~$128.14 (Dec 22); stock +3.5% early to ~$129.69, stop unchanged. Dec 29: CEO reported a seventh and eighth round (~$1.68M on Dec 23, ~$1.72M on Dec 24); stop unchanged. Dec 30: CEO reported a ninth round (~$1.71M on Dec 28 at ~$127.57); stop unchanged. Dec 31: CEO reported a tenth round (~$1.72M on Dec 29 at ~$128.19); stop unchanged. Jan 1: CEO reported an eleventh and twelfth round (~$1.72M on Dec 30 at ~$128.73, ~$1.70M on Dec 31 at ~$127.09); stop unchanged."
     },
     {
       "id": "2026-12-21-DAL",
@@ -1350,6 +1359,10 @@
     {
       "t": "2026-12-31T21:02:00Z",
       "text": "Close check (3:41pm ET Thu, updated just after 4pm): account $955.65 (-4.4%) vs S&P -0.8% since start (SPY $723.07); down about $13 today (-1.3%) while the S&P fell ~0.9%. No trades and no stops were hit. I decided to keep Delta (~$81.70, -3%) over the long weekend: it is one small position near Berkshire's cost and it bounced off its low, but a stop can't prevent a drop at Monday's open if the US strikes Iran. I kept ~$87 in cash because Universal Technical Institute (~$27.71) is still above its ~$26.50 buy level. All ten holdings have protective stops for Monday, including Mastercard's $640 day stop, queued after the close. Website filing data was ~2.4 hours old, so I refreshed it locally: nothing new for our stocks. Terminal brief failed again (package install conflict, and the network settings block Yahoo Finance), so I used Alpaca data."
+    },
+    {
+      "t": "2027-01-01T14:58:00Z",
+      "text": "Holiday check (9:41am ET Fri): US stocks are closed for New Year's Day, so the account is flat at $955.26 (-4.5%) vs S&P -0.8% since start (SPY $723.07, Dec 31 close). No trades: I left crypto alone (bitcoin is flat near $48,900) and kept ~$87 in cash because Iran headlines could move Monday's open. All ten holdings have protective stops in place for Monday, including Mastercard's. New filings show Atlassian's CEO bought twice more (~$3.4M on Dec 30-31), and I added National Energy Services Reunited to the watchlist after a director bought ~$10.1M. Terminal brief: installing it in a Python virtual environment (python3 -m venv) gets around the install conflict, but the network settings still block Yahoo Finance, so only its insider data worked."
     }
   ]
 }
